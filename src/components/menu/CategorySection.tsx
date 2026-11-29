@@ -1,6 +1,7 @@
 import React from 'react';
 import { MenuCategory } from '../../types/menu';
 import { MenuItemCard } from './MenuItemCard';
+import { getCategoryHeroImage } from '../../data/dishImages';
 import { Info } from 'lucide-react';
 
 export interface CategorySectionProps {
@@ -26,51 +27,70 @@ export const CategorySection: React.FC<CategorySectionProps> = ({
     return null;
   }
 
+  const heroImg = getCategoryHeroImage(category.slug);
+
   return (
     <section
       id={category.slug}
       aria-labelledby={`heading-${category.slug}`}
-      className="pt-10 pb-12 border-b border-sand/60 last:border-b-0"
+      className="pt-8 pb-14 border-b border-sand/60 last:border-b-0"
     >
-      {/* Category Header */}
-      <div className="mb-8">
-        <div className="flex items-center gap-3 text-tomato font-sans font-bold text-xs sm:text-sm tracking-widest uppercase mb-2">
-          <span>{formatNumber(category.number)}</span>
-          <span className="w-8 h-px bg-tomato/40" />
-          <span>{visibleItems.length} {visibleItems.length === 1 ? 'Item' : 'Items'}</span>
+      {/* Category Visual Header Card */}
+      <div className="relative rounded-2xl overflow-hidden mb-8 border border-sand/80 shadow-warm-sm bg-charcoal text-paper">
+        {/* Background Image with Dark Vignette Gradient */}
+        <div className="absolute inset-0 z-0">
+          <img
+            src={heroImg.url}
+            alt={heroImg.alt}
+            loading="lazy"
+            decoding="async"
+            className="w-full h-full object-cover opacity-25"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-charcoal via-charcoal/90 to-charcoal/70" />
         </div>
 
-        <h2
-          id={`heading-${category.slug}`}
-          className="font-serif font-bold text-2xl sm:text-3xl lg:text-4xl text-charcoal tracking-tight mb-2.5"
-        >
-          {category.name}
-        </h2>
+        {/* Header Content */}
+        <div className="relative z-10 p-6 sm:p-8">
+          <div className="flex items-center gap-3 text-orange font-sans font-bold text-xs sm:text-sm tracking-widest uppercase mb-2">
+            <span>Category {formatNumber(category.number)}</span>
+            <span className="w-8 h-px bg-orange/40" />
+            <span className="text-paper/80 font-medium">
+              {visibleItems.length} {visibleItems.length === 1 ? 'Dish' : 'Dishes'}
+            </span>
+          </div>
 
-        {category.intro && (
-          <p className="font-sans text-charcoal/70 text-sm sm:text-base max-w-2xl leading-relaxed">
-            {category.intro}
-          </p>
-        )}
+          <h2
+            id={`heading-${category.slug}`}
+            className="font-serif font-bold text-2xl sm:text-3xl lg:text-4xl text-paper tracking-tight mb-2.5"
+          >
+            {category.name}
+          </h2>
 
-        {/* Notice Banner (e.g. Dhaba Combo Offer) */}
-        {category.notice && (
-          <div className="mt-4 p-4 rounded-xl bg-orange/10 border border-orange/30 flex items-start gap-3 text-charcoal">
-            <Info className="w-5 h-5 text-orange flex-shrink-0 mt-0.5" />
-            <div className="font-sans text-xs sm:text-sm font-medium leading-relaxed">
-              <strong className="font-bold text-tomato block sm:inline mr-1">Special Notice:</strong>
-              {category.notice}
+          {category.intro && (
+            <p className="font-sans text-paper/80 text-sm sm:text-base max-w-2xl leading-relaxed">
+              {category.intro}
+            </p>
+          )}
+
+          {/* Size Note Pill (e.g. Pizza Sizes) */}
+          {category.sizeNote && (
+            <div className="mt-4 text-xs sm:text-sm font-sans font-medium text-orange bg-paper/10 border border-orange/30 px-3.5 py-1.5 rounded-full inline-block backdrop-blur-sm">
+              {category.sizeNote}
             </div>
-          </div>
-        )}
-
-        {/* Size Note (e.g. Pizza Sizes) */}
-        {category.sizeNote && (
-          <div className="mt-3 text-xs sm:text-sm font-sans font-medium text-charcoal/70 bg-cream/80 border border-sand/60 px-3.5 py-2 rounded-lg inline-block">
-            {category.sizeNote}
-          </div>
-        )}
+          )}
+        </div>
       </div>
+
+      {/* Notice Banner (e.g. Dhaba Combo Offer) */}
+      {category.notice && (
+        <div className="mb-8 p-4 rounded-xl bg-orange/10 border border-orange/30 flex items-start gap-3 text-charcoal">
+          <Info className="w-5 h-5 text-orange flex-shrink-0 mt-0.5" />
+          <div className="font-sans text-xs sm:text-sm font-medium leading-relaxed">
+            <strong className="font-bold text-tomato block sm:inline mr-1">Special Notice:</strong>
+            {category.notice}
+          </div>
+        </div>
+      )}
 
       {/* Subsections & Item Cards */}
       <div className="space-y-10">
@@ -86,22 +106,22 @@ export const CategorySection: React.FC<CategorySectionProps> = ({
           return (
             <div key={subsection.id} className="space-y-4">
               {hasMultipleSubsections && (
-                <div className="pt-2">
-                  <h3 className="font-serif font-bold text-lg sm:text-xl text-charcoal/90 flex items-center gap-2">
+                <div className="pt-2 pb-1 border-b border-sand/40 flex items-baseline justify-between">
+                  <h3 className="font-serif font-bold text-xl text-charcoal flex items-center gap-2">
                     <span>{subsection.title}</span>
                     <span className="text-xs font-sans font-normal text-charcoal/50">
                       ({subVisibleItems.length})
                     </span>
                   </h3>
                   {subsection.intro && (
-                    <p className="text-xs sm:text-sm font-sans text-charcoal/60 mt-1">
+                    <p className="text-xs sm:text-sm font-sans text-charcoal/60">
                       {subsection.intro}
                     </p>
                   )}
                 </div>
               )}
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
                 {subVisibleItems.map((item) => (
                   <MenuItemCard
                     key={item.id}

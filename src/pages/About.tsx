@@ -1,7 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ABOUT_CONTENT } from '../data/content';
-import { ArrowRight, Flame, Pizza, Heart, CheckCircle2 } from 'lucide-react';
+import { SITE } from '../data/site';
+import { getWhatsAppLink } from '../lib/whatsapp';
+import { Reveal, RevealGroup, RevealItem, MotionCard } from '../lib/motion';
+import { ArrowRight, Flame, Pizza, Heart, CheckCircle2, Phone, MessageSquare } from 'lucide-react';
 
 export const AboutPage: React.FC = () => {
   const { hero, stats, story, crafts, passion, special, ownersMessage } = ABOUT_CONTENT;
@@ -10,7 +13,7 @@ export const AboutPage: React.FC = () => {
     <div className="min-h-screen bg-cream">
       {/* Hero Section */}
       <section className="pt-16 pb-20 sm:pt-20 sm:pb-24 border-b border-sand/60 bg-cream relative overflow-hidden">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+        <Reveal className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <div className="inline-flex items-center gap-2 text-xs font-sans font-bold tracking-widest uppercase text-tomato mb-3">
             <span className="w-6 h-px bg-tomato" />
             <span>Dartmouth, Nova Scotia</span>
@@ -24,87 +27,92 @@ export const AboutPage: React.FC = () => {
           <p className="font-sans text-base sm:text-xl text-charcoal/80 leading-relaxed max-w-3xl mx-auto text-pretty">
             {hero.subtitle}
           </p>
-        </div>
+        </Reveal>
       </section>
 
       {/* Three Stat Tiles */}
       <section className="py-12 bg-paper border-b border-sand/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <RevealGroup className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {stats.map((stat, idx) => (
-              <div
-                key={idx}
-                className="p-8 rounded-card bg-cream/70 border border-sand/80 shadow-warm-sm text-center flex flex-col items-center justify-center space-y-2"
-              >
-                <div className="font-serif font-bold text-2xl sm:text-3xl text-charcoal">
-                  {stat.value}
-                </div>
-                <div className="font-sans text-xs sm:text-sm font-semibold tracking-wider uppercase text-tomato">
-                  {stat.label}
-                </div>
-              </div>
+              <RevealItem key={idx}>
+                <MotionCard
+                  className="p-8 rounded-card bg-cream/70 border border-sand/80 shadow-warm-sm hover:shadow-card-hover hover:border-sand text-center flex flex-col items-center justify-center space-y-2 transition-all"
+                >
+                  <div className="font-serif font-bold text-2xl sm:text-3xl text-charcoal">
+                    {stat.value}
+                  </div>
+                  <div className="font-sans text-xs sm:text-sm font-semibold tracking-wider uppercase text-tomato">
+                    {stat.label}
+                  </div>
+                </MotionCard>
+              </RevealItem>
             ))}
-          </div>
+          </RevealGroup>
         </div>
       </section>
 
       {/* Our Story / Two Worlds Meet */}
       <section className="py-16 sm:py-24 bg-cream border-b border-sand/60">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
+          <Reveal className="text-center mb-12">
             <h2 className="font-serif font-bold text-3xl sm:text-4xl text-charcoal mb-4">
               {story.title}
             </h2>
-          </div>
+          </Reveal>
 
-          <div className="space-y-6 font-sans text-base sm:text-lg text-charcoal/85 leading-relaxed bg-paper rounded-card-lg p-8 sm:p-12 border border-sand shadow-warm">
+          <Reveal className="space-y-6 font-sans text-base sm:text-lg text-charcoal/85 leading-relaxed bg-paper rounded-card-lg p-8 sm:p-12 border border-sand shadow-warm hover:shadow-card-hover transition-shadow">
             {story.paragraphs.map((p, idx) => (
               <p key={idx}>{p}</p>
             ))}
-          </div>
+          </Reveal>
         </div>
       </section>
 
       {/* Two Facing Panels: Kulcha Heritage & Pizza Craftsmanship */}
       <section className="py-16 sm:py-24 bg-paper border-b border-sand/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+          <RevealGroup className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
             {/* Kulcha Panel */}
-            <div className="p-8 sm:p-10 rounded-card-lg bg-cream/70 border border-sand shadow-warm-sm flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-2xl bg-orange/15 text-orange flex items-center justify-center mb-6">
-                  <Flame className="w-6 h-6" />
+            <RevealItem>
+              <MotionCard className="p-8 sm:p-10 rounded-card-lg bg-cream/70 border border-sand shadow-warm-sm hover:shadow-card-hover flex flex-col justify-between h-full transition-all">
+                <div>
+                  <div className="w-12 h-12 rounded-2xl bg-orange/15 text-orange flex items-center justify-center mb-6">
+                    <Flame className="w-6 h-6" />
+                  </div>
+                  <h3 className="font-serif font-bold text-2xl text-charcoal mb-3">
+                    {crafts.kulcha.title}
+                  </h3>
+                  <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
+                    {crafts.kulcha.description}
+                  </p>
                 </div>
-                <h3 className="font-serif font-bold text-2xl text-charcoal mb-3">
-                  {crafts.kulcha.title}
-                </h3>
-                <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
-                  {crafts.kulcha.description}
-                </p>
-              </div>
-              <div className="pt-6 border-t border-sand/60 mt-8 flex items-center gap-2 text-xs font-sans font-semibold text-charcoal/60">
-                <span>Baked fresh daily in authentic clay tandoor ovens</span>
-              </div>
-            </div>
+                <div className="pt-6 border-t border-sand/60 mt-8 flex items-center gap-2 text-xs font-sans font-semibold text-charcoal/60">
+                  <span>Baked fresh daily in authentic clay tandoor ovens</span>
+                </div>
+              </MotionCard>
+            </RevealItem>
 
             {/* Pizza Panel */}
-            <div className="p-8 sm:p-10 rounded-card-lg bg-cream/70 border border-sand shadow-warm-sm flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-2xl bg-tomato/15 text-tomato flex items-center justify-center mb-6">
-                  <Pizza className="w-6 h-6" />
+            <RevealItem>
+              <MotionCard className="p-8 sm:p-10 rounded-card-lg bg-cream/70 border border-sand shadow-warm-sm hover:shadow-card-hover flex flex-col justify-between h-full transition-all">
+                <div>
+                  <div className="w-12 h-12 rounded-2xl bg-tomato/15 text-tomato flex items-center justify-center mb-6">
+                    <Pizza className="w-6 h-6" />
+                  </div>
+                  <h3 className="font-serif font-bold text-2xl text-charcoal mb-3">
+                    {crafts.pizza.title}
+                  </h3>
+                  <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
+                    {crafts.pizza.description}
+                  </p>
                 </div>
-                <h3 className="font-serif font-bold text-2xl text-charcoal mb-3">
-                  {crafts.pizza.title}
-                </h3>
-                <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
-                  {crafts.pizza.description}
-                </p>
-              </div>
-              <div className="pt-6 border-t border-sand/60 mt-8 flex items-center gap-2 text-xs font-sans font-semibold text-charcoal/60">
-                <span>Stone-baked to order with creamy real mozzarella</span>
-              </div>
-            </div>
-          </div>
+                <div className="pt-6 border-t border-sand/60 mt-8 flex items-center gap-2 text-xs font-sans font-semibold text-charcoal/60">
+                  <span>Stone-baked to order with creamy real mozzarella</span>
+                </div>
+              </MotionCard>
+            </RevealItem>
+          </RevealGroup>
         </div>
       </section>
 
@@ -112,7 +120,7 @@ export const AboutPage: React.FC = () => {
       <section className="py-16 sm:py-24 bg-cream border-b border-sand/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-            <div className="lg:col-span-5 space-y-4">
+            <Reveal className="lg:col-span-5 space-y-4">
               <div className="inline-flex items-center gap-2 text-xs font-sans font-bold tracking-widest uppercase text-tomato">
                 <span className="w-6 h-px bg-tomato" />
                 <span>Our Devotion</span>
@@ -134,21 +142,23 @@ export const AboutPage: React.FC = () => {
                   </div>
                 </div>
               </div>
-            </div>
+            </Reveal>
 
-            <div className="lg:col-span-7 space-y-3">
+            <RevealGroup className="lg:col-span-7 space-y-3">
               {passion.points.map((point, idx) => (
-                <div
-                  key={idx}
-                  className="p-5 rounded-2xl bg-paper border border-sand/70 shadow-warm-sm flex items-start gap-4"
-                >
-                  <CheckCircle2 className="w-5 h-5 text-leaf flex-shrink-0 mt-0.5" />
-                  <span className="font-sans text-sm sm:text-base text-charcoal/85 leading-relaxed">
-                    {point}
-                  </span>
-                </div>
+                <RevealItem key={idx}>
+                  <MotionCard
+                    hoverLift={false}
+                    className="p-5 rounded-2xl bg-paper border border-sand/70 shadow-warm-sm hover:border-sand flex items-start gap-4 transition-colors"
+                  >
+                    <CheckCircle2 className="w-5 h-5 text-leaf flex-shrink-0 mt-0.5" />
+                    <span className="font-sans text-sm sm:text-base text-charcoal/85 leading-relaxed">
+                      {point}
+                    </span>
+                  </MotionCard>
+                </RevealItem>
               ))}
-            </div>
+            </RevealGroup>
           </div>
         </div>
       </section>
@@ -156,38 +166,39 @@ export const AboutPage: React.FC = () => {
       {/* What Makes Us Special (4 Pillars) */}
       <section className="py-16 sm:py-24 bg-paper border-b border-sand/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-16">
+          <Reveal className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="font-serif font-bold text-3xl sm:text-4xl text-charcoal mb-3">
               {special.title}
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/70">
               {special.intro}
             </p>
-          </div>
+          </Reveal>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <RevealGroup className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {special.pillars.map((pillar) => (
-              <div
-                key={pillar.title}
-                className="p-6 rounded-card bg-cream/70 border border-sand/80 shadow-warm-sm flex flex-col justify-between hover:bg-cream transition-colors"
-              >
-                <div>
-                  <h3 className="font-serif font-bold text-xl text-charcoal mb-2">
-                    {pillar.title}
-                  </h3>
-                  <p className="font-sans text-sm text-charcoal/75 leading-relaxed">
-                    {pillar.description}
-                  </p>
-                </div>
-              </div>
+              <RevealItem key={pillar.title}>
+                <MotionCard
+                  className="p-6 rounded-card bg-cream/70 border border-sand/80 shadow-warm-sm hover:shadow-card-hover hover:border-sand flex flex-col justify-between h-full transition-all"
+                >
+                  <div>
+                    <h3 className="font-serif font-bold text-xl text-charcoal mb-2">
+                      {pillar.title}
+                    </h3>
+                    <p className="font-sans text-sm text-charcoal/75 leading-relaxed">
+                      {pillar.description}
+                    </p>
+                  </div>
+                </MotionCard>
+              </RevealItem>
             ))}
-          </div>
+          </RevealGroup>
         </div>
       </section>
 
       {/* Owner's Message (Editorial Pull-Quote Block) */}
       <section className="py-16 sm:py-24 bg-charcoal text-paper relative overflow-hidden">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+        <Reveal className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
           <div className="inline-flex items-center gap-2 text-xs font-sans font-bold tracking-widest uppercase text-orange mb-6">
             <span className="w-6 h-px bg-orange" />
             <span>{ownersMessage.title}</span>
@@ -215,28 +226,46 @@ export const AboutPage: React.FC = () => {
               {ownersMessage.role}
             </div>
           </div>
-        </div>
+        </Reveal>
       </section>
 
       {/* Closing CTA */}
       <section className="py-16 sm:py-20 bg-cream text-center">
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <Reveal className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <h2 className="font-serif font-bold text-3xl sm:text-4xl text-charcoal">
             Ready to Taste the Craft?
           </h2>
           <p className="font-sans text-base text-charcoal/75">
             Explore our stone-baked gourmet pizzas and authentic clay-oven Ambarsari stuffed kulchas.
           </p>
-          <div>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5">
             <Link
               to="/menu"
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-tomato text-paper font-sans font-semibold text-base hover:bg-tomato/90 transition-transform active:scale-95 shadow-warm"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-tomato text-paper font-sans font-semibold text-base hover:bg-tomato/90 hover:-translate-y-0.5 transition-all active:scale-95 shadow-warm"
             >
               <span>Explore Complete Menu</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
+
+            <a
+              href={SITE.contact.phoneHref}
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-charcoal text-paper font-sans font-semibold text-base hover:bg-tomato hover:-translate-y-0.5 transition-all active:scale-95 shadow-warm"
+            >
+              <Phone className="w-4 h-4 text-tomato" />
+              <span>Call {SITE.contact.phone}</span>
+            </a>
+
+            <a
+              href={getWhatsAppLink()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-paper border border-sand text-charcoal font-sans font-semibold text-base hover:border-tomato hover:text-tomato hover:-translate-y-0.5 transition-all active:scale-95 shadow-warm-sm"
+            >
+              <MessageSquare className="w-4 h-4 text-leaf" />
+              <span>Order on WhatsApp</span>
+            </a>
           </div>
-        </div>
+        </Reveal>
       </section>
     </div>
   );

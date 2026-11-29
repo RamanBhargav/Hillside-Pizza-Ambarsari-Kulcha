@@ -8,13 +8,14 @@ export default defineConfig({
   workers: 1,
   reporter: 'list',
   use: {
-    baseURL: 'http://localhost:5173',
+    baseURL: 'http://localhost:4173',
     trace: 'on-first-retry',
   },
   webServer: {
-    command: 'npm run preview -- --port 5173',
-    port: 5173,
+    command: 'npx vite preview --port 4173',
+    url: 'http://localhost:4173',
     reuseExistingServer: !process.env.CI,
+    timeout: 30000,
   },
   projects: [
     {

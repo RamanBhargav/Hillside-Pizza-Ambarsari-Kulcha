@@ -59,8 +59,16 @@ export const ContactDetails: React.FC = () => {
           </li>
         </ul>
 
-        {/* Direct WhatsApp Button */}
-        <div className="pt-2">
+        {/* Direct Call & WhatsApp Buttons */}
+        <div className="pt-2 space-y-3">
+          <a
+            href={SITE.contact.phoneHref}
+            className="w-full py-3.5 px-6 rounded-full bg-charcoal text-paper font-sans font-semibold text-sm flex items-center justify-center gap-2 hover:bg-tomato shadow-warm transition-transform active:scale-98"
+          >
+            <Phone className="w-4 h-4 text-tomato" />
+            <span>Call {SITE.contact.phone}</span>
+          </a>
+
           <a
             href={getWhatsAppLink()}
             target="_blank"

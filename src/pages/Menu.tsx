@@ -7,8 +7,10 @@ import { CategorySection } from '../components/menu/CategorySection';
 import { MenuSearch } from '../components/menu/MenuSearch';
 import { DietFilter, DietFilterType } from '../components/menu/DietFilter';
 import { matchesQuery } from '../lib/search';
-import { MessageSquare, RotateCcw } from 'lucide-react';
+import { MessageSquare, Phone, RotateCcw } from 'lucide-react';
+import { SITE } from '../data/site';
 import { getWhatsAppLink } from '../lib/whatsapp';
+import { Reveal } from '../lib/motion';
 
 export const MenuPage: React.FC = () => {
   const categories = menuData as MenuCategory[];
@@ -126,13 +128,22 @@ export const MenuPage: React.FC = () => {
             </p>
           </div>
 
-          <div className="flex flex-col items-start md:items-end gap-1.5 flex-shrink-0">
-            <span className="font-sans text-xs font-semibold px-3 py-1 rounded-md bg-paper border border-sand text-charcoal/70">
-              All prices in CAD
-            </span>
-            <span className="font-sans text-xs text-charcoal/50">
-              Kitchen Hours: Mon–Fri 10am–10pm
-            </span>
+          <div className="flex flex-col items-start md:items-end gap-2 flex-shrink-0">
+            <a
+              href={SITE.contact.phoneHref}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-tomato text-paper font-sans font-semibold text-xs sm:text-sm hover:bg-tomato/90 shadow-warm transition-transform active:scale-95"
+            >
+              <Phone className="w-4 h-4" />
+              <span>Call to Order: {SITE.contact.phone}</span>
+            </a>
+            <div className="flex items-center gap-2">
+              <span className="font-sans text-xs font-semibold px-2.5 py-0.5 rounded-md bg-paper border border-sand text-charcoal/70">
+                CAD
+              </span>
+              <span className="font-sans text-xs text-charcoal/60">
+                Kitchen Hours: Mon–Fri 10am–10pm
+              </span>
+            </div>
           </div>
         </div>
 
@@ -201,25 +212,35 @@ export const MenuPage: React.FC = () => {
             )}
 
             {/* Questions Strip */}
-            <div className="mt-16 p-8 rounded-card-lg bg-paper border border-sand/80 shadow-warm-sm flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+            <Reveal className="mt-16 p-8 rounded-card-lg bg-paper border border-sand/80 shadow-warm-sm hover:shadow-card-hover transition-shadow flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
               <div>
                 <h3 className="font-serif font-bold text-xl text-charcoal mb-1">
                   Questions about our menu or preparation?
                 </h3>
                 <p className="font-sans text-sm text-charcoal/70">
-                  Message our team directly on WhatsApp or give us a call. We are happy to help with dietary preferences or platter orders.
+                  Call our kitchen directly or message us on WhatsApp. We are happy to help with dietary preferences, custom spice levels, or platter orders.
                 </p>
               </div>
-              <a
-                href={getWhatsAppLink('Hello Hillside Pizza & Ambarsari Kulcha! I have a question about your menu.')}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex-shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-tomato text-paper font-sans font-semibold text-sm hover:bg-tomato/90 shadow-warm transition-transform active:scale-95"
-              >
-                <MessageSquare className="w-4 h-4" />
-                <span>Message on WhatsApp</span>
-              </a>
-            </div>
+              <div className="flex flex-col sm:flex-row items-center gap-3 flex-shrink-0 w-full sm:w-auto">
+                <a
+                  href={SITE.contact.phoneHref}
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-charcoal text-paper font-sans font-semibold text-sm hover:bg-tomato hover:-translate-y-0.5 shadow-warm transition-all active:scale-95"
+                >
+                  <Phone className="w-4 h-4 text-tomato" />
+                  <span>Call {SITE.contact.phone}</span>
+                </a>
+
+                <a
+                  href={getWhatsAppLink('Hello Hillside Pizza & Ambarsari Kulcha! I have a question about your menu.')}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-tomato text-paper font-sans font-semibold text-sm hover:bg-tomato/90 hover:-translate-y-0.5 shadow-warm transition-all active:scale-95"
+                >
+                  <MessageSquare className="w-4 h-4" />
+                  <span>Message on WhatsApp</span>
+                </a>
+              </div>
+            </Reveal>
           </main>
         </div>
       </div>

@@ -36,6 +36,8 @@ export default {
         'warm-sm': '0 2px 8px -2px rgba(30, 26, 23, 0.05), 0 1px 4px -1px rgba(30, 26, 23, 0.03)',
         'warm': '0 8px 24px -4px rgba(30, 26, 23, 0.08), 0 2px 6px -1px rgba(30, 26, 23, 0.04)',
         'warm-lg': '0 16px 36px -6px rgba(30, 26, 23, 0.12), 0 4px 12px -2px rgba(30, 26, 23, 0.06)',
+        'card': '0 1px 3px rgba(30, 26, 23, 0.04), 0 6px 16px -2px rgba(30, 26, 23, 0.06)',
+        'card-hover': '0 2px 6px rgba(30, 26, 23, 0.05), 0 16px 32px -4px rgba(30, 26, 23, 0.10)',
       },
     },
   },

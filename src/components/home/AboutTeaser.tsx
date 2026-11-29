@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { HOME_CONTENT } from '../../data/content';
 import { Logo } from '../brand/Logo';
+import { Reveal } from '../../lib/motion';
 import { ArrowRight } from 'lucide-react';
 
 export const AboutTeaser: React.FC = () => {
@@ -10,10 +11,10 @@ export const AboutTeaser: React.FC = () => {
   return (
     <section aria-labelledby="about-teaser-heading" className="py-16 sm:py-24 bg-cream border-b border-sand/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-paper rounded-card-lg p-8 sm:p-12 lg:p-16 border border-sand shadow-warm grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <Reveal className="bg-paper rounded-card-lg p-8 sm:p-12 lg:p-16 border border-sand shadow-warm hover:shadow-card-hover transition-shadow grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           {/* Left Emblem Visual */}
           <div className="lg:col-span-5 flex justify-center">
-            <div className="w-48 h-48 sm:w-60 sm:h-60 rounded-full bg-cream/80 border-2 border-sand flex items-center justify-center p-6 shadow-warm-sm">
+            <div className="w-48 h-48 sm:w-60 sm:h-60 rounded-full bg-cream/80 border-2 border-sand flex items-center justify-center p-6 shadow-warm-sm group hover:scale-105 transition-transform duration-300">
               <Logo variant="icon" className="w-full h-full" />
             </div>
           </div>
@@ -50,14 +51,14 @@ export const AboutTeaser: React.FC = () => {
             <div className="pt-4">
               <Link
                 to="/about"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-charcoal text-paper font-sans font-semibold text-sm hover:bg-tomato transition-colors shadow-warm-sm group"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-charcoal text-paper font-sans font-semibold text-sm hover:bg-tomato hover:-translate-y-0.5 transition-all shadow-warm-sm active:scale-95 group"
               >
                 <span>Read our full story</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

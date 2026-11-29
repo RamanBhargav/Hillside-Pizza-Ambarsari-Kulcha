@@ -17,7 +17,7 @@
             "diet": "veg",
             "price": 8.99,
             "servingNote": "3 pcs",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1460-f60d089a/images.jpg"
+            "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "veg-samosa",
@@ -25,7 +25,7 @@
             "description": "Crisp, golden-fried pastry pockets stuffed with a savory, warmly spiced potato filling, served with fresh mint chutney.",
             "diet": "veg",
             "price": 2.49,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1299-3b030bfd/photo-1732519970445-8f2d6998961f.jpeg"
+            "image": "https://images.unsplash.com/photo-1761051970492-0d54d728e3e3?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "golgappa",
@@ -34,7 +34,7 @@
             "diet": "veg",
             "price": 8.99,
             "servingNote": "9 puris",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1300-fe9c052c/photo-1586357507341-3fbe59f2a5d9.jpeg"
+            "image": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "dahi-puri",
@@ -42,7 +42,7 @@
             "description": "Crispy mini puris stuffed with potatoes and chickpeas, topped with chilled whipped yogurt, sweet tamarind, zesty mint chutney, and crunchy sev.",
             "diet": "veg",
             "price": 9.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1301-9d446dae/photo-1788621138170-6854f17c9e2e.jpeg"
+            "image": "https://images.unsplash.com/photo-1732519970445-8f2d6998961f?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "tikki-chaat",
@@ -50,7 +50,7 @@
             "description": "Golden pan-fried spiced potato patties topped with tangy tamarind, mint chutney, creamy yogurt, onions, and crisp sev.",
             "diet": "veg",
             "price": 9.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1302-681687e6/photo-1599307767316-776533bb941c.jpeg"
+            "image": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chole-bhature",
@@ -58,7 +58,7 @@
             "description": "Hearty, slow-cooked spiced chickpea curry served alongside two fluffy, golden-fried leavened breads, pickled onions, and tangy chutney.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1461-8dc8a337/0_tvlFdLqSCb_7_djw.webp"
+            "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "paneer-bhature",
@@ -66,7 +66,7 @@
             "description": "Rich spiced chickpea curry paired with two golden-fried leavened breads stuffed with seasoned crumbled paneer.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1304-7f56dea0/photo-1788602564560-9bcbf0f9acb6.jpeg"
+            "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "samosa-poutine",
@@ -74,7 +74,7 @@
             "description": "Crispy golden crushed samosa topped with melted cheese curds and zesty chutneys.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1283-86e34ad2/photo-1788602563638-840d0d1d3ad2.jpeg"
+            "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "ambarsari-fish-pakoda",
@@ -83,7 +83,7 @@
             "diet": "non-veg",
             "price": 16.99,
             "servingNote": "8 pcs",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1305-7ba615d7/photo-1696265498747-efc4c0dd7b98.jpeg"
+            "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-samosa",
@@ -91,7 +91,7 @@
             "description": "Crisp, golden-fried pastry pockets filled with savory spiced minced chicken and aromatic herbs, served with mint chutney.",
             "diet": "non-veg",
             "price": 3.49,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1306-84cf833b/photo-1666190091090-1d312a4b04c2.jpeg"
+            "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=700&q=80"
           }
         ]
       },
@@ -105,7 +105,7 @@
             "description": "Crispy golden-fried pastry rolls stuffed with seasoned shredded cabbage, carrots, and bell peppers, served with sweet chili sauce.",
             "diet": "veg",
             "price": 7.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1308-616836e4/photo-1695712641569-05eee7b37b6d.jpeg"
+            "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "honey-chilli-potatoes",
@@ -113,7 +113,7 @@
             "description": "Crispy fried potato fingers tossed in a sweet, spicy, and tangy glaze with sesame seeds and spring onions.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/unsplash/yFBIzzpMJAE/1463/Honey chilli potato.jpg?unique=95badb79"
+            "image": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "dragon-fire-lollipops",
@@ -121,7 +121,7 @@
             "description": "Crispy chicken drumettes tossed in a fiery, garlicky Indo-Chinese chili sauce with scallions.",
             "diet": "non-veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1310-808b0b0f/photo-1652545296882-cf7f118c4df5.jpeg"
+            "image": "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }
@@ -155,7 +155,7 @@
               }
             ],
             "variantKind": "diet",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1284-25b3eff2/photo-1534422298391-e4f8c172dddb.jpeg"
+            "image": "https://images.unsplash.com/photo-1523905330026-b8bd1f5f320e?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "crispy-fried-momos",
@@ -173,7 +173,7 @@
               }
             ],
             "variantKind": "diet",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/unsplash/jp9k4i8eRr4/1468/fried momos.jpg?unique=a3765eb7"
+            "image": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "malai-momos",
@@ -191,7 +191,7 @@
               }
             ],
             "variantKind": "diet",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1318-7c7aaaf8/photo-1783699373851-7dc900256c25.jpeg"
+            "image": "https://images.unsplash.com/photo-1625242661157-e8e3d0623a60?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "little-dragon-momos",
@@ -209,7 +209,7 @@
               }
             ],
             "variantKind": "diet",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1464-10d242d3/photo-1670300522639-ce378e5d23a1.jpeg"
+            "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }
@@ -233,7 +233,7 @@
             "description": "Tender soya chaap marinated in a rich, velvety blend of cream, cashew paste, cheese, and mild spices, char-grilled in the tandoor.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1322-21e888ff/photo-1524239077444-27413e763bba.jpeg"
+            "image": "https://images.unsplash.com/photo-1625242661157-e8e3d0623a60?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "tandoori-soya-chaap",
@@ -241,7 +241,7 @@
             "description": "Juicy soya chaap marinated in spiced yogurt, ginger, garlic, and smoky tandoori masala, roasted over tandoor.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1323-059d47dd/photo-1641443030612-7fdb7db84cf2.jpeg"
+            "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "achari-soya-chaap",
@@ -249,7 +249,7 @@
             "description": "Succulent soya chaap infused with tangy, bold Indian pickling spices and yogurt, charred to perfection in the clay oven.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1324-c8657688/photo-1711790252168-079dad3ca226.jpeg"
+            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "paneer-tikka",
@@ -257,7 +257,7 @@
             "description": "Cubes of fresh cottage cheese, bell peppers, and onions marinated in spiced yogurt and char-grilled in the tandoor.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1325-bf0b6e4d/photo-1567188040759-fb8a883dc6d8.jpeg"
+            "image": "https://images.unsplash.com/photo-1788843303849-40b7eea25824?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "malai-paneer-tikka",
@@ -265,7 +265,7 @@
             "description": "Cubes of fresh cottage cheese, bell peppers, and onions marinated in spiced yogurt and char-grilled in the tandoor.",
             "diet": "veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1325-bf0b6e4d/photo-1567188040759-fb8a883dc6d8.jpeg"
+            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
           }
         ]
       },
@@ -289,7 +289,7 @@
               }
             ],
             "variantKind": "portion",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1328-a19eedb1/photo-1617692855027-33b14f061079.jpeg"
+            "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "bhathi-chicken",
@@ -297,7 +297,7 @@
             "description": "Rustic Punjabi-style chicken marinated in bold roasted spices, ginger, and garlic, slow-charred over open embers for deep smoky flavor.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1329-abf0d66f/photo-1599487488170-d11ec9c172f0.jpeg"
+            "image": "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "lamb-chops",
@@ -305,7 +305,7 @@
             "description": "Juicy lamb chops marinated in crushed spices, ginger, garlic, and yogurt, seared to tender perfection in the tandoor.",
             "diet": "non-veg",
             "price": 26.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1330-1b86e91a/photo-1734987052573-0fbe611842ae.jpeg"
+            "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "ambarsari-tandoori-fish-basa",
@@ -313,7 +313,7 @@
             "description": "Delicate Basa fillets marinated in traditional Amritsari spices, ajwain, and yogurt, char-grilled in the clay oven.",
             "diet": "non-veg",
             "price": 18.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1331-88cf84b4/photo-1739484151190-e2a73842ca13.jpeg"
+            "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-seekh-kebab",
@@ -321,7 +321,7 @@
             "description": "Minced chicken blended with fresh herbs, ginger, green chilies, and warm spices, skewered and roasted in the tandoor.",
             "diet": "non-veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1332-b0075f05/photo-1532636875304-0c89119d9b4d.jpeg"
+            "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "mutton-seekh-kebab",
@@ -329,7 +329,7 @@
             "description": "Savory spiced minced mutton seasoned with fresh cilantro, mint, and aromatic garam masala, skewered and flame-grilled.",
             "diet": "non-veg",
             "price": 18.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1333-444fa6bd/photo-1649295948526-fd64e7248754.jpeg"
+            "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "non-veg-platter",
@@ -337,7 +337,7 @@
             "description": "An assorted tandoori feast featuring Tandoori Chicken, Chicken Seekh Kebab, Mutton Seekh Kebab, and Ambarsari Tandoori Fish.",
             "diet": "non-veg",
             "price": 29.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1334-1263cc09/photo-1781332143834-19a40f746cd9.jpeg"
+            "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }
@@ -361,7 +361,7 @@
             "description": "Crisp, golden fermented rice-and-lentil crepe filled with spiced mashed potatoes and onions, served with sambar and coconut chutneys.",
             "diet": "veg",
             "price": 12.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1286-4bd70f10/photo-1668236543090-82eba5ee5976.jpeg"
+            "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "ghee-dosa",
@@ -369,7 +369,7 @@
             "description": "Thin, crispy golden crepe roasted with aromatic pure ghee, served with hearty sambar and fresh chutneys.",
             "diet": "veg",
             "price": 12.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1337-9e023d21/photo-1743517894265-c86ab035adef.jpeg"
+            "image": "https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "plain-dosa",
@@ -377,7 +377,7 @@
             "description": "Classic, crisp golden rice-and-lentil crepe served hot with sambar and assorted South Indian chutneys.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1338-794b2f73/photo-1743615467204-8fdaa85ff2db.jpeg"
+            "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "idli",
@@ -385,7 +385,7 @@
             "description": "Soft, fluffy steamed rice-and-lentil cakes served warm with piping hot sambar and fresh coconut and tomato chutneys.",
             "diet": "veg",
             "price": 8.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1339-61b08909/photo-1668236499396-a62d2d1cb0cf.jpeg"
+            "image": "https://images.unsplash.com/photo-1787024231387-edccb8c44700?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "vada",
@@ -393,7 +393,7 @@
             "description": "Crispy, golden savory lentil donuts—crunchy outside and soft inside—served with sambar and coconut chutney.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1340-caee5320/photo-1756757077703-26dc3ba7e853.jpeg"
+            "image": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "mini-uttapams-3",
@@ -401,7 +401,7 @@
             "description": "Trio of thick, savory rice-and-lentil pancakes: one onion-chili, one onion-capsicum, and one tempered tadka, served with sambar and chutneys.",
             "diet": "veg",
             "price": 13.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1341-4c73706b/photo-1736239092023-ba677fd6751c.jpeg"
+            "image": "https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "paneer-dosa",
@@ -409,7 +409,7 @@
             "description": "Crisp golden dosa stuffed with savory spiced crumbled cottage cheese, onions, and herbs, served with sambar and chutneys.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1342-50a0add6/photo-1708146464361-5c5ce4f9abb6.jpeg"
+            "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "cheese-dosa",
@@ -417,7 +417,7 @@
             "description": "Crispy, golden dosa loaded with melted cheese, served hot alongside sambar and fresh chutneys.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1343-e8e9a31c/photo-1694849789325-914b71ab4075.jpeg"
+            "image": "https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-dosa",
@@ -425,7 +425,7 @@
             "description": "Crisp golden crepe filled with flavorful spiced minced chicken masala, served with sambar and chutneys.",
             "diet": "non-veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1344-b3e2dd30/photo-1643268972535-a2b100ff3632.jpeg"
+            "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "egg-dosa",
@@ -433,7 +433,7 @@
             "description": "Crispy dosa layered with seasoned beaten egg, cracked black pepper, and fresh herbs, served with sambar and chutneys.",
             "diet": "non-veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1345-77cd7880/photo-1787024231387-edccb8c44700.jpeg"
+            "image": "https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }
@@ -457,7 +457,7 @@
             "description": "Crispy spiced patty topped with stir-fried Hakka noodles, tangy street-style sauces, and fresh veggies in a toasted bun.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1470-3e621a43/images%20%281%29.jpg"
+            "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "aloo-tikki-burger",
@@ -465,7 +465,7 @@
             "description": "Golden-fried spiced potato patty layered with crisp lettuce, onions, tomatoes, and zesty chutneys on a toasted bun.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1349-29b54509/photo-1792143663878-974883a5c9b7.jpeg"
+            "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "paneer-rumali-wrap",
@@ -473,7 +473,7 @@
             "description": "Char-grilled spiced paneer tikka, crunchy onions, and mint chutney rolled inside a soft, paper-thin rumali roti.",
             "diet": "veg",
             "price": 12.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1350-5b91949b/photo-1631021967255-898a52176fea.jpeg"
+            "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-seekh-kebab-rumali-wrap",
@@ -481,7 +481,7 @@
             "description": "Juicy tandoori chicken seekh kebab, crisp onions, and tangy mint sauce wrapped in a soft, hand-stretched rumali roti.",
             "diet": "non-veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1351-811903c6/photo-1642346854073-a88b5a77038c.jpeg"
+            "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }
@@ -505,7 +505,7 @@
             "description": "Wok-tossed Hakka noodles stir-fried with crisp julienned vegetables, soy sauce, garlic, and aromatic seasonings.",
             "diet": "veg",
             "price": 13.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1354-fdc186da/photo-1585032226651-759b368d7246.jpeg"
+            "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "veg-fried-rice",
@@ -513,7 +513,7 @@
             "description": "Fragrant basmati rice wok-tossed with finely diced mixed vegetables, spring onions, soy sauce, and garlic.",
             "diet": "veg",
             "price": 13.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1355-379afdd3/photo-1664717698774-84f62382613b.jpeg"
+            "image": "https://images.unsplash.com/photo-1612183078948-11291ada6356?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "gobi-manchurian",
@@ -521,7 +521,7 @@
             "description": "Crispy battered cauliflower florets tossed in a savory, tangy soy-garlic and ginger Manchurian sauce.",
             "diet": "veg",
             "price": 13.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1356-83fc84c2/photo-1577186912275-4f74c57458ef.jpeg"
+            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chilli-paneer",
@@ -529,7 +529,7 @@
             "description": "Golden-fried cottage cheese cubes stir-fried with bell peppers, onions, green chilies, and bold soy-garlic sauce.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1357-a564c96b/photo-1690401767645-595de0e0e5f8.jpeg"
+            "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80"
           }
         ]
       },
@@ -543,7 +543,7 @@
             "description": "Wok-tossed Hakka noodles loaded with tender chicken, juicy shrimp, scrambled egg, crisp veggies, and savory soy-garlic sauce.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1358-36855878/photo-1781332151409-42280f11408e.jpeg"
+            "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "fried-rice-chicken-shrimp-egg",
@@ -551,7 +551,7 @@
             "description": "Aromatic wok-fried rice tossed with tender chicken, shrimp, scrambled egg, scallions, and savory Indo-Chinese seasonings.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1359-576dd4ce/photo-1672856399675-8c099efbe0e2.jpeg"
+            "image": "https://images.unsplash.com/photo-1627308595186-e6bb36712645?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chilli-chicken",
@@ -559,7 +559,7 @@
             "description": "Crispy marinated chicken bites wok-tossed with fresh green chilies, bell peppers, onions, and a spicy soy-garlic glaze.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1360-7b4a4366/photo-1603496987351-f84a3ba5ec85.jpeg"
+            "image": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-manchurian",
@@ -567,7 +567,7 @@
             "description": "Tender crispy chicken pieces simmered in a rich, savory ginger-garlic and soy Manchurian sauce with spring onions.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1361-68f433df/photo-1750190624738-388a95f67131.jpeg"
+            "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }
@@ -592,7 +592,7 @@
             "description": "Fresh cottage cheese cubes tossed with crisp bell peppers, onions, and tomatoes in a bold gravy.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1357-a564c96b/photo-1690401767645-595de0e0e5f8.jpeg"
+            "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "mixed-veg-special",
@@ -600,7 +600,7 @@
             "description": "Cauliflower, bell pepper, green peas, and corn tossed in a spicy tangy sauce.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1364-a7213335/photo-1627906296851-6d9c5e4db592.jpeg"
+            "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "paneer-butter-masala",
@@ -608,7 +608,7 @@
             "description": "Soft cubes of paneer simmered in a velvety, mildly sweet tomato, butter, and cashew cream sauce.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1365-307df9c4/photo-1631452180519-c014fe946bc7.jpeg"
+            "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "dal-makhni",
@@ -616,7 +616,7 @@
             "description": "Whole black lentils and kidney beans slow-cooked overnight with butter, cream, ginger, and aromatic spices.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1366-6eb61bb0/photo-1697155406121-85aac6236000.jpeg"
+            "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "dal-tadka",
@@ -624,7 +624,7 @@
             "description": "Yellow lentils simmered until tender and finished with a sizzling tempering of cumin seeds, garlic, tomatoes, and ghee.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1367-f5717fc4/photo-1788603092417-a01e665e0ab2.jpeg"
+            "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chole-masala",
@@ -632,7 +632,7 @@
             "description": "Tender chickpeas cooked in a robust, tangy onion-tomato gravy infused with roasted cumin, coriander, and traditional Punjabi spices.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1368-a75f304f/photo-1708782343809-0050c38b3a1a.jpeg"
+            "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "bhindi-do-pyaza",
@@ -640,7 +640,7 @@
             "description": "Fresh okra stir-fried with double the onions, tomatoes, ginger, and warm homestyle spices.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1369-1fcd53db/photo-1788621138183-dda1ef14b032.jpeg"
+            "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "mushroom-do-pyaza",
@@ -648,7 +648,7 @@
             "description": "Button mushrooms cooked with caramelized and sautéed onions in a rich, spiced tomato-onion masala.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1370-d77095b5/photo-1722262796539-64709c717425.jpeg"
+            "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "palak-paneer",
@@ -656,7 +656,7 @@
             "description": "Soft cottage cheese cubes simmered in a smooth, vibrant puree of fresh spinach tempered with garlic and mild spices.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1371-c2b99ada/photo-1589647363585-f4a7d3877b10.jpeg"
+            "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "paneer-lababdar",
@@ -664,7 +664,7 @@
             "description": "Cottage cheese cubes cooked in a rich, creamy onion-tomato gravy enriched with grated paneer and aromatic spices.",
             "diet": "veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1372-0e0790aa/photo-1588166524941-3bf61a9c41db.jpeg"
+            "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "tawa-soya-chaap",
@@ -672,7 +672,7 @@
             "description": "Tender soya chaap tossed in a thick, spicy onion, pepper, and tomato masala.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1373-cf812450/photo-1631292784640-2b24be784d5d.jpeg"
+            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
           }
         ]
       },
@@ -686,7 +686,7 @@
             "description": "Tender chicken pieces stir-fried with bell peppers, onions, and tomatoes in a bold, freshly roasted kadai spice blend.",
             "diet": "non-veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1374-e8bd66d5/photo-1710091691780-c7eb0dc50cf8.jpeg"
+            "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-tikka-masala",
@@ -694,7 +694,7 @@
             "description": "Tandoor-roasted chicken tikka simmered in a rich, spiced tomato-onion cream sauce.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1375-62a7b2df/photo-1707448829764-9474458021ed.jpeg"
+            "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "butter-chicken",
@@ -702,7 +702,7 @@
             "description": "Tandoori chicken pieces simmered in a smooth, creamy tomato and butter gravy with subtle aromatic spices.",
             "diet": "non-veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1376-b3d31798/photo-1603894584373-5ac82b2ae398.jpeg"
+            "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "fish-coconut-curry",
@@ -710,7 +710,7 @@
             "description": "Tender fish fillets simmered in a fragrant, mildly spiced coconut milk gravy tempered with curry leaves and mustard seeds.",
             "diet": "non-veg",
             "price": 19.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1377-eee6c2dd/photo-1654863404432-cac67587e25d.jpeg"
+            "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "mutton-rogan-josh",
@@ -718,7 +718,7 @@
             "description": "Succulent bone-in mutton slow-braised in a deeply flavorful, aromatic Kashmiri-style yogurt and warm spice gravy.",
             "diet": "non-veg",
             "price": 22.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1378-e0c8190b/photo-1596797038530-2c107229654b.jpeg"
+            "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "ambarsari-mutton",
@@ -726,7 +726,7 @@
             "description": "Traditional Amritsari-style tender mutton slow-cooked in a rich, hearty onion, garlic, and freshly ground spice masala.",
             "diet": "non-veg",
             "price": 22.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1379-f60a7df7/photo-1606843046080-45bf7a23c39f.jpeg"
+            "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "ambarsari-chicken-curry",
@@ -734,7 +734,7 @@
             "description": "Homestyle Punjabi chicken curry slow-simmered with caramelized onions, tomatoes, ginger, garlic, and fragrant whole spices.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1380-2c4ca58b/photo-1710091691771-96b2e6d17dac.jpeg"
+            "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "kadai-shrimp-curry",
@@ -742,7 +742,7 @@
             "description": "Succulent shrimp tossed with bell peppers, onions, and aromatic spices in a rich, sizzling kadai-style curry.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1498-430bd1b5/16-1.webp"
+            "image": "https://images.unsplash.com/photo-1559737558-245ff29d2b54?auto=format&fit=crop&w=700&q=80"
           }
         ]
       },
@@ -756,7 +756,7 @@
             "description": "Soft, fluffy leavened flatbread baked fresh in the tandoor and brushed with melted butter.",
             "diet": "veg",
             "price": 2.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1291-9519b6cb/photo-1697155406014-04dc649b0953.jpeg"
+            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "garlic-naan",
@@ -764,7 +764,7 @@
             "description": "Tandoor-baked leavened flatbread topped with freshly minced garlic, herbs, and melted butter.",
             "diet": "veg",
             "price": 3.49,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1381-819a2099/photo-1640625314547-aee9a7696589.jpeg"
+            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "kalonji-naan",
@@ -772,7 +772,7 @@
             "description": "Soft tandoori naan topped with aromatic black onion seeds (nigella), fresh herbs, and butter.",
             "diet": "veg",
             "price": 4.49,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1382-619a998d/photo-1655979284091-eea0e93405ee.jpeg"
+            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "lachha-paratha",
@@ -780,7 +780,7 @@
             "description": "Flaky, multi-layered whole wheat flatbread baked crisp in the tandoor and brushed with butter.",
             "diet": "veg",
             "price": 4.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1383-a5286b72/photo-1683533761804-5fc12be0f684.jpeg"
+            "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "tawa-roti",
@@ -788,7 +788,7 @@
             "description": "Soft, wholesome whole-wheat flatbread cooked fresh on a traditional griddle.",
             "diet": "veg",
             "price": 1.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1384-4b91ebe9/photo-1759302307381-bdccf7b35e5d.jpeg"
+            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "bhatura",
@@ -796,7 +796,7 @@
             "description": "Fluffy, golden-fried leavened bread—soft on the inside with a light, airy crisp.",
             "diet": "veg",
             "price": 3.49,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1304-7f56dea0/photo-1788602564560-9bcbf0f9acb6.jpeg"
+            "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }
@@ -820,7 +820,7 @@
             "description": "Fragrant long-grain basmati rice layered with spiced seasonal vegetables, caramelized onions, and mint, served with raita.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1387-bf6d91e8/photo-1630409346824-4f0e7b080087.jpeg"
+            "image": "https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-biryani",
@@ -828,7 +828,7 @@
             "description": "Aromatic basmati rice cooked with tender marinated chicken, warm whole spices, and fried onions, served with raita.",
             "diet": "non-veg",
             "price": 18.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1290-0a4a47be/photo-1631515243349-e0cb75fb8d3a.jpeg"
+            "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "ghee-mutton-biryani",
@@ -836,7 +836,7 @@
             "description": "Succulent mutton pieces and fragrant basmati rice cooked with pure ghee, caramelized onions, and traditional biryani spices, served with raita.",
             "diet": "non-veg",
             "price": 22.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1388-9bed7fb9/photo-1633945274309-2c16c9682a8c.jpeg"
+            "image": "https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "prawn-biryani",
@@ -844,7 +844,7 @@
             "description": "Juicy, spiced prawns layered with aromatic basmati rice, fresh herbs, and caramelized onions, served with raita.",
             "diet": "non-veg",
             "price": 22.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1389-aa25523a/photo-1562967915-6ba607ff7d05.jpeg"
+            "image": "https://images.unsplash.com/photo-1559737558-245ff29d2b54?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }
@@ -868,7 +868,7 @@
             "description": "Crisp, flaky tandoor-baked Amritsari flatbread stuffed with spiced mashed potatoes, onions, and fresh cilantro, served with chole and chutney.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1392-883da9b5/photo-1788538397295-41114c76044d.jpeg"
+            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "paneer-kulcha",
@@ -876,7 +876,7 @@
             "description": "Golden tandoori kulcha generously stuffed with spiced grated cottage cheese and herbs, served with hearty chole and tangy chutney.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1291-9519b6cb/photo-1697155406014-04dc649b0953.jpeg"
+            "image": "https://images.unsplash.com/photo-1781332146569-9c5093bc2ca5?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "gobi-kulcha",
@@ -884,7 +884,7 @@
             "description": "Crisp clay-oven flatbread filled with finely grated, spiced cauliflower and fresh coriander, served with chole and chutney.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1393-d5c235ed/photo-1794468519645-24bb71ee2c2f.jpeg"
+            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "dry-fruit-kulcha",
@@ -892,7 +892,7 @@
             "description": "Rich, flaky tandoori kulcha stuffed with a sweet and savory blend of paneer, cashews, almonds, raisins, and aromatic spices.",
             "diet": "veg",
             "price": 18.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1394-f94b5508/photo-1772758632889-b3518f24a4a7.jpeg"
+            "image": "https://images.unsplash.com/photo-1781332146569-9c5093bc2ca5?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "mixed-kulcha",
@@ -900,7 +900,7 @@
             "description": "Crisp Amritsari kulcha loaded with a flavorful medley of spiced potatoes, paneer, cauliflower, and onions, served with chole and chutney.",
             "diet": "veg",
             "price": 18.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1382-619a998d/photo-1655979284091-eea0e93405ee.jpeg"
+            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "sity-kulcha-spicy",
@@ -908,7 +908,7 @@
             "description": "Fiery Amritsari-style stuffed kulcha packed with bold green chilies, tangy spices, and mashed potatoes, served with chole.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1384-4b91ebe9/photo-1759302307381-bdccf7b35e5d.jpeg"
+            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "bheega-kulcha",
@@ -916,7 +916,7 @@
             "description": "Soft kulcha soaked in rich, spiced chickpea gravy and topped with fresh onions, tangy chutney, and warm masala.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1304-7f56dea0/photo-1788602564560-9bcbf0f9acb6.jpeg"
+            "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "saag-with-makki-ki-roti",
@@ -924,7 +924,7 @@
             "description": "Traditional Punjabi slow-cooked mustard greens tempered with garlic and ghee, served with two rustic golden cornmeal flatbreads.",
             "diet": "veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1371-c2b99ada/photo-1589647363585-f4a7d3877b10.jpeg"
+            "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "nutri-kulcha",
@@ -932,7 +932,7 @@
             "description": "Spiced, richly simmered soya chunks in a bold Punjabi gravy served alongside soft, butter-toasted kulchas and pickled onions.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1395-3b514668/photo-1516714435131-44d6b64dc6a2.jpeg"
+            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "mutton-keema-kulcha",
@@ -940,7 +940,7 @@
             "description": "Crisp, flaky tandoori kulcha stuffed with savory spiced minced mutton and fresh herbs, served with gravy and chutney.",
             "diet": "non-veg",
             "price": 19.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1396-ecbeffe6/photo-1631875962715-e36c2d5189ca.jpeg"
+            "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-keema-kulcha",
@@ -948,7 +948,7 @@
             "description": "Golden tandoor-baked kulcha filled with flavorful spiced minced chicken and cilantro, served with gravy and chutney.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1397-3be1911a/photo-1620374230614-0ba831289903.jpeg"
+            "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }
@@ -972,7 +972,7 @@
             "description": "Steamed, fluffy long-grain white basmati rice.",
             "diet": "veg",
             "price": 3.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1400-b8474d38/photo-1705147289789-6df2593f1b1e.jpeg"
+            "image": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "jeera-rice",
@@ -980,7 +980,7 @@
             "description": "Fragrant basmati rice tempered with roasted cumin seeds and a touch of ghee.",
             "diet": "veg",
             "price": 4.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1401-94b7d6f4/photo-1789991184293-224a84e41900.jpeg"
+            "image": "https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "fries",
@@ -988,7 +988,7 @@
             "description": "Classic crispy golden-fried potato fries, lightly salted.",
             "diet": "veg",
             "price": 5.49,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1402-0b139423/photo-1688978181542-87a886a16fbe.jpeg"
+            "image": "https://images.unsplash.com/photo-1615485290836-4ebcebf44aaf?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "peri-peri-fries",
@@ -996,7 +996,7 @@
             "description": "Classic crispy golden-fried potato fries, lightly salted.",
             "diet": "veg",
             "price": 6.49,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1402-0b139423/photo-1688978181542-87a886a16fbe.jpeg"
+            "image": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "cheesy-fries",
@@ -1004,7 +1004,7 @@
             "description": "Classic crispy golden-fried potato fries, lightly salted.",
             "diet": "veg",
             "price": 7.49,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1402-0b139423/photo-1688978181542-87a886a16fbe.jpeg"
+            "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "garlic-parm-fries",
@@ -1012,7 +1012,7 @@
             "description": "Classic crispy golden-fried potato fries, lightly salted.",
             "diet": "veg",
             "price": 7.49,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1402-0b139423/photo-1688978181542-87a886a16fbe.jpeg"
+            "image": "https://images.unsplash.com/photo-1615485290836-4ebcebf44aaf?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }
@@ -1036,7 +1036,7 @@
             "description": "Soft, warm milk-solid dumplings fried golden and soaked in fragrant cardamom and rose-water syrup.",
             "diet": "veg",
             "price": 2.49,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1409-4d9585eb/photo-1593701461250-d7b22dfd3a77.jpeg"
+            "image": "https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "rasmalai",
@@ -1044,7 +1044,7 @@
             "description": "Delicate, spongy cottage cheese patties chilled in sweet, saffron- and cardamom-infused milk, garnished with pistachios.",
             "diet": "veg",
             "price": 2.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1412-b572db7b/rasmalai_can_recipe.webp"
+            "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "tiramisu",
@@ -1052,7 +1052,7 @@
             "description": "Classic Italian layered dessert with espresso-soaked ladyfingers, creamy mascarpone, and a dusting of cocoa powder.",
             "diet": "veg",
             "price": 3.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1410-13d4d641/photo-1571877227200-a0d98ea607e9.jpeg"
+            "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chocolate-brownie",
@@ -1060,7 +1060,7 @@
             "description": "Rich, fudgy baked chocolate brownie with a crisp top and decadent chocolate flavor, served with vanilla ice cream.",
             "diet": "veg",
             "price": 4.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1411-548ce63c/photo-1702827402870-7c33dc7b67be.jpeg"
+            "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }
@@ -1104,7 +1104,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1415-9ea77493/photo-1534308983496-4fabb1a015ee.jpeg"
+            "image": "https://images.unsplash.com/photo-1618213837799-25d5552820d3?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "hawaiian",
@@ -1130,7 +1130,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1416-99eb61b4/photo-1565299624946-b28f40a0ae38.jpeg"
+            "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "veggie-lover",
@@ -1156,7 +1156,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1417-3ce4847a/photo-1513104890138-7c749659a591.jpeg"
+            "image": "https://images.unsplash.com/photo-1788537894898-6e90a3abeea1?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "works",
@@ -1182,7 +1182,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1418-8fd8ce2c/photo-1604382354936-07c5d9983bd3.jpeg"
+            "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "meat-lover",
@@ -1208,7 +1208,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1419-e3699f6f/photo-1613564834361-9436948817d1.jpeg"
+            "image": "https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-bacon-ranch",
@@ -1234,7 +1234,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1420-e794349c/photo-1769521140317-5c6dcd1266e7.jpeg"
+            "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "paneer-tikka-pizza",
@@ -1260,7 +1260,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1421-ae5981a8/photo-1593504049359-74330189a345.jpeg"
+            "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "butter-chicken-pizza",
@@ -1286,7 +1286,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1422-1600c0d1/photo-1574071318508-1cdbab80d002.jpeg"
+            "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "all-meat",
@@ -1312,7 +1312,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1423-30b8731b/photo-1769458313988-2cd932ab2777.jpeg"
+            "image": "https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=700&q=80"
           }
         ]
       },
@@ -1344,7 +1344,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1424-5933f0df/photo-1789991184548-ad55507c8da2.jpeg"
+            "image": "https://images.unsplash.com/photo-1573821663912-569905455b1c?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "cheese-bread",
@@ -1352,7 +1352,7 @@
             "description": "Warm, golden-baked bread topped with melted mozzarella and cheddar cheese and Italian herbs, served with marinara sauce.",
             "diet": "veg",
             "price": 9.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1425-fd149deb/photo-1619535860434-ba1d8fa12536.jpeg"
+            "image": "https://images.unsplash.com/photo-1573821663912-569905455b1c?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-wings",
@@ -1360,7 +1360,7 @@
             "description": "Crispy, juicy chicken wings tossed in your choice of savory or spicy sauce, served with cool dipping sauce.",
             "diet": "non-veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1426-9e5ef2f4/photo-1567620832903-9fc6debc209f.jpeg"
+            "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-strips",
@@ -1368,7 +1368,7 @@
             "description": "Crispy, golden-breaded tender chicken breast strips served hot with your choice of dipping sauce.",
             "diet": "non-veg",
             "price": 13.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1427-9bcbc984/photo-1562967914-608f82629710.jpeg"
+            "image": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=80"
           }
         ]
       },
@@ -1382,7 +1382,7 @@
             "description": "Al dente penne pasta tossed in a rich, creamy Parmesan and garlic Alfredo sauce.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1428-f672abe0/photo-1645112411341-6c4fd023714a.jpeg"
+            "image": "https://images.unsplash.com/photo-1662478838323-2b4d9dba8ce8?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "penne-arrabbiata",
@@ -1390,7 +1390,7 @@
             "description": "Penne pasta tossed in a zesty, spicy crushed tomato, garlic, and red chili pepper sauce.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1429-672157d3/photo-1555949258-eb67b1ef0ceb.jpeg"
+            "image": "https://images.unsplash.com/photo-1621996346565-e3d5d628169e?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "tandoori-pasta",
@@ -1398,7 +1398,7 @@
             "description": "Penne pasta tossed in a smoky, creamy tandoori-spiced tomato sauce with sautéed bell peppers and onions.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1430-cf93b89d/photo-1709201417401-5c72ed84f191.jpeg"
+            "image": "https://images.unsplash.com/photo-1662478838323-2b4d9dba8ce8?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "chicken-penne-alfredo",
@@ -1406,7 +1406,7 @@
             "description": "Al dente penne pasta tossed in a rich, creamy Parmesan and garlic Alfredo sauce.",
             "diet": "non-veg",
             "price": 18.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1428-f672abe0/photo-1645112411341-6c4fd023714a.jpeg"
+            "image": "https://images.unsplash.com/photo-1662478838323-2b4d9dba8ce8?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "butter-chicken-pasta",
@@ -1414,7 +1414,7 @@
             "description": "Fusion favorite featuring penne pasta and tender chicken simmered in our signature creamy butter chicken sauce.",
             "diet": "non-veg",
             "price": 18.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1432-9f5a5e63/photo-1693820206774-d4a769355142.jpeg"
+            "image": "https://images.unsplash.com/photo-1621996346565-e3d5d628169e?auto=format&fit=crop&w=700&q=80"
           },
           {
             "id": "fish-and-chips",
@@ -1422,7 +1422,7 @@
             "description": "Crispy golden beer-battered fish fillets served with thick-cut fries, tartar sauce, and lemon.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://hillsidepizzaxambarsarikulcha.odoo.com/web/image/1433-7933ebd7/photo-1579208030886-b937da0925dc.jpeg"
+            "image": "https://images.unsplash.com/photo-1697748836791-9ddf7e616ece?auto=format&fit=crop&w=700&q=80"
           }
         ]
       }

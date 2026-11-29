@@ -1,5 +1,6 @@
 import React from 'react';
 import { HOME_CONTENT } from '../../data/content';
+import { Reveal, RevealGroup, RevealItem, MotionCard } from '../../lib/motion';
 import { Sparkles, Utensils, ShieldCheck, Heart } from 'lucide-react';
 
 export const WhyChoose: React.FC = () => {
@@ -15,7 +16,7 @@ export const WhyChoose: React.FC = () => {
   return (
     <section aria-labelledby="why-choose-heading" className="py-16 sm:py-24 bg-paper border-b border-sand/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <Reveal className="text-center max-w-2xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 text-xs font-sans font-bold tracking-widest uppercase text-tomato mb-2">
             <span className="w-6 h-px bg-tomato" />
             <span>Our Foundation</span>
@@ -27,28 +28,29 @@ export const WhyChoose: React.FC = () => {
           <p className="font-sans text-sm sm:text-base text-charcoal/70 mt-2">
             {subtitle}
           </p>
-        </div>
+        </Reveal>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+        <RevealGroup className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
           {pillars.map((pillar, idx) => (
-            <div
-              key={pillar.title}
-              className="p-6 rounded-card bg-cream/70 border border-sand/70 shadow-warm-sm flex flex-col justify-between hover:border-sand transition-colors"
-            >
-              <div>
-                <div className="w-12 h-12 rounded-2xl bg-paper border border-sand/80 shadow-warm-sm flex items-center justify-center mb-5">
-                  {icons[idx]}
+            <RevealItem key={pillar.title} className="h-full">
+              <MotionCard
+                className="p-6 rounded-card bg-cream/70 border border-sand/70 shadow-warm-sm hover:shadow-card-hover hover:border-sand flex flex-col justify-between h-full transition-all"
+              >
+                <div>
+                  <div className="w-12 h-12 rounded-2xl bg-paper border border-sand/80 shadow-warm-sm flex items-center justify-center mb-5">
+                    {icons[idx]}
+                  </div>
+                  <h3 className="font-serif font-bold text-xl text-charcoal mb-2">
+                    {pillar.title}
+                  </h3>
+                  <p className="font-sans text-sm text-charcoal/75 leading-relaxed text-pretty">
+                    {pillar.description}
+                  </p>
                 </div>
-                <h3 className="font-serif font-bold text-xl text-charcoal mb-2">
-                  {pillar.title}
-                </h3>
-                <p className="font-sans text-sm text-charcoal/75 leading-relaxed text-pretty">
-                  {pillar.description}
-                </p>
-              </div>
-            </div>
+              </MotionCard>
+            </RevealItem>
           ))}
-        </div>
+        </RevealGroup>
       </div>
     </section>
   );
