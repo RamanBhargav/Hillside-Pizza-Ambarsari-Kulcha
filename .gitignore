@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Production output
+dist/
+
+# Test artifacts & coverage
+test-results/
+playwright-report/
+coverage/
+
+# OS and Editor
+.DS_Store
+Thumbs.db
+*.local
+.env*.local
+.vscode/
+.idea/

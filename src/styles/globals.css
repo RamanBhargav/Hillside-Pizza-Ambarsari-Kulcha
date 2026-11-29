@@ -1,0 +1,75 @@
+@import '@fontsource/fraunces/600.css';
+@import '@fontsource/fraunces/700.css';
+@import '@fontsource/fraunces/800.css';
+@import '@fontsource/dm-sans/400.css';
+@import '@fontsource/dm-sans/500.css';
+@import '@fontsource/dm-sans/600.css';
+@import '@fontsource/dm-sans/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #FBF5EA;
+  --paper: #FFFDF8;
+  --charcoal: #1E1A17;
+  --tomato: #C8321F;
+  --orange: #E8892B;
+  --leaf: #4F6B3A;
+  --sand: #EADFCB;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--cream);
+    color: var(--charcoal);
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* Fluid headings */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fraunces', Georgia, serif;
+    color: var(--charcoal);
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+  }
+
+  /* Focus styling */
+  :focus-visible {
+    outline: 2px solid var(--tomato);
+    outline-offset: 2px;
+  }
+
+  /* Scroll margin for sticky headers */
+  section[id], div[id] {
+    scroll-margin-top: 130px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  /* Hide scrollbar for clean category chip bar */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

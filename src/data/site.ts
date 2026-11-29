@@ -1,0 +1,38 @@
+export const SITE = {
+  name: 'Hillside Pizza & Ambarsari Kulcha',
+  shortName: 'Hillside',
+  owner: 'Lovepreet Singh',
+  tagline: 'Authentic Flavours & Handcrafted Perfection',
+  badge: '100% Fresh Baked daily in authentic clay ovens & stone pizza ovens',
+  address: {
+    street: '575 Main Street, Unit 4',
+    city: 'Dartmouth',
+    province: 'NS',
+    postalCode: 'B2W 6A4',
+    country: 'Canada',
+    full: '575 Main Street, Unit 4, Dartmouth, NS B2W 6A4, Canada',
+    googleMapsUrl: 'https://maps.google.com/?q=575+Main+Street+Unit+4+Dartmouth+NS+B2W+6A4+Canada',
+    embedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2836.3683232822184!2d-63.504286123472914!3d44.691884484673894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4b5a23f46fef9be3%3A0xe6aa2215c92c5a08!2s575%20Main%20St%20%234%2C%20Dartmouth%2C%20NS%20B2W%206A4!5e0!3m2!1sen!2sca!4v1700000000000!5m2!1sen!2sca',
+  },
+  contact: {
+    phone: '+1 902-444-8224',
+    phoneHref: 'tel:+19024448224',
+    whatsAppNumber: '19024448224',
+    email: 'Ambarsarirestaurantdartmouth@gmail.com',
+    emailHref: 'mailto:Ambarsarirestaurantdartmouth@gmail.com',
+  },
+  hours: {
+    label: 'Kitchen Hours',
+    days: [
+      { day: 'Monday', time: '10:00 AM – 10:00 PM', open: true, startHour: 10, endHour: 22 },
+      { day: 'Tuesday', time: '10:00 AM – 10:00 PM', open: true, startHour: 10, endHour: 22 },
+      { day: 'Wednesday', time: '10:00 AM – 10:00 PM', open: true, startHour: 10, endHour: 22 },
+      { day: 'Thursday', time: '10:00 AM – 10:00 PM', open: true, startHour: 10, endHour: 22 },
+      { day: 'Friday', time: '10:00 AM – 10:00 PM', open: true, startHour: 10, endHour: 22 },
+      { day: 'Saturday', time: 'Closed', open: false, startHour: 0, endHour: 0 },
+      { day: 'Sunday', time: 'Closed', open: false, startHour: 0, endHour: 0 },
+    ],
+    timezone: 'America/Halifax',
+  },
+  url: import.meta.env?.VITE_SITE_URL || 'https://example.com',
+};

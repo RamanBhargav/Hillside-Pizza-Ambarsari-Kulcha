@@ -1,0 +1,26 @@
+{
+  "name": "Hillside Pizza & Ambarsari Kulcha",
+  "short_name": "Hillside",
+  "description": "Authentic clay-oven Amritsari stuffed kulchas and stone-baked gourmet pizzas in Dartmouth, Nova Scotia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF5EA",
+  "theme_color": "#FBF5EA",
+  "icons": [
+    {
+      "src": "/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/brand/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

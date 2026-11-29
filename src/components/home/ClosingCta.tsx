@@ -1,0 +1,43 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { HOME_CONTENT } from '../../data/content';
+import { getWhatsAppLink } from '../../lib/whatsapp';
+import { ArrowRight, MessageSquare } from 'lucide-react';
+
+export const ClosingCta: React.FC = () => {
+  const { title, lead } = HOME_CONTENT.closingCta;
+
+  return (
+    <section aria-labelledby="closing-cta-heading" className="py-20 sm:py-28 bg-cream relative overflow-hidden">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+        <h2 id="closing-cta-heading" className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-charcoal tracking-tight mb-4">
+          {title}
+        </h2>
+
+        <p className="font-sans text-base sm:text-lg text-charcoal/75 leading-relaxed max-w-2xl mx-auto mb-8">
+          {lead}
+        </p>
+
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <Link
+            to="/menu"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-charcoal text-paper font-sans font-semibold text-base hover:bg-tomato transition-all duration-200 shadow-warm active:scale-98 group"
+          >
+            <span>View Our Menu</span>
+            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+          </Link>
+
+          <a
+            href={getWhatsAppLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-paper border border-sand text-charcoal font-sans font-semibold text-base hover:border-tomato hover:text-tomato transition-all duration-200 shadow-warm-sm active:scale-98"
+          >
+            <MessageSquare className="w-4 h-4 text-leaf" />
+            <span>Order on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+};

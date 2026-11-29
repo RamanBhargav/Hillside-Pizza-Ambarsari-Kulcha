@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hillside Pizza &amp; Ambarsari Kulcha | Dartmouth, NS</title>
+    <meta name="description" content="Authentic clay-oven Amritsari stuffed kulchas and handcrafted stone-baked gourmet pizzas in Dartmouth, Nova Scotia. 100% fresh daily preparation." />
+    <meta name="theme-color" content="#FBF5EA" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Critical CSS for Inline Loader and App Foundation -->
+    <style>
+      :root {
+        --cream: #FBF5EA;
+        --paper: #FFFDF8;
+        --charcoal: #1E1A17;
+        --tomato: #C8321F;
+        --orange: #E8892B;
+        --leaf: #4F6B3A;
+        --sand: #EADFCB;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: var(--cream);
+        color: var(--charcoal);
+        font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+        overflow-x: hidden;
+      }
+      /* Inline App Loader */
+      #app-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--cream);
+        transition: opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.35s ease;
+      }
+      #app-loader.loaded {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .loader-emblem {
+        width: 88px;
+        height: 88px;
+        margin-bottom: 16px;
+      }
+      .loader-rim {
+        stroke-dasharray: 280;
+        stroke-dashoffset: 280;
+        animation: drawRim 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .loader-ridge {
+        stroke-dasharray: 120;
+        stroke-dashoffset: 120;
+        animation: drawRidge 1s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
+      }
+      .loader-fade-in {
+        opacity: 0;
+        animation: fadeIn 0.8s ease 0.5s forwards;
+      }
+      .loader-text {
+        font-family: 'Fraunces', Georgia, serif;
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: 0.15em;
+        color: var(--charcoal);
+        opacity: 0;
+        transform: translateY(6px);
+        animation: slideUpFade 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.6s forwards;
+      }
+      .loader-subtext {
+        font-family: 'DM Sans', system-ui, sans-serif;
+        font-size: 9px;
+        font-weight: 600;
+        letter-spacing: 0.25em;
+        color: var(--tomato);
+        text-transform: uppercase;
+        margin-top: 4px;
+        opacity: 0;
+        animation: slideUpFade 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.75s forwards;
+      }
+      .loader-bar-wrap {
+        width: 140px;
+        height: 3px;
+        background-color: var(--sand);
+        border-radius: 9999px;
+        margin-top: 20px;
+        overflow: hidden;
+      }
+      .loader-bar {
+        height: 100%;
+        width: 0%;
+        background-color: var(--tomato);
+        border-radius: 9999px;
+        transition: width 0.3s ease;
+      }
+      @keyframes drawRim {
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes drawRidge {
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes fadeIn {
+        to { opacity: 1; }
+      }
+      @keyframes slideUpFade {
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .loader-rim, .loader-ridge, .loader-fade-in, .loader-text, .loader-subtext {
+          animation: none !important;
+          stroke-dashoffset: 0 !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+    </style>
+    <noscript>
+      <style>
+        #app-loader { display: none !important; }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <!-- Inline Initial Loader -->
+    <div id="app-loader" role="status" aria-live="polite">
+      <div class="loader-emblem">
+        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+          <circle class="loader-rim" cx="50" cy="50" r="44" stroke="#E8892B" stroke-width="4" fill="#FBF5EA" stroke-dasharray="8 2" />
+          <path class="loader-fade-in" d="M 14 50 A 36 36 0 0 1 86 50 Z" fill="#E8892B" fill-opacity="0.25" />
+          <circle class="loader-fade-in" cx="50" cy="50" r="22" fill="#E8892B" fill-opacity="0.3" />
+          <ellipse class="loader-fade-in" cx="36" cy="36" rx="2.2" ry="1.2" transform="rotate(-25 36 36)" fill="#1E1A17" />
+          <ellipse class="loader-fade-in" cx="48" cy="28" rx="2.2" ry="1.2" transform="rotate(15 48 28)" fill="#1E1A17" />
+          <ellipse class="loader-fade-in" cx="62" cy="34" rx="2.2" ry="1.2" transform="rotate(-35 62 34)" fill="#1E1A17" />
+          <path class="loader-ridge" d="M 6 52 Q 28 38 48 48 T 88 46 L 88 50 A 42 42 0 0 1 12 78 Z" fill="#C8321F" stroke="#C8321F" stroke-width="2" />
+          <path class="loader-fade-in" d="M 10 58 Q 32 46 54 54 T 92 52 L 92 56 A 44 44 0 0 1 10 74 Z" fill="#1E1A17" />
+        </svg>
+      </div>
+      <div class="loader-text">HILLSIDE</div>
+      <div class="loader-subtext">Pizza &amp; Ambarsari Kulcha</div>
+      <div class="loader-bar-wrap">
+        <div id="loader-progress" class="loader-bar"></div>
+      </div>
+      <span class="sr-only" style="position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0;">Loading Hillside Pizza &amp; Ambarsari Kulcha...</span>
+    </div>
+
+    <script>
+      // Immediate check: skip loader if already seen in current session
+      if (sessionStorage.getItem('hillside_visited')) {
+        var loader = document.getElementById('app-loader');
+        if (loader) {
+          loader.style.display = 'none';
+        }
+      }
+    </script>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,385 @@
+[
+  {
+    "id": "street-bites-appetizers",
+    "number": 1,
+    "name": "STREET BITES & APPETIZERS",
+    "slug": "street-bites-appetizers",
+    "itemCount": 13,
+    "items": [
+      { "id": "samosa-cigar", "name": "Samosa Cigar", "price": 8.99, "diet": "veg", "servingNote": "3 pcs" },
+      { "id": "veg-samosa", "name": "Veg Samosa", "price": 2.49, "diet": "veg" },
+      { "id": "golgappa", "name": "Golgappa", "price": 8.99, "diet": "veg", "servingNote": "9 puris" },
+      { "id": "dahi-puri", "name": "Dahi Puri", "price": 9.99, "diet": "veg" },
+      { "id": "tikki-chaat", "name": "Tikki Chaat", "price": 9.99, "diet": "veg" },
+      { "id": "chole-bhature", "name": "Chole Bhature", "price": 14.99, "diet": "veg" },
+      { "id": "paneer-bhature", "name": "Paneer Bhature", "price": 16.99, "diet": "veg" },
+      { "id": "samosa-poutine", "name": "Samosa Poutine", "price": 10.99, "diet": "veg" },
+      { "id": "ambarsari-fish-pakoda", "name": "Ambarsari Fish Pakoda", "price": 16.99, "diet": "non-veg", "servingNote": "8 pcs" },
+      { "id": "chicken-samosa", "name": "Chicken Samosa", "price": 3.49, "diet": "non-veg" },
+      { "id": "veg-springroll", "name": "Veg Springroll", "price": 7.99, "diet": "veg" },
+      { "id": "honey-chilli-potatoes", "name": "Honey Chilli Potatoes", "price": 10.99, "diet": "veg" },
+      { "id": "dragon-fire-lollipops", "name": "Dragon Fire Lollipops", "price": 15.99, "diet": "non-veg" }
+    ]
+  },
+  {
+    "id": "momo-bar",
+    "number": 2,
+    "name": "MOMO BAR",
+    "slug": "momo-bar",
+    "itemCount": 4,
+    "items": [
+      {
+        "id": "steamed-momos",
+        "name": "Steamed Momos",
+        "diet": "veg",
+        "variantKind": "diet",
+        "variants": [
+          { "label": "Veg", "price": 12.99 },
+          { "label": "Non-Veg", "price": 13.99 }
+        ]
+      },
+      {
+        "id": "crispy-fried-momos",
+        "name": "Crispy Fried Momos",
+        "diet": "veg",
+        "variantKind": "diet",
+        "variants": [
+          { "label": "Veg", "price": 13.99 },
+          { "label": "Non-Veg", "price": 14.99 }
+        ]
+      },
+      {
+        "id": "malai-momos",
+        "name": "Malai Momos",
+        "diet": "veg",
+        "variantKind": "diet",
+        "variants": [
+          { "label": "Veg", "price": 14.99 },
+          { "label": "Non-Veg", "price": 15.99 }
+        ]
+      },
+      {
+        "id": "little-dragon-momos",
+        "name": "Little Dragon Momos",
+        "diet": "veg",
+        "variantKind": "diet",
+        "variants": [
+          { "label": "Veg", "price": 14.99 },
+          { "label": "Non-Veg", "price": 15.99 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "straight-outta-tandoor",
+    "number": 3,
+    "name": "STRAIGHT OUTTA TANDOOR",
+    "slug": "straight-outta-tandoor",
+    "itemCount": 12,
+    "items": [
+      { "id": "malai-soya-chaap", "name": "Malai Soya Chaap", "price": 16.99, "diet": "veg" },
+      { "id": "tandoori-soya-chaap", "name": "Tandoori Soya Chaap", "price": 15.99, "diet": "veg" },
+      { "id": "achari-soya-chaap", "name": "Achari Soya Chaap", "price": 15.99, "diet": "veg" },
+      { "id": "paneer-tikka", "name": "Paneer Tikka", "price": 16.99, "diet": "veg" },
+      { "id": "malai-paneer-tikka", "name": "Malai Paneer Tikka", "price": 17.99, "diet": "veg" },
+      {
+        "id": "tandoori-chicken",
+        "name": "Tandoori Chicken",
+        "diet": "non-veg",
+        "variantKind": "portion",
+        "variants": [
+          { "label": "Half", "price": 16.99 },
+          { "label": "Whole", "price": 28.99 }
+        ]
+      },
+      { "id": "bhathi-chicken", "name": "Bhathi Chicken", "price": 17.99, "diet": "non-veg" },
+      { "id": "lamb-chops", "name": "Lamb Chops", "price": 26.99, "diet": "non-veg" },
+      { "id": "ambarsari-tandoori-fish-basa", "name": "Ambarsari Tandoori Fish (Basa)", "price": 18.99, "diet": "non-veg" },
+      { "id": "chicken-seekh-kebab", "name": "Chicken Seekh Kebab", "price": 16.99, "diet": "non-veg" },
+      { "id": "mutton-seekh-kebab", "name": "Mutton Seekh Kebab", "price": 18.99, "diet": "non-veg" },
+      { "id": "non-veg-platter", "name": "Non-Veg Platter", "price": 29.99, "diet": "non-veg" }
+    ]
+  },
+  {
+    "id": "south-indian-tiffin",
+    "number": 4,
+    "name": "SOUTH INDIAN TIFFIN",
+    "slug": "south-indian-tiffin",
+    "itemCount": 10,
+    "items": [
+      { "id": "masala-dosa", "name": "Masala Dosa", "price": 12.99, "diet": "veg" },
+      { "id": "ghee-dosa", "name": "Ghee Dosa", "price": 12.99, "diet": "veg" },
+      { "id": "plain-dosa", "name": "Plain Dosa", "price": 10.99, "diet": "veg" },
+      { "id": "idli", "name": "Idli", "price": 8.99, "diet": "veg" },
+      { "id": "vada", "name": "Vada", "price": 10.99, "diet": "veg" },
+      { "id": "mini-uttapams-3", "name": "Mini Uttapams (3)", "price": 13.99, "diet": "veg" },
+      { "id": "paneer-dosa", "name": "Paneer Dosa", "price": 14.99, "diet": "veg" },
+      { "id": "cheese-dosa", "name": "Cheese Dosa", "price": 14.99, "diet": "veg" },
+      { "id": "chicken-dosa", "name": "Chicken Dosa", "price": 16.99, "diet": "non-veg" },
+      { "id": "egg-dosa", "name": "Egg Dosa", "price": 14.99, "diet": "non-veg" }
+    ]
+  },
+  {
+    "id": "street-burgers-rumali-rolls",
+    "number": 5,
+    "name": "STREET BURGERS & RUMALI ROLLS",
+    "slug": "street-burgers-rumali-rolls",
+    "itemCount": 4,
+    "items": [
+      { "id": "noodle-burger", "name": "Noodle Burger", "price": 10.99, "diet": "veg" },
+      { "id": "aloo-tikki-burger", "name": "Aloo Tikki Burger", "price": 10.99, "diet": "veg" },
+      { "id": "paneer-rumali-wrap", "name": "Paneer Rumali Wrap", "price": 12.99, "diet": "veg" },
+      { "id": "chicken-seekh-kebab-rumali-wrap", "name": "Chicken Seekh Kebab Rumali Wrap", "price": 14.99, "diet": "non-veg" }
+    ]
+  },
+  {
+    "id": "desi-wok-hakka",
+    "number": 6,
+    "name": "DESI WOK & HAKKA",
+    "slug": "desi-wok-hakka",
+    "itemCount": 8,
+    "items": [
+      { "id": "veg-noodles", "name": "Veg Noodles", "price": 13.99, "diet": "veg" },
+      { "id": "veg-fried-rice", "name": "Veg Fried Rice", "price": 13.99, "diet": "veg" },
+      { "id": "gobi-manchurian", "name": "Gobi Manchurian", "price": 13.99, "diet": "veg" },
+      { "id": "chilli-paneer", "name": "Chilli Paneer", "price": 15.99, "diet": "veg" },
+      { "id": "noodles-chicken-shrimp-egg", "name": "Noodles (Chicken, Shrimp & Egg)", "price": 17.99, "diet": "non-veg" },
+      { "id": "fried-rice-chicken-shrimp-egg", "name": "Fried Rice (Chicken, Shrimp & Egg)", "price": 17.99, "diet": "non-veg" },
+      { "id": "chilli-chicken", "name": "Chilli Chicken", "price": 17.99, "diet": "non-veg" },
+      { "id": "chicken-manchurian", "name": "Chicken Manchurian", "price": 17.99, "diet": "non-veg" }
+    ]
+  },
+  {
+    "id": "punjabi-dhaba-curries-breads",
+    "number": 7,
+    "name": "PUNJABI DHABA CURRIES & BREADS",
+    "slug": "punjabi-dhaba-curries-breads",
+    "itemCount": 25,
+    "items": [
+      { "id": "kadai-paneer", "name": "Kadai Paneer", "price": 16.99, "diet": "veg" },
+      { "id": "mixed-veg-special", "name": "Mixed Veg Special", "price": 14.99, "diet": "veg" },
+      { "id": "paneer-butter-masala", "name": "Paneer Butter Masala", "price": 15.99, "diet": "veg" },
+      { "id": "dal-makhni", "name": "Dal Makhni", "price": 14.99, "diet": "veg" },
+      { "id": "dal-tadka", "name": "Dal Tadka", "price": 14.99, "diet": "veg" },
+      { "id": "chole-masala", "name": "Chole Masala", "price": 14.99, "diet": "veg" },
+      { "id": "bhindi-do-pyaza", "name": "Bhindi Do Pyaza", "price": 15.99, "diet": "veg" },
+      { "id": "mushroom-do-pyaza", "name": "Mushroom Do Pyaza", "price": 14.99, "diet": "veg" },
+      { "id": "palak-paneer", "name": "Palak Paneer", "price": 16.99, "diet": "veg" },
+      { "id": "paneer-lababdar", "name": "Paneer Lababdar", "price": 17.99, "diet": "veg" },
+      { "id": "tawa-soya-chaap", "name": "Tawa Soya Chaap", "price": 16.99, "diet": "veg" },
+      { "id": "kadai-chicken", "name": "Kadai Chicken", "price": 16.99, "diet": "non-veg" },
+      { "id": "chicken-tikka-masala", "name": "Chicken Tikka Masala", "price": 17.99, "diet": "non-veg" },
+      { "id": "butter-chicken", "name": "Butter Chicken", "price": 15.99, "diet": "non-veg" },
+      { "id": "fish-coconut-curry", "name": "Fish Coconut Curry", "price": 19.99, "diet": "non-veg" },
+      { "id": "mutton-rogan-josh", "name": "Mutton Rogan Josh", "price": 22.99, "diet": "non-veg" },
+      { "id": "ambarsari-mutton", "name": "Ambarsari Mutton", "price": 22.99, "diet": "non-veg" },
+      { "id": "ambarsari-chicken-curry", "name": "Ambarsari Chicken Curry", "price": 17.99, "diet": "non-veg" },
+      { "id": "kadai-shrimp-curry", "name": "Kadai Shrimp Curry", "price": 17.99, "diet": "non-veg" },
+      { "id": "butter-naan", "name": "Butter Naan", "price": 2.99, "diet": "veg" },
+      { "id": "garlic-naan", "name": "Garlic Naan", "price": 3.49, "diet": "veg" },
+      { "id": "kalonji-naan", "name": "Kalonji Naan", "price": 4.49, "diet": "veg" },
+      { "id": "lachha-paratha", "name": "Lachha Paratha", "price": 4.99, "diet": "veg" },
+      { "id": "tawa-roti", "name": "Tawa Roti", "price": 1.99, "diet": "veg" },
+      { "id": "bhatura", "name": "Bhatura", "price": 3.49, "diet": "veg" }
+    ]
+  },
+  {
+    "id": "ambarsari-biryani",
+    "number": 8,
+    "name": "AMBARSARI BIRYANI",
+    "slug": "ambarsari-biryani",
+    "itemCount": 4,
+    "items": [
+      { "id": "veg-biryani", "name": "Veg Biryani", "price": 15.99, "diet": "veg" },
+      { "id": "chicken-biryani", "name": "Chicken Biryani", "price": 18.99, "diet": "non-veg" },
+      { "id": "ghee-mutton-biryani", "name": "Ghee Mutton Biryani", "price": 22.99, "diet": "non-veg" },
+      { "id": "prawn-biryani", "name": "Prawn Biryani", "price": 22.99, "diet": "non-veg" }
+    ]
+  },
+  {
+    "id": "ambarsari-kulcha-house",
+    "number": 9,
+    "name": "AMBARSARI KULCHA HOUSE",
+    "slug": "ambarsari-kulcha-house",
+    "itemCount": 11,
+    "items": [
+      { "id": "aloo-kulcha", "name": "Aloo Kulcha", "price": 14.99, "diet": "veg" },
+      { "id": "paneer-kulcha", "name": "Paneer Kulcha", "price": 16.99, "diet": "veg" },
+      { "id": "gobi-kulcha", "name": "Gobi Kulcha", "price": 15.99, "diet": "veg" },
+      { "id": "dry-fruit-kulcha", "name": "Dry Fruit Kulcha", "price": 18.99, "diet": "veg" },
+      { "id": "mixed-kulcha", "name": "Mixed Kulcha", "price": 18.99, "diet": "veg" },
+      { "id": "sity-kulcha-spicy", "name": "Sity Kulcha (Spicy)", "price": 16.99, "diet": "veg" },
+      { "id": "bheega-kulcha", "name": "Bheega Kulcha", "price": 15.99, "diet": "veg" },
+      { "id": "saag-with-makki-ki-roti", "name": "Saag with Makki Ki Roti", "price": 17.99, "diet": "veg" },
+      { "id": "nutri-kulcha", "name": "Nutri Kulcha", "price": 15.99, "diet": "veg" },
+      { "id": "mutton-keema-kulcha", "name": "Mutton Keema Kulcha", "price": 19.99, "diet": "non-veg" },
+      { "id": "chicken-keema-kulcha", "name": "Chicken Keema Kulcha", "price": 17.99, "diet": "non-veg" }
+    ]
+  },
+  {
+    "id": "sides-add-ons",
+    "number": 10,
+    "name": "SIDES & ADD-ONS",
+    "slug": "sides-add-ons",
+    "itemCount": 6,
+    "items": [
+      { "id": "plain-rice", "name": "Plain Rice", "price": 3.99, "diet": "veg" },
+      { "id": "jeera-rice", "name": "Jeera Rice", "price": 4.99, "diet": "veg" },
+      { "id": "fries", "name": "Fries", "price": 5.49, "diet": "veg" },
+      { "id": "peri-peri-fries", "name": "Peri Peri Fries", "price": 6.49, "diet": "veg" },
+      { "id": "cheesy-fries", "name": "Cheesy Fries", "price": 7.49, "diet": "veg" },
+      { "id": "garlic-parm-fries", "name": "Garlic Parm Fries", "price": 7.49, "diet": "veg" }
+    ]
+  },
+  {
+    "id": "mithai-sweet-treats",
+    "number": 11,
+    "name": "MITHAI & SWEET TREATS",
+    "slug": "mithai-sweet-treats",
+    "itemCount": 4,
+    "items": [
+      { "id": "gulab-jamun", "name": "Gulab Jamun", "price": 2.49, "diet": "veg" },
+      { "id": "rasmalai", "name": "Rasmalai", "price": 2.99, "diet": "veg" },
+      { "id": "tiramisu", "name": "Tiramisu", "price": 3.99, "diet": "veg" },
+      { "id": "chocolate-brownie", "name": "Chocolate Brownie", "price": 4.99, "diet": "veg" }
+    ]
+  },
+  {
+    "id": "pizza-joint-wings-pasta-fish",
+    "number": 12,
+    "name": "PIZZA JOINT, WINGS, PASTA & FISH",
+    "slug": "pizza-joint-wings-pasta-fish",
+    "itemCount": 19,
+    "items": [
+      {
+        "id": "pepperoni-pizza",
+        "name": "Pepperoni Pizza",
+        "diet": "non-veg",
+        "variantKind": "size",
+        "variants": [
+          { "label": "S", "price": 13.99 },
+          { "label": "M", "price": 16.99 },
+          { "label": "L", "price": 19.99 },
+          { "label": "XL", "price": 22.99 }
+        ]
+      },
+      {
+        "id": "hawaiian",
+        "name": "Hawaiian",
+        "diet": "non-veg",
+        "variantKind": "size",
+        "variants": [
+          { "label": "S", "price": 14.99 },
+          { "label": "M", "price": 18.99 },
+          { "label": "L", "price": 21.99 },
+          { "label": "XL", "price": 24.99 }
+        ]
+      },
+      {
+        "id": "veggie-lover",
+        "name": "Veggie Lover",
+        "diet": "veg",
+        "variantKind": "size",
+        "variants": [
+          { "label": "S", "price": 15.99 },
+          { "label": "M", "price": 19.99 },
+          { "label": "L", "price": 22.99 },
+          { "label": "XL", "price": 25.99 }
+        ]
+      },
+      {
+        "id": "works",
+        "name": "Works",
+        "diet": "non-veg",
+        "variantKind": "size",
+        "variants": [
+          { "label": "S", "price": 15.99 },
+          { "label": "M", "price": 19.99 },
+          { "label": "L", "price": 22.99 },
+          { "label": "XL", "price": 25.99 }
+        ]
+      },
+      {
+        "id": "meat-lover",
+        "name": "Meat Lover",
+        "diet": "non-veg",
+        "variantKind": "size",
+        "variants": [
+          { "label": "S", "price": 16.99 },
+          { "label": "M", "price": 20.99 },
+          { "label": "L", "price": 23.99 },
+          { "label": "XL", "price": 26.99 }
+        ]
+      },
+      {
+        "id": "chicken-bacon-ranch",
+        "name": "Chicken Bacon Ranch",
+        "diet": "non-veg",
+        "variantKind": "size",
+        "variants": [
+          { "label": "S", "price": 16.99 },
+          { "label": "M", "price": 20.99 },
+          { "label": "L", "price": 23.99 },
+          { "label": "XL", "price": 26.99 }
+        ]
+      },
+      {
+        "id": "paneer-tikka-pizza",
+        "name": "Paneer Tikka Pizza",
+        "diet": "veg",
+        "variantKind": "size",
+        "variants": [
+          { "label": "S", "price": 17.99 },
+          { "label": "M", "price": 21.99 },
+          { "label": "L", "price": 25.49 },
+          { "label": "XL", "price": 28.99 }
+        ]
+      },
+      {
+        "id": "butter-chicken-pizza",
+        "name": "Butter Chicken Pizza",
+        "diet": "non-veg",
+        "variantKind": "size",
+        "variants": [
+          { "label": "S", "price": 17.99 },
+          { "label": "M", "price": 21.99 },
+          { "label": "L", "price": 25.49 },
+          { "label": "XL", "price": 28.99 }
+        ]
+      },
+      {
+        "id": "all-meat",
+        "name": "All Meat",
+        "diet": "non-veg",
+        "variantKind": "size",
+        "variants": [
+          { "label": "S", "price": 17.99 },
+          { "label": "M", "price": 21.99 },
+          { "label": "L", "price": 25.49 },
+          { "label": "XL", "price": 28.99 }
+        ]
+      },
+      {
+        "id": "garlic-fingers",
+        "name": "Garlic Fingers",
+        "diet": "veg",
+        "variantKind": "size",
+        "variants": [
+          { "label": "S", "price": 8.99 },
+          { "label": "M", "price": 10.99 },
+          { "label": "L", "price": 13.49 },
+          { "label": "XL", "price": 15.99 }
+        ]
+      },
+      { "id": "cheese-bread", "name": "Cheese Bread", "price": 9.99, "diet": "veg" },
+      { "id": "chicken-wings", "name": "Chicken Wings", "price": 14.99, "diet": "non-veg" },
+      { "id": "chicken-strips", "name": "Chicken Strips", "price": 13.99, "diet": "non-veg" },
+      { "id": "penne-alfredo", "name": "Penne Alfredo", "price": 15.99, "diet": "veg" },
+      { "id": "penne-arrabbiata", "name": "Penne Arrabbiata", "price": 14.99, "diet": "veg" },
+      { "id": "tandoori-pasta", "name": "Tandoori Pasta", "price": 16.99, "diet": "veg" },
+      { "id": "chicken-penne-alfredo", "name": "Chicken Penne Alfredo", "price": 18.99, "diet": "non-veg" },
+      { "id": "butter-chicken-pasta", "name": "Butter Chicken Pasta", "price": 18.99, "diet": "non-veg" },
+      { "id": "fish-and-chips", "name": "Fish And Chips", "price": 17.99, "diet": "non-veg" }
+    ]
+  }
+]
