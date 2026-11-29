@@ -1,6 +1,7 @@
 /**
  * Curated High-Resolution Food Photography Dataset for Hillside Pizza & Ambarsari Kulcha
- * Every dish is paired with an authentic, high-quality, professional culinary image.
+ * Imported directly from the official restaurant website (https://hillsidepizzaxambarsarikulcha.odoo.com/)
+ * Every dish is paired with its exact authentic photo.
  */
 
 export interface DishImageData {
@@ -10,585 +11,588 @@ export interface DishImageData {
 
 export const CATEGORY_HERO_IMAGES: Record<string, DishImageData> = {
   'street-bites-appetizers': {
-    url: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1200&q=80',
-    alt: 'Golden crispy Punjabi samosas and street appetizers',
+    url: '/images/categories/street-bites-appetizers.jpeg',
+    alt: 'Street Bites Appetizers category specialties',
   },
   'momo-bar': {
-    url: 'https://images.unsplash.com/photo-1523905330026-b8bd1f5f320e?auto=format&fit=crop&w=1200&q=80',
-    alt: 'Steamed Himalayan momos in a traditional bamboo basket',
+    url: '/images/categories/momo-bar.jpeg',
+    alt: 'Momo Bar category specialties',
   },
   'straight-outta-tandoor': {
-    url: 'https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=1200&q=80',
-    alt: 'Sizzling tandoori skewers char-grilled in a clay oven',
+    url: '/images/categories/straight-outta-tandoor.jpeg',
+    alt: 'Straight Outta Tandoor category specialties',
   },
   'south-indian-tiffin': {
-    url: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=1200&q=80',
-    alt: 'Crispy golden South Indian masala dosa with chutneys and sambar',
+    url: '/images/categories/south-indian-tiffin.jpeg',
+    alt: 'South Indian Tiffin category specialties',
   },
   'street-burgers-rumali-rolls': {
-    url: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80',
-    alt: 'Gourmet street style burgers and rumali rolls',
+    url: '/images/categories/street-burgers-rumali-rolls.jpeg',
+    alt: 'Street Burgers Rumali Rolls category specialties',
   },
   'desi-wok-hakka': {
-    url: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=1200&q=80',
-    alt: 'High-flame wok tossed Hakka noodles and stir fries',
+    url: '/images/categories/desi-wok-hakka.jpeg',
+    alt: 'Desi Wok Hakka category specialties',
   },
   'punjabi-dhaba-curries-breads': {
-    url: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=1200&q=80',
-    alt: 'Rich slow-cooked Punjabi curries with tandoori naans',
+    url: '/images/categories/punjabi-dhaba-curries-breads.jpeg',
+    alt: 'Punjabi Dhaba Curries Breads category specialties',
   },
   'ambarsari-biryani': {
-    url: 'https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=1200&q=80',
-    alt: 'Fragrant aromatic dum cooked Ambarsari biryani with saffron and spices',
+    url: '/images/categories/ambarsari-biryani.jpeg',
+    alt: 'Ambarsari Biryani category specialties',
   },
   'ambarsari-kulcha-house': {
-    url: 'https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=1200&q=80',
-    alt: 'Authentic clay-oven tandoor baked Amritsari stuffed kulcha',
+    url: '/images/categories/ambarsari-kulcha-house.jpeg',
+    alt: 'Ambarsari Kulcha House category specialties',
   },
   'sides-add-ons': {
-    url: 'https://images.unsplash.com/photo-1615485290836-4ebcebf44aaf?auto=format&fit=crop&w=1200&q=80',
-    alt: 'Crispy seasoned potato fries and basmati rice sides',
+    url: '/images/categories/sides-add-ons.jpeg',
+    alt: 'Sides Add Ons category specialties',
   },
   'mithai-sweet-treats': {
-    url: 'https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=1200&q=80',
-    alt: 'Traditional Indian sweets, gulab jamun, and desserts',
+    url: '/images/categories/mithai-sweet-treats.jpeg',
+    alt: 'Mithai Sweet Treats category specialties',
   },
   'pizza-joint-wings-pasta-fish': {
-    url: 'https://images.unsplash.com/photo-1618213837799-25d5552820d3?auto=format&fit=crop&w=1200&q=80',
-    alt: 'Stone-baked gourmet pizza with melted mozzarella and fresh toppings',
+    url: '/images/categories/pizza-joint-wings-pasta-fish.jpeg',
+    alt: 'Pizza Joint Wings Pasta Fish category specialties',
   },
 };
 
 export const DISH_IMAGES: Record<string, DishImageData> = {
-  // === 1. STREET BITES & APPETIZERS ===
+
+  // === STREET BITES & APPETIZERS ===
   'samosa-cigar': {
-    url: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy golden Samosa Cigars rolled with spiced potato filling',
+    url: '/images/dishes/samosa-cigar.jpeg',
+    alt: 'Samosa Cigar',
   },
   'veg-samosa': {
-    url: 'https://images.unsplash.com/photo-1761051970492-0d54d728e3e3?auto=format&fit=crop&w=700&q=80',
-    alt: 'Traditional golden fried Veg Samosas stuffed with spiced potatoes and peas',
+    url: '/images/dishes/veg-samosa.jpeg',
+    alt: 'Veg Samosa',
   },
   'golgappa': {
-    url: 'https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy hollow Golgappas served with spicy mint water and tangy tamarind chutney',
+    url: '/images/dishes/golgappa.jpeg',
+    alt: 'Golgappa',
   },
   'dahi-puri': {
-    url: 'https://images.unsplash.com/photo-1732519970445-8f2d6998961f?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy Dahi Puri chaat filled with potatoes, sweetened yogurt, sev, and chutneys',
+    url: '/images/dishes/dahi-puri.jpeg',
+    alt: 'Dahi Puri',
   },
   'tikki-chaat': {
-    url: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=700&q=80',
-    alt: 'Golden spiced Aloo Tikki Chaat topped with warm chole, yogurt, and mint chutney',
+    url: '/images/dishes/tikki-chaat.jpeg',
+    alt: 'Tikki Chaat',
   },
   'chole-bhature': {
-    url: 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80',
-    alt: 'Puffy deep-fried Bhaturas served with rich dark spiced Amritsari chole',
+    url: '/images/dishes/chole-bhature.webp',
+    alt: 'Chole Bhature',
   },
   'paneer-bhature': {
-    url: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80',
-    alt: 'Paneer stuffed Bhaturas served with robust spiced chickpea gravy',
+    url: '/images/dishes/paneer-bhature.jpeg',
+    alt: 'Paneer Bhature',
   },
   'samosa-poutine': {
-    url: 'https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy french fries topped with crumbled samosas, cheese curds, and savory gravy',
+    url: '/images/dishes/samosa-poutine.jpeg',
+    alt: 'Samosa Poutine',
   },
   'ambarsari-fish-pakoda': {
-    url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80',
-    alt: 'Amritsari Fish Pakoda battered in carom seeds, ginger-garlic, and gram flour',
+    url: '/images/dishes/ambarsari-fish-pakoda.jpeg',
+    alt: 'Ambarsari Fish Pakoda',
   },
   'chicken-samosa': {
-    url: 'https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=700&q=80',
-    alt: 'Golden flaky Chicken Samosa filled with spiced minced chicken',
+    url: '/images/dishes/chicken-samosa.jpeg',
+    alt: 'Chicken Samosa',
   },
   'veg-springroll': {
-    url: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy golden fried Veg Spring Rolls served with sweet chilli dipping sauce',
+    url: '/images/dishes/veg-springroll.jpeg',
+    alt: 'Veg Springroll',
   },
   'honey-chilli-potatoes': {
-    url: 'https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy potato fingers tossed in sweet and spicy honey chilli sauce with sesame seeds',
+    url: '/images/dishes/honey-chilli-potatoes.jpeg',
+    alt: 'Honey Chilli Potatoes',
   },
   'dragon-fire-lollipops': {
-    url: 'https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=700&q=80',
-    alt: 'Fiery Indo-Chinese Dragon Fire Chicken Lollipops tossed in spicy Schezwan sauce',
+    url: '/images/dishes/dragon-fire-lollipops.jpeg',
+    alt: 'Dragon Fire Lollipops',
   },
 
-  // === 2. MOMO BAR ===
+  // === MOMO BAR ===
   'steamed-momos': {
-    url: 'https://images.unsplash.com/photo-1523905330026-b8bd1f5f320e?auto=format&fit=crop&w=700&q=80',
-    alt: 'Steamed dumplings in a bamboo basket served with fiery red chutney',
+    url: '/images/dishes/steamed-momos.jpeg',
+    alt: 'Steamed Momos',
   },
   'crispy-fried-momos': {
-    url: 'https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=700&q=80',
-    alt: 'Golden deep-fried crispy momos with savory dipping sauce',
+    url: '/images/dishes/crispy-fried-momos.jpeg',
+    alt: 'Crispy Fried Momos',
   },
   'malai-momos': {
-    url: 'https://images.unsplash.com/photo-1625242661157-e8e3d0623a60?auto=format&fit=crop&w=700&q=80',
-    alt: 'Delicate momos tossed in rich velvety cream, melted butter, and mild herbs',
+    url: '/images/dishes/malai-momos.jpeg',
+    alt: 'Malai Momos',
   },
   'little-dragon-momos': {
-    url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80',
-    alt: 'Pan-tossed spicy Little Dragon momos in hot garlic Schezwan gravy',
+    url: '/images/dishes/little-dragon-momos.jpeg',
+    alt: 'Little Dragon Momos',
   },
 
-  // === 3. STRAIGHT OUTTA TANDOOR ===
+  // === STRAIGHT OUTTA TANDOOR ===
   'malai-soya-chaap': {
-    url: 'https://images.unsplash.com/photo-1625242661157-e8e3d0623a60?auto=format&fit=crop&w=700&q=80',
-    alt: 'Clay-oven charred Malai Soya Chaap in rich cashew cream and mild aromatic spices',
+    url: '/images/dishes/malai-soya-chaap.jpeg',
+    alt: 'Malai Soya Chaap',
   },
   'tandoori-soya-chaap': {
-    url: 'https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=700&q=80',
-    alt: 'Skewered Tandoori Soya Chaap charred with bold red tandoori marinade',
+    url: '/images/dishes/tandoori-soya-chaap.jpeg',
+    alt: 'Tandoori Soya Chaap',
   },
   'achari-soya-chaap': {
-    url: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80',
-    alt: 'Tandoori Achari Soya Chaap infused with tangy pickling spices and mustard seeds',
+    url: '/images/dishes/achari-soya-chaap.jpeg',
+    alt: 'Achari Soya Chaap',
   },
   'paneer-tikka': {
-    url: 'https://images.unsplash.com/photo-1788843303849-40b7eea25824?auto=format&fit=crop&w=700&q=80',
-    alt: 'Char-grilled Paneer Tikka cubes with roasted bell peppers and onions',
+    url: '/images/dishes/paneer-tikka.jpeg',
+    alt: 'Paneer Tikka',
   },
   'malai-paneer-tikka': {
-    url: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80',
-    alt: 'Tender Malai Paneer Tikka grilled with cream, cardamom, and fresh green herbs',
+    url: '/images/dishes/malai-paneer-tikka.jpeg',
+    alt: 'Malai Paneer Tikka',
   },
   'tandoori-chicken': {
-    url: 'https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=700&q=80',
-    alt: 'Clay-oven roasted Tandoori Chicken charred over hot embers with lemon and onion rings',
+    url: '/images/dishes/tandoori-chicken.jpeg',
+    alt: 'Tandoori Chicken',
   },
   'bhathi-chicken': {
-    url: 'https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=700&q=80',
-    alt: 'Rustic Bhathi Chicken slow-roasted with crushed black pepper and coarse tandoori spices',
+    url: '/images/dishes/bhathi-chicken.jpeg',
+    alt: 'Bhathi Chicken',
   },
   'lamb-chops': {
-    url: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80',
-    alt: 'Juicy tandoori-marinated Lamb Chops grilled to succulent perfection with herbs',
+    url: '/images/dishes/lamb-chops.jpeg',
+    alt: 'Lamb Chops',
   },
   'ambarsari-tandoori-fish-basa': {
-    url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80',
-    alt: 'Clay-oven roasted Ambarsari Tandoori Basa Fish fillets with ajwain and lemon juice',
+    url: '/images/dishes/ambarsari-tandoori-fish-basa.jpeg',
+    alt: 'Ambarsari Tandoori Fish (Basa)',
   },
   'chicken-seekh-kebab': {
-    url: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80',
-    alt: 'Spiced minced Chicken Seekh Kebabs charred on skewers with fresh mint chutney',
+    url: '/images/dishes/chicken-seekh-kebab.jpeg',
+    alt: 'Chicken Seekh Kebab',
   },
   'mutton-seekh-kebab': {
-    url: 'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80',
-    alt: 'Tender Mutton Seekh Kebabs seasoned with roasted cumin, coriander, and garam masala',
+    url: '/images/dishes/mutton-seekh-kebab.jpeg',
+    alt: 'Mutton Seekh Kebab',
   },
   'non-veg-platter': {
-    url: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80',
-    alt: 'Grand Non-Veg Tandoori Platter loaded with tandoori chicken, kebabs, and grilled fish',
+    url: '/images/dishes/non-veg-platter.jpeg',
+    alt: 'Non-Veg Platter',
   },
 
-  // === 4. SOUTH INDIAN TIFFIN ===
+  // === SOUTH INDIAN TIFFIN ===
   'masala-dosa': {
-    url: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy golden Masala Dosa filled with spiced potato masala, served with sambar and coconut chutney',
+    url: '/images/dishes/masala-dosa.jpeg',
+    alt: 'Masala Dosa',
   },
   'ghee-dosa': {
-    url: 'https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80',
-    alt: 'Paper-thin golden Ghee Dosa roasted in pure desi ghee with chutneys',
+    url: '/images/dishes/ghee-dosa.jpeg',
+    alt: 'Ghee Dosa',
   },
   'plain-dosa': {
-    url: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80',
-    alt: 'Classic thin crispy Plain Dosa crepe served with aromatic sambar and tomato chutney',
+    url: '/images/dishes/plain-dosa.jpeg',
+    alt: 'Plain Dosa',
   },
   'idli': {
-    url: 'https://images.unsplash.com/photo-1787024231387-edccb8c44700?auto=format&fit=crop&w=700&q=80',
-    alt: 'Steamed fluffy white rice Idlis served with warm lentil sambar and fresh coconut dip',
+    url: '/images/dishes/idli.jpeg',
+    alt: 'Idli',
   },
   'vada': {
-    url: 'https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy deep-fried savory Medu Vada lentil donuts with chutneys',
+    url: '/images/dishes/vada.jpeg',
+    alt: 'Vada',
   },
   'mini-uttapams-3': {
-    url: 'https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80',
-    alt: 'Trio of thick Mini Uttapams topped with onions, tomatoes, and fresh coriander',
+    url: '/images/dishes/mini-uttapams-3.jpeg',
+    alt: 'Mini Uttapams (3)',
   },
   'paneer-dosa': {
-    url: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crisp fermented crepe stuffed with spiced crumbled paneer and fresh herbs',
+    url: '/images/dishes/paneer-dosa.jpeg',
+    alt: 'Paneer Dosa',
   },
   'cheese-dosa': {
-    url: 'https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80',
-    alt: 'Golden crispy Dosa loaded with melted cheese and served with coconut chutney',
+    url: '/images/dishes/cheese-dosa.jpeg',
+    alt: 'Cheese Dosa',
   },
   'chicken-dosa': {
-    url: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80',
-    alt: 'Savory Chicken Dosa folded around tender shredded spiced chicken',
+    url: '/images/dishes/chicken-dosa.jpeg',
+    alt: 'Chicken Dosa',
   },
   'egg-dosa': {
-    url: 'https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crisp golden Dosa layered with spiced beaten egg, pepper, and herbs',
+    url: '/images/dishes/egg-dosa.jpeg',
+    alt: 'Egg Dosa',
   },
 
-  // === 5. STREET BURGERS & RUMALI ROLLS ===
+  // === STREET BURGERS & RUMALI ROLLS ===
   'noodle-burger': {
-    url: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80',
-    alt: 'Delhi-style street Noodle Burger stuffed with crispy patty and wok-fried noodles',
+    url: '/images/dishes/noodle-burger.jpeg',
+    alt: 'Noodle Burger',
   },
   'aloo-tikki-burger': {
-    url: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80',
-    alt: 'Desi Aloo Tikki Burger with spiced potato patty, sliced onions, and tangy mint sauce',
+    url: '/images/dishes/aloo-tikki-burger.jpeg',
+    alt: 'Aloo Tikki Burger',
   },
   'paneer-rumali-wrap': {
-    url: 'https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=80',
-    alt: 'Soft thin rumali roti rolled with char-grilled paneer tikka, crunchy onions, and mint chutney',
+    url: '/images/dishes/paneer-rumali-wrap.jpeg',
+    alt: 'Paneer Rumali Wrap',
   },
   'chicken-seekh-kebab-rumali-wrap': {
-    url: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=700&q=80',
-    alt: 'Rumali roti wrap rolled with grilled spiced chicken seekh kebab and tangy sauces',
+    url: '/images/dishes/chicken-seekh-kebab-rumali-wrap.jpeg',
+    alt: 'Chicken Seekh Kebab Rumali Wrap',
   },
 
-  // === 6. DESI WOK & HAKKA ===
+  // === DESI WOK & HAKKA ===
   'veg-noodles': {
-    url: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80',
-    alt: 'Wok-tossed Veg Hakka Noodles with julienned vegetables and soy garlic sauce',
+    url: '/images/dishes/veg-noodles.jpeg',
+    alt: 'Veg Noodles',
   },
   'veg-fried-rice': {
-    url: 'https://images.unsplash.com/photo-1612183078948-11291ada6356?auto=format&fit=crop&w=700&q=80',
-    alt: 'Fragrant wok-fried basmati rice with diced garden vegetables and spring onions',
+    url: '/images/dishes/veg-fried-rice.jpeg',
+    alt: 'Veg Fried Rice',
   },
   'gobi-manchurian': {
-    url: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy batter-fried cauliflower florets tossed in sweet and tangy Manchurian sauce',
+    url: '/images/dishes/gobi-manchurian.jpeg',
+    alt: 'Gobi Manchurian',
   },
   'chilli-paneer': {
-    url: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy paneer cubes tossed with crunchy bell peppers and fiery green chillies',
+    url: '/images/dishes/chilli-paneer.jpeg',
+    alt: 'Chilli Paneer',
   },
   'noodles-chicken-shrimp-egg': {
-    url: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80',
-    alt: 'Loaded Hakka noodles wok-tossed with tender chicken, juicy shrimp, and scrambled egg',
+    url: '/images/dishes/noodles-chicken-shrimp-egg.jpeg',
+    alt: 'Noodles (Chicken, Shrimp & Egg)',
   },
   'fried-rice-chicken-shrimp-egg': {
-    url: 'https://images.unsplash.com/photo-1627308595186-e6bb36712645?auto=format&fit=crop&w=700&q=80',
-    alt: 'High-flame wok fried rice with seasoned chicken pieces, tender shrimp, and egg',
+    url: '/images/dishes/fried-rice-chicken-shrimp-egg.jpeg',
+    alt: 'Fried Rice (Chicken, Shrimp & Egg)',
   },
   'chilli-chicken': {
-    url: 'https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy boneless chicken bites tossed in rich spicy garlic dark soy sauce with peppers',
+    url: '/images/dishes/chilli-chicken.jpeg',
+    alt: 'Chilli Chicken',
   },
   'chicken-manchurian': {
-    url: 'https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=700&q=80',
-    alt: 'Savory Chicken Manchurian balls simmered in rich ginger-garlic and scallion sauce',
+    url: '/images/dishes/chicken-manchurian.jpeg',
+    alt: 'Chicken Manchurian',
   },
 
-  // === 7. PUNJABI DHABA CURRIES & BREADS ===
+  // === PUNJABI DHABA CURRIES & BREADS ===
   'kadai-paneer': {
-    url: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80',
-    alt: 'Cottage cheese cubes and crunchy bell peppers cooked in freshly ground kadai spices',
+    url: '/images/dishes/kadai-paneer.jpeg',
+    alt: 'Kadai Paneer',
   },
   'mixed-veg-special': {
-    url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80',
-    alt: 'Fresh seasonal vegetables cooked in rich onion-tomato and whole spice gravy',
+    url: '/images/dishes/mixed-veg-special.jpeg',
+    alt: 'Mixed Veg Special',
   },
   'paneer-butter-masala': {
-    url: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80',
-    alt: 'Silky smooth Paneer Butter Masala simmered with cream, butter, and fenugreek',
+    url: '/images/dishes/paneer-butter-masala.jpeg',
+    alt: 'Paneer Butter Masala',
   },
   'dal-makhni': {
-    url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80',
-    alt: 'Slow-cooked whole black lentils and kidney beans simmered overnight with butter and cream',
+    url: '/images/dishes/dal-makhni.jpeg',
+    alt: 'Dal Makhni',
   },
   'dal-tadka': {
-    url: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80',
-    alt: 'Yellow lentils tempered with aromatic cumin seeds, garlic, ghee, and whole red chillies',
+    url: '/images/dishes/dal-tadka.jpeg',
+    alt: 'Dal Tadka',
   },
   'chole-masala': {
-    url: 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80',
-    alt: 'Amritsari Chole Masala chickpeas simmered with roasted spices and pomegranate seeds',
+    url: '/images/dishes/chole-masala.jpeg',
+    alt: 'Chole Masala',
   },
   'bhindi-do-pyaza': {
-    url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80',
-    alt: 'Pan-fried tender okra with sautéed onions, tomatoes, and dry aromatic spices',
+    url: '/images/dishes/bhindi-do-pyaza.jpeg',
+    alt: 'Bhindi Do Pyaza',
   },
   'mushroom-do-pyaza': {
-    url: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80',
-    alt: 'Juicy button mushrooms cooked with caramelized diced onions and rich masala gravy',
+    url: '/images/dishes/mushroom-do-pyaza.jpeg',
+    alt: 'Mushroom Do Pyaza',
   },
   'palak-paneer': {
-    url: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80',
-    alt: 'Soft cottage cheese cubes in vibrant puréed spiced spinach gravy with garlic',
+    url: '/images/dishes/palak-paneer.jpeg',
+    alt: 'Palak Paneer',
   },
   'paneer-lababdar': {
-    url: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80',
-    alt: 'Royal Paneer Lababdar in rich creamy tomato, onion, and cashew-nut gravy',
+    url: '/images/dishes/paneer-lababdar.jpeg',
+    alt: 'Paneer Lababdar',
   },
   'tawa-soya-chaap': {
-    url: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80',
-    alt: 'Soya chaap cooked on an iron griddle with robust onion-tomato masala and herbs',
+    url: '/images/dishes/tawa-soya-chaap.jpeg',
+    alt: 'Tawa Soya Chaap',
   },
   'kadai-chicken': {
-    url: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80',
-    alt: 'Tender chicken pieces cooked in a wok with fresh coriander seeds and bell peppers',
+    url: '/images/dishes/kadai-chicken.jpeg',
+    alt: 'Kadai Chicken',
   },
   'chicken-tikka-masala': {
-    url: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80',
-    alt: 'Charred tandoori chicken tikka pieces in rich spiced creamy tomato sauce',
+    url: '/images/dishes/chicken-tikka-masala.jpeg',
+    alt: 'Chicken Tikka Masala',
   },
   'butter-chicken': {
-    url: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80',
-    alt: 'Iconic Butter Chicken in velvety smooth buttery tomato gravy infused with kasuri methi',
+    url: '/images/dishes/butter-chicken.jpeg',
+    alt: 'Butter Chicken',
   },
   'fish-coconut-curry': {
-    url: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80',
-    alt: 'Tender fish fillets simmered in aromatic spiced coconut milk gravy with curry leaves',
+    url: '/images/dishes/fish-coconut-curry.jpeg',
+    alt: 'Fish Coconut Curry',
   },
   'mutton-rogan-josh': {
-    url: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80',
-    alt: 'Traditional slow-cooked tender goat mutton in Kashmiri red chili and aromatic whole spices',
+    url: '/images/dishes/mutton-rogan-josh.jpeg',
+    alt: 'Mutton Rogan Josh',
   },
   'ambarsari-mutton': {
-    url: 'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80',
-    alt: 'Hearty Punjabi Amritsari Mutton curry cooked with roasted whole spices and onions',
+    url: '/images/dishes/ambarsari-mutton.jpeg',
+    alt: 'Ambarsari Mutton',
   },
   'ambarsari-chicken-curry': {
-    url: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80',
-    alt: 'Homestyle Amritsari Dhaba chicken curry in thick rustic onion-tomato gravy',
+    url: '/images/dishes/ambarsari-chicken-curry.jpeg',
+    alt: 'Ambarsari Chicken Curry',
   },
   'kadai-shrimp-curry': {
-    url: 'https://images.unsplash.com/photo-1559737558-245ff29d2b54?auto=format&fit=crop&w=700&q=80',
-    alt: 'Juicy shrimp tossed with bell peppers, tomatoes, and crushed kadai spices',
+    url: '/images/dishes/kadai-shrimp-curry.webp',
+    alt: 'Kadai Shrimp Curry',
   },
   'butter-naan': {
-    url: 'https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80',
-    alt: 'Hot tandoor-baked leavened flatbread generously brushed with melted butter',
+    url: '/images/dishes/butter-naan.jpeg',
+    alt: 'Butter Naan',
   },
   'garlic-naan': {
-    url: 'https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80',
-    alt: 'Tandoor-baked Garlic Naan topped with minced roasted garlic and fresh cilantro',
+    url: '/images/dishes/garlic-naan.jpeg',
+    alt: 'Garlic Naan',
   },
   'kalonji-naan': {
-    url: 'https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80',
-    alt: 'Fragrant tandoor-baked Naan sprinkled with aromatic black nigella seeds',
+    url: '/images/dishes/kalonji-naan.jpeg',
+    alt: 'Kalonji Naan',
   },
   'lachha-paratha': {
-    url: 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80',
-    alt: 'Multi-layered flaky whole wheat Lachha Paratha roasted with desi ghee',
+    url: '/images/dishes/lachha-paratha.jpeg',
+    alt: 'Lachha Paratha',
   },
   'tawa-roti': {
-    url: 'https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80',
-    alt: 'Traditional whole-wheat flatbread puffed hot on an iron tawa griddle',
+    url: '/images/dishes/tawa-roti.jpeg',
+    alt: 'Tawa Roti',
   },
   'bhatura': {
-    url: 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80',
-    alt: 'Large golden puffed deep-fried leavened bhatura flatbread',
+    url: '/images/dishes/bhatura.jpeg',
+    alt: 'Bhatura',
   },
 
-  // === 8. AMBARSARI BIRYANI ===
+  // === AMBARSARI BIRYANI ===
   'veg-biryani': {
-    url: 'https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=700&q=80',
-    alt: 'Fragrant saffron basmati rice layered with mixed vegetables and caramelized onions',
+    url: '/images/dishes/veg-biryani.jpeg',
+    alt: 'Veg Biryani',
   },
   'chicken-biryani': {
-    url: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=700&q=80',
-    alt: 'Traditional dum cooked Chicken Biryani with succulent marinated chicken and whole spices',
+    url: '/images/dishes/chicken-biryani.jpeg',
+    alt: 'Chicken Biryani',
   },
   'ghee-mutton-biryani': {
-    url: 'https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=700&q=80',
-    alt: 'Rich Ghee Mutton Biryani slow-cooked in desi ghee with tender mutton pieces',
+    url: '/images/dishes/ghee-mutton-biryani.jpeg',
+    alt: 'Ghee Mutton Biryani',
   },
   'prawn-biryani': {
-    url: 'https://images.unsplash.com/photo-1559737558-245ff29d2b54?auto=format&fit=crop&w=700&q=80',
-    alt: 'Fragrant spiced Prawn Biryani with juicy marinated prawns and herbs',
+    url: '/images/dishes/prawn-biryani.jpeg',
+    alt: 'Prawn Biryani',
   },
 
-  // === 9. AMBARSARI KULCHA HOUSE ===
+  // === AMBARSARI KULCHA HOUSE ===
   'aloo-kulcha': {
-    url: 'https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80',
-    alt: 'Flaky golden clay-oven Aloo Kulcha stuffed with spiced potatoes and served with chole',
+    url: '/images/dishes/aloo-kulcha.jpeg',
+    alt: 'Aloo Kulcha',
   },
   'paneer-kulcha': {
-    url: 'https://images.unsplash.com/photo-1781332146569-9c5093bc2ca5?auto=format&fit=crop&w=700&q=80',
-    alt: 'Tandoor-baked Paneer Kulcha stuffed with spiced cottage cheese and herbs',
+    url: '/images/dishes/paneer-kulcha.jpeg',
+    alt: 'Paneer Kulcha',
   },
   'gobi-kulcha': {
-    url: 'https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy layered Gobi Kulcha stuffed with seasoned grated cauliflower and spices',
+    url: '/images/dishes/gobi-kulcha.jpeg',
+    alt: 'Gobi Kulcha',
   },
   'dry-fruit-kulcha': {
-    url: 'https://images.unsplash.com/photo-1781332146569-9c5093bc2ca5?auto=format&fit=crop&w=700&q=80',
-    alt: 'Royal Dry Fruit Kulcha stuffed with almonds, cashews, raisins, and sweet paneer',
+    url: '/images/dishes/dry-fruit-kulcha.jpeg',
+    alt: 'Dry Fruit Kulcha',
   },
   'mixed-kulcha': {
-    url: 'https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80',
-    alt: 'Golden Mixed Kulcha stuffed with potato, paneer, and cauliflower with rich chole',
+    url: '/images/dishes/mixed-kulcha.jpeg',
+    alt: 'Mixed Kulcha',
   },
   'sity-kulcha-spicy': {
-    url: 'https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80',
-    alt: 'Fiery Sity Kulcha stuffed with hot green chillies and roasted Punjabi spices',
+    url: '/images/dishes/sity-kulcha-spicy.jpeg',
+    alt: 'Sity Kulcha (Spicy)',
   },
   'bheega-kulcha': {
-    url: 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80',
-    alt: 'Amritsari Bheega Kulcha dipped in flavorful chickpea gravy with tangy onion relish',
+    url: '/images/dishes/bheega-kulcha.jpeg',
+    alt: 'Bheega Kulcha',
   },
   'saag-with-makki-ki-roti': {
-    url: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80',
-    alt: 'Traditional Sarson Ka Saag mustard greens served with yellow Makki Ki Roti and butter',
+    url: '/images/dishes/saag-with-makki-ki-roti.jpeg',
+    alt: 'Saag with Makki Ki Roti',
   },
   'nutri-kulcha': {
-    url: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80',
-    alt: 'Amritsari Nutri Kulcha served with savory spiced soya nutri chunks gravy',
+    url: '/images/dishes/nutri-kulcha.jpeg',
+    alt: 'Nutri Kulcha',
   },
   'mutton-keema-kulcha': {
-    url: 'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy clay-oven Mutton Keema Kulcha stuffed with spiced minced mutton',
+    url: '/images/dishes/mutton-keema-kulcha.jpeg',
+    alt: 'Mutton Keema Kulcha',
   },
   'chicken-keema-kulcha': {
-    url: 'https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=700&q=80',
-    alt: 'Flaky tandoori Chicken Keema Kulcha stuffed with savory minced chicken and herbs',
+    url: '/images/dishes/chicken-keema-kulcha.jpeg',
+    alt: 'Chicken Keema Kulcha',
   },
 
-  // === 10. SIDES & ADD-ONS ===
+  // === SIDES & ADD-ONS ===
   'plain-rice': {
-    url: 'https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=700&q=80',
-    alt: 'Steamed fluffy long-grain white basmati rice',
+    url: '/images/dishes/plain-rice.jpeg',
+    alt: 'Plain Rice',
   },
   'jeera-rice': {
-    url: 'https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=700&q=80',
-    alt: 'Fragrant Jeera Rice tempered with roasted cumin seeds and fresh herbs',
+    url: '/images/dishes/jeera-rice.jpeg',
+    alt: 'Jeera Rice',
   },
   'fries': {
-    url: 'https://images.unsplash.com/photo-1615485290836-4ebcebf44aaf?auto=format&fit=crop&w=700&q=80',
-    alt: 'Golden crispy skin-on potato french fries with dipping ketchup',
+    url: '/images/dishes/fries.jpeg',
+    alt: 'Fries',
   },
   'peri-peri-fries': {
-    url: 'https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=700&q=80',
-    alt: 'Hot crispy french fries tossed in fiery zesty peri-peri seasoning',
+    url: '/images/dishes/peri-peri-fries.jpeg',
+    alt: 'Peri Peri Fries',
   },
   'cheesy-fries': {
-    url: 'https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=700&q=80',
-    alt: 'Golden fries smothered in rich melted cheese sauce and seasonings',
+    url: '/images/dishes/cheesy-fries.jpeg',
+    alt: 'Cheesy Fries',
   },
   'garlic-parm-fries': {
-    url: 'https://images.unsplash.com/photo-1615485290836-4ebcebf44aaf?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy fries tossed in roasted garlic oil, parsley, and grated parmesan',
+    url: '/images/dishes/garlic-parm-fries.jpeg',
+    alt: 'Garlic Parm Fries',
   },
 
-  // === 11. MITHAI & SWEET TREATS ===
+  // === MITHAI & SWEET TREATS ===
   'gulab-jamun': {
-    url: 'https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=700&q=80',
-    alt: 'Warm soft Gulab Jamun milk dumplings soaked in rose and cardamom sugar syrup',
+    url: '/images/dishes/gulab-jamun.jpeg',
+    alt: 'Gulab Jamun',
   },
   'rasmalai': {
-    url: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80',
-    alt: 'Delicate spongy Rasmalai cheese patties in chilled saffron and pistachio milk',
+    url: '/images/dishes/rasmalai.webp',
+    alt: 'Rasmalai',
   },
   'tiramisu': {
-    url: 'https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80',
-    alt: 'Classic Italian Tiramisu layered with espresso ladyfingers, mascarpone, and cocoa',
+    url: '/images/dishes/tiramisu.jpeg',
+    alt: 'Tiramisu',
   },
   'chocolate-brownie': {
-    url: 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80',
-    alt: 'Rich decadent Chocolate Fudge Brownie with dense chocolate center',
+    url: '/images/dishes/chocolate-brownie.jpeg',
+    alt: 'Chocolate Brownie',
   },
 
-  // === 12. PIZZA JOINT, WINGS, PASTA & FISH ===
+  // === PIZZA JOINT, WINGS, PASTA & FISH ===
   'pepperoni-pizza': {
-    url: 'https://images.unsplash.com/photo-1618213837799-25d5552820d3?auto=format&fit=crop&w=700&q=80',
-    alt: 'Stone-baked Pepperoni Pizza with melted mozzarella and crispy pepperoni slices',
+    url: '/images/dishes/pepperoni-pizza.jpeg',
+    alt: 'Pepperoni Pizza',
   },
   'hawaiian': {
-    url: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80',
-    alt: 'Classic Hawaiian Pizza topped with savory ham, sweet pineapple chunks, and cheese',
+    url: '/images/dishes/hawaiian.jpeg',
+    alt: 'Hawaiian',
   },
   'veggie-lover': {
-    url: 'https://images.unsplash.com/photo-1788537894898-6e90a3abeea1?auto=format&fit=crop&w=700&q=80',
-    alt: 'Gourmet Veggie Lover Pizza loaded with bell peppers, mushrooms, onions, and olives',
+    url: '/images/dishes/veggie-lover.jpeg',
+    alt: 'Veggie Lover',
   },
   'works': {
-    url: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80',
-    alt: 'Loaded Works Pizza with pepperoni, Italian sausage, bell peppers, onions, and mushrooms',
+    url: '/images/dishes/works.jpeg',
+    alt: 'Works',
   },
   'meat-lover': {
-    url: 'https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=700&q=80',
-    alt: 'Hearty Meat Lover Pizza packed with pepperoni, crispy bacon, Italian sausage, and cheese',
+    url: '/images/dishes/meat-lover.jpeg',
+    alt: 'Meat Lover',
   },
   'chicken-bacon-ranch': {
-    url: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80',
-    alt: 'Creamy Chicken Bacon Ranch Pizza topped with seasoned grilled chicken and smoky bacon',
+    url: '/images/dishes/chicken-bacon-ranch.jpeg',
+    alt: 'Chicken Bacon Ranch',
   },
   'paneer-tikka-pizza': {
-    url: 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=80',
-    alt: 'Fusion Paneer Tikka Pizza on stone-baked crust with butter sauce and roasted peppers',
+    url: '/images/dishes/paneer-tikka-pizza.jpeg',
+    alt: 'Paneer Tikka Pizza',
   },
   'butter-chicken-pizza': {
-    url: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80',
-    alt: 'Signature Butter Chicken Pizza with tender chicken in velvety sauce and mozzarella',
+    url: '/images/dishes/butter-chicken-pizza.jpeg',
+    alt: 'Butter Chicken Pizza',
   },
   'all-meat': {
-    url: 'https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=700&q=80',
-    alt: 'All Meat Stone-Baked Pizza loaded with assorted premium meats and double cheese',
+    url: '/images/dishes/all-meat.jpeg',
+    alt: 'All Meat',
   },
   'garlic-fingers': {
-    url: 'https://images.unsplash.com/photo-1573821663912-569905455b1c?auto=format&fit=crop&w=700&q=80',
-    alt: 'Atlantic Canadian style Garlic Fingers with melted mozzarella and savory garlic butter',
+    url: '/images/dishes/garlic-fingers.jpeg',
+    alt: 'Garlic Fingers',
   },
   'cheese-bread': {
-    url: 'https://images.unsplash.com/photo-1573821663912-569905455b1c?auto=format&fit=crop&w=700&q=80',
-    alt: 'Toasted artisan Cheese Bread smothered with thick melted cheese and garlic',
+    url: '/images/dishes/cheese-bread.jpeg',
+    alt: 'Cheese Bread',
   },
   'chicken-wings': {
-    url: 'https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=700&q=80',
-    alt: 'Crispy glazed Chicken Wings tossed in savory sauce with dipping sauce',
+    url: '/images/dishes/chicken-wings.jpeg',
+    alt: 'Chicken Wings',
   },
   'chicken-strips': {
-    url: 'https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=80',
-    alt: 'Golden tender Chicken Breast Strips with crispy seasoned coating',
+    url: '/images/dishes/chicken-strips.jpeg',
+    alt: 'Chicken Strips',
   },
   'penne-alfredo': {
-    url: 'https://images.unsplash.com/photo-1662478838323-2b4d9dba8ce8?auto=format&fit=crop&w=700&q=80',
-    alt: 'Penne Alfredo pasta coated in rich parmesan cream sauce with cracked black pepper',
+    url: '/images/dishes/penne-alfredo.jpeg',
+    alt: 'Penne Alfredo',
   },
   'penne-arrabbiata': {
-    url: 'https://images.unsplash.com/photo-1621996346565-e3d5d628169e?auto=format&fit=crop&w=700&q=80',
-    alt: 'Spicy Penne Arrabbiata pasta tossed in fiery garlic tomato sauce with fresh basil',
+    url: '/images/dishes/penne-arrabbiata.jpeg',
+    alt: 'Penne Arrabbiata',
   },
   'tandoori-pasta': {
-    url: 'https://images.unsplash.com/photo-1662478838323-2b4d9dba8ce8?auto=format&fit=crop&w=700&q=80',
-    alt: 'Fusion Tandoori Penne Pasta in creamy spiced masala tomato cream sauce',
+    url: '/images/dishes/tandoori-pasta.jpeg',
+    alt: 'Tandoori Pasta',
   },
   'chicken-penne-alfredo': {
-    url: 'https://images.unsplash.com/photo-1662478838323-2b4d9dba8ce8?auto=format&fit=crop&w=700&q=80',
-    alt: 'Creamy Chicken Penne Alfredo topped with sliced seasoned grilled chicken breast',
+    url: '/images/dishes/chicken-penne-alfredo.jpeg',
+    alt: 'Chicken Penne Alfredo',
   },
   'butter-chicken-pasta': {
-    url: 'https://images.unsplash.com/photo-1621996346565-e3d5d628169e?auto=format&fit=crop&w=700&q=80',
-    alt: 'Decadent Butter Chicken Penne Pasta with tender chicken in velvety sauce',
+    url: '/images/dishes/butter-chicken-pasta.jpeg',
+    alt: 'Butter Chicken Pasta',
   },
   'fish-and-chips': {
-    url: 'https://images.unsplash.com/photo-1697748836791-9ddf7e616ece?auto=format&fit=crop&w=700&q=80',
-    alt: 'Golden crispy beer-battered Fish and Chips served with tartar sauce and fries',
+    url: '/images/dishes/fish-and-chips.jpeg',
+    alt: 'Fish And Chips',
   },
 };
 
 /**
- * Helper to retrieve image data for any dish id with guaranteed fallback
+ * Helper to get an image for a specific dish
  */
-export function getDishImage(id: string, categorySlug?: string): DishImageData {
-  if (DISH_IMAGES[id]) {
+export const getDishImage = (id: string, categorySlug?: string): DishImageData => {
+  if (DISH_IMAGES[id] && DISH_IMAGES[id].url) {
     return DISH_IMAGES[id];
   }
-  if (categorySlug && CATEGORY_HERO_IMAGES[categorySlug]) {
+
+  if (categorySlug && CATEGORY_HERO_IMAGES[categorySlug] && CATEGORY_HERO_IMAGES[categorySlug].url) {
     return CATEGORY_HERO_IMAGES[categorySlug];
   }
+
   return {
-    url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80',
-    alt: 'Hillside freshly prepared food specialty',
+    url: '/images/categories/ambarsari-kulcha-house.jpeg',
+    alt: 'Freshly prepared specialty at Hillside Pizza & Ambarsari Kulcha',
   };
-}
+};
 
 /**
- * Helper to retrieve hero image for a category
+ * Helper to get hero banner image for a category
  */
-export function getCategoryHeroImage(slug: string): DishImageData {
+export const getCategoryHeroImage = (slug: string): DishImageData => {
   return (
     CATEGORY_HERO_IMAGES[slug] || {
-      url: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1200&q=80',
-      alt: 'Hillside Pizza and Ambarsari Kulcha specialties',
+      url: '/images/categories/ambarsari-kulcha-house.jpeg',
+      alt: 'Hillside Pizza & Ambarsari Kulcha culinary category specialties',
     }
   );
-}
+};

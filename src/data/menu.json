@@ -17,7 +17,7 @@
             "diet": "veg",
             "price": 8.99,
             "servingNote": "3 pcs",
-            "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/samosa-cigar.jpeg"
           },
           {
             "id": "veg-samosa",
@@ -25,7 +25,7 @@
             "description": "Crisp, golden-fried pastry pockets stuffed with a savory, warmly spiced potato filling, served with fresh mint chutney.",
             "diet": "veg",
             "price": 2.49,
-            "image": "https://images.unsplash.com/photo-1761051970492-0d54d728e3e3?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/veg-samosa.jpeg"
           },
           {
             "id": "golgappa",
@@ -34,7 +34,7 @@
             "diet": "veg",
             "price": 8.99,
             "servingNote": "9 puris",
-            "image": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/golgappa.jpeg"
           },
           {
             "id": "dahi-puri",
@@ -42,7 +42,7 @@
             "description": "Crispy mini puris stuffed with potatoes and chickpeas, topped with chilled whipped yogurt, sweet tamarind, zesty mint chutney, and crunchy sev.",
             "diet": "veg",
             "price": 9.99,
-            "image": "https://images.unsplash.com/photo-1732519970445-8f2d6998961f?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/dahi-puri.jpeg"
           },
           {
             "id": "tikki-chaat",
@@ -50,7 +50,7 @@
             "description": "Golden pan-fried spiced potato patties topped with tangy tamarind, mint chutney, creamy yogurt, onions, and crisp sev.",
             "diet": "veg",
             "price": 9.99,
-            "image": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/tikki-chaat.jpeg"
           },
           {
             "id": "chole-bhature",
@@ -58,7 +58,7 @@
             "description": "Hearty, slow-cooked spiced chickpea curry served alongside two fluffy, golden-fried leavened breads, pickled onions, and tangy chutney.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chole-bhature.webp"
           },
           {
             "id": "paneer-bhature",
@@ -66,7 +66,7 @@
             "description": "Rich spiced chickpea curry paired with two golden-fried leavened breads stuffed with seasoned crumbled paneer.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/paneer-bhature.jpeg"
           },
           {
             "id": "samosa-poutine",
@@ -74,7 +74,7 @@
             "description": "Crispy golden crushed samosa topped with melted cheese curds and zesty chutneys.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/samosa-poutine.jpeg"
           },
           {
             "id": "ambarsari-fish-pakoda",
@@ -83,7 +83,7 @@
             "diet": "non-veg",
             "price": 16.99,
             "servingNote": "8 pcs",
-            "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/ambarsari-fish-pakoda.jpeg"
           },
           {
             "id": "chicken-samosa",
@@ -91,7 +91,7 @@
             "description": "Crisp, golden-fried pastry pockets filled with savory spiced minced chicken and aromatic herbs, served with mint chutney.",
             "diet": "non-veg",
             "price": 3.49,
-            "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-samosa.jpeg"
           }
         ]
       },
@@ -105,7 +105,7 @@
             "description": "Crispy golden-fried pastry rolls stuffed with seasoned shredded cabbage, carrots, and bell peppers, served with sweet chili sauce.",
             "diet": "veg",
             "price": 7.99,
-            "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/veg-springroll.jpeg"
           },
           {
             "id": "honey-chilli-potatoes",
@@ -113,7 +113,7 @@
             "description": "Crispy fried potato fingers tossed in a sweet, spicy, and tangy glaze with sesame seeds and spring onions.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/honey-chilli-potatoes.jpeg"
           },
           {
             "id": "dragon-fire-lollipops",
@@ -121,7 +121,7 @@
             "description": "Crispy chicken drumettes tossed in a fiery, garlicky Indo-Chinese chili sauce with scallions.",
             "diet": "non-veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/dragon-fire-lollipops.jpeg"
           }
         ]
       }
@@ -142,7 +142,7 @@
           {
             "id": "steamed-momos",
             "name": "Steamed Momos",
-            "description": "Delicate, hand-folded dumplings steamed until tender—filled with seasoned vegetables or spiced minced chicken—served with fiery red chili chutney.",
+            "description": "Delicate, hand-folded dumplings steamed until tender\u2014filled with seasoned vegetables or spiced minced chicken\u2014served with fiery red chili chutney.",
             "diet": "veg",
             "variants": [
               {
@@ -155,7 +155,7 @@
               }
             ],
             "variantKind": "diet",
-            "image": "https://images.unsplash.com/photo-1523905330026-b8bd1f5f320e?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/steamed-momos.jpeg"
           },
           {
             "id": "crispy-fried-momos",
@@ -173,7 +173,7 @@
               }
             ],
             "variantKind": "diet",
-            "image": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/crispy-fried-momos.jpeg"
           },
           {
             "id": "malai-momos",
@@ -191,7 +191,7 @@
               }
             ],
             "variantKind": "diet",
-            "image": "https://images.unsplash.com/photo-1625242661157-e8e3d0623a60?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/malai-momos.jpeg"
           },
           {
             "id": "little-dragon-momos",
@@ -209,7 +209,7 @@
               }
             ],
             "variantKind": "diet",
-            "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/little-dragon-momos.jpeg"
           }
         ]
       }
@@ -233,7 +233,7 @@
             "description": "Tender soya chaap marinated in a rich, velvety blend of cream, cashew paste, cheese, and mild spices, char-grilled in the tandoor.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1625242661157-e8e3d0623a60?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/malai-soya-chaap.jpeg"
           },
           {
             "id": "tandoori-soya-chaap",
@@ -241,7 +241,7 @@
             "description": "Juicy soya chaap marinated in spiced yogurt, ginger, garlic, and smoky tandoori masala, roasted over tandoor.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/tandoori-soya-chaap.jpeg"
           },
           {
             "id": "achari-soya-chaap",
@@ -249,7 +249,7 @@
             "description": "Succulent soya chaap infused with tangy, bold Indian pickling spices and yogurt, charred to perfection in the clay oven.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/achari-soya-chaap.jpeg"
           },
           {
             "id": "paneer-tikka",
@@ -257,7 +257,7 @@
             "description": "Cubes of fresh cottage cheese, bell peppers, and onions marinated in spiced yogurt and char-grilled in the tandoor.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1788843303849-40b7eea25824?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/paneer-tikka.jpeg"
           },
           {
             "id": "malai-paneer-tikka",
@@ -265,7 +265,7 @@
             "description": "Cubes of fresh cottage cheese, bell peppers, and onions marinated in spiced yogurt and char-grilled in the tandoor.",
             "diet": "veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/malai-paneer-tikka.jpeg"
           }
         ]
       },
@@ -289,7 +289,7 @@
               }
             ],
             "variantKind": "portion",
-            "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/tandoori-chicken.jpeg"
           },
           {
             "id": "bhathi-chicken",
@@ -297,7 +297,7 @@
             "description": "Rustic Punjabi-style chicken marinated in bold roasted spices, ginger, and garlic, slow-charred over open embers for deep smoky flavor.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/bhathi-chicken.jpeg"
           },
           {
             "id": "lamb-chops",
@@ -305,7 +305,7 @@
             "description": "Juicy lamb chops marinated in crushed spices, ginger, garlic, and yogurt, seared to tender perfection in the tandoor.",
             "diet": "non-veg",
             "price": 26.99,
-            "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/lamb-chops.jpeg"
           },
           {
             "id": "ambarsari-tandoori-fish-basa",
@@ -313,7 +313,7 @@
             "description": "Delicate Basa fillets marinated in traditional Amritsari spices, ajwain, and yogurt, char-grilled in the clay oven.",
             "diet": "non-veg",
             "price": 18.99,
-            "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/ambarsari-tandoori-fish-basa.jpeg"
           },
           {
             "id": "chicken-seekh-kebab",
@@ -321,7 +321,7 @@
             "description": "Minced chicken blended with fresh herbs, ginger, green chilies, and warm spices, skewered and roasted in the tandoor.",
             "diet": "non-veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-seekh-kebab.jpeg"
           },
           {
             "id": "mutton-seekh-kebab",
@@ -329,7 +329,7 @@
             "description": "Savory spiced minced mutton seasoned with fresh cilantro, mint, and aromatic garam masala, skewered and flame-grilled.",
             "diet": "non-veg",
             "price": 18.99,
-            "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/mutton-seekh-kebab.jpeg"
           },
           {
             "id": "non-veg-platter",
@@ -337,7 +337,7 @@
             "description": "An assorted tandoori feast featuring Tandoori Chicken, Chicken Seekh Kebab, Mutton Seekh Kebab, and Ambarsari Tandoori Fish.",
             "diet": "non-veg",
             "price": 29.99,
-            "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/non-veg-platter.jpeg"
           }
         ]
       }
@@ -361,7 +361,7 @@
             "description": "Crisp, golden fermented rice-and-lentil crepe filled with spiced mashed potatoes and onions, served with sambar and coconut chutneys.",
             "diet": "veg",
             "price": 12.99,
-            "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/masala-dosa.jpeg"
           },
           {
             "id": "ghee-dosa",
@@ -369,7 +369,7 @@
             "description": "Thin, crispy golden crepe roasted with aromatic pure ghee, served with hearty sambar and fresh chutneys.",
             "diet": "veg",
             "price": 12.99,
-            "image": "https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/ghee-dosa.jpeg"
           },
           {
             "id": "plain-dosa",
@@ -377,7 +377,7 @@
             "description": "Classic, crisp golden rice-and-lentil crepe served hot with sambar and assorted South Indian chutneys.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/plain-dosa.jpeg"
           },
           {
             "id": "idli",
@@ -385,15 +385,15 @@
             "description": "Soft, fluffy steamed rice-and-lentil cakes served warm with piping hot sambar and fresh coconut and tomato chutneys.",
             "diet": "veg",
             "price": 8.99,
-            "image": "https://images.unsplash.com/photo-1787024231387-edccb8c44700?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/idli.jpeg"
           },
           {
             "id": "vada",
             "name": "Vada",
-            "description": "Crispy, golden savory lentil donuts—crunchy outside and soft inside—served with sambar and coconut chutney.",
+            "description": "Crispy, golden savory lentil donuts\u2014crunchy outside and soft inside\u2014served with sambar and coconut chutney.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/vada.jpeg"
           },
           {
             "id": "mini-uttapams-3",
@@ -401,7 +401,7 @@
             "description": "Trio of thick, savory rice-and-lentil pancakes: one onion-chili, one onion-capsicum, and one tempered tadka, served with sambar and chutneys.",
             "diet": "veg",
             "price": 13.99,
-            "image": "https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/mini-uttapams-3.jpeg"
           },
           {
             "id": "paneer-dosa",
@@ -409,7 +409,7 @@
             "description": "Crisp golden dosa stuffed with savory spiced crumbled cottage cheese, onions, and herbs, served with sambar and chutneys.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/paneer-dosa.jpeg"
           },
           {
             "id": "cheese-dosa",
@@ -417,7 +417,7 @@
             "description": "Crispy, golden dosa loaded with melted cheese, served hot alongside sambar and fresh chutneys.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/cheese-dosa.jpeg"
           },
           {
             "id": "chicken-dosa",
@@ -425,7 +425,7 @@
             "description": "Crisp golden crepe filled with flavorful spiced minced chicken masala, served with sambar and chutneys.",
             "diet": "non-veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-dosa.jpeg"
           },
           {
             "id": "egg-dosa",
@@ -433,7 +433,7 @@
             "description": "Crispy dosa layered with seasoned beaten egg, cracked black pepper, and fresh herbs, served with sambar and chutneys.",
             "diet": "non-veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1751560455942-f859f1215826?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/egg-dosa.jpeg"
           }
         ]
       }
@@ -457,7 +457,7 @@
             "description": "Crispy spiced patty topped with stir-fried Hakka noodles, tangy street-style sauces, and fresh veggies in a toasted bun.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/noodle-burger.jpeg"
           },
           {
             "id": "aloo-tikki-burger",
@@ -465,7 +465,7 @@
             "description": "Golden-fried spiced potato patty layered with crisp lettuce, onions, tomatoes, and zesty chutneys on a toasted bun.",
             "diet": "veg",
             "price": 10.99,
-            "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/aloo-tikki-burger.jpeg"
           },
           {
             "id": "paneer-rumali-wrap",
@@ -473,7 +473,7 @@
             "description": "Char-grilled spiced paneer tikka, crunchy onions, and mint chutney rolled inside a soft, paper-thin rumali roti.",
             "diet": "veg",
             "price": 12.99,
-            "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/paneer-rumali-wrap.jpeg"
           },
           {
             "id": "chicken-seekh-kebab-rumali-wrap",
@@ -481,7 +481,7 @@
             "description": "Juicy tandoori chicken seekh kebab, crisp onions, and tangy mint sauce wrapped in a soft, hand-stretched rumali roti.",
             "diet": "non-veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-seekh-kebab-rumali-wrap.jpeg"
           }
         ]
       }
@@ -505,7 +505,7 @@
             "description": "Wok-tossed Hakka noodles stir-fried with crisp julienned vegetables, soy sauce, garlic, and aromatic seasonings.",
             "diet": "veg",
             "price": 13.99,
-            "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/veg-noodles.jpeg"
           },
           {
             "id": "veg-fried-rice",
@@ -513,7 +513,7 @@
             "description": "Fragrant basmati rice wok-tossed with finely diced mixed vegetables, spring onions, soy sauce, and garlic.",
             "diet": "veg",
             "price": 13.99,
-            "image": "https://images.unsplash.com/photo-1612183078948-11291ada6356?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/veg-fried-rice.jpeg"
           },
           {
             "id": "gobi-manchurian",
@@ -521,7 +521,7 @@
             "description": "Crispy battered cauliflower florets tossed in a savory, tangy soy-garlic and ginger Manchurian sauce.",
             "diet": "veg",
             "price": 13.99,
-            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/gobi-manchurian.jpeg"
           },
           {
             "id": "chilli-paneer",
@@ -529,7 +529,7 @@
             "description": "Golden-fried cottage cheese cubes stir-fried with bell peppers, onions, green chilies, and bold soy-garlic sauce.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chilli-paneer.jpeg"
           }
         ]
       },
@@ -543,7 +543,7 @@
             "description": "Wok-tossed Hakka noodles loaded with tender chicken, juicy shrimp, scrambled egg, crisp veggies, and savory soy-garlic sauce.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/noodles-chicken-shrimp-egg.jpeg"
           },
           {
             "id": "fried-rice-chicken-shrimp-egg",
@@ -551,7 +551,7 @@
             "description": "Aromatic wok-fried rice tossed with tender chicken, shrimp, scrambled egg, scallions, and savory Indo-Chinese seasonings.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1627308595186-e6bb36712645?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/fried-rice-chicken-shrimp-egg.jpeg"
           },
           {
             "id": "chilli-chicken",
@@ -559,7 +559,7 @@
             "description": "Crispy marinated chicken bites wok-tossed with fresh green chilies, bell peppers, onions, and a spicy soy-garlic glaze.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chilli-chicken.jpeg"
           },
           {
             "id": "chicken-manchurian",
@@ -567,7 +567,7 @@
             "description": "Tender crispy chicken pieces simmered in a rich, savory ginger-garlic and soy Manchurian sauce with spring onions.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-manchurian.jpeg"
           }
         ]
       }
@@ -592,7 +592,7 @@
             "description": "Fresh cottage cheese cubes tossed with crisp bell peppers, onions, and tomatoes in a bold gravy.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/kadai-paneer.jpeg"
           },
           {
             "id": "mixed-veg-special",
@@ -600,7 +600,7 @@
             "description": "Cauliflower, bell pepper, green peas, and corn tossed in a spicy tangy sauce.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/mixed-veg-special.jpeg"
           },
           {
             "id": "paneer-butter-masala",
@@ -608,7 +608,7 @@
             "description": "Soft cubes of paneer simmered in a velvety, mildly sweet tomato, butter, and cashew cream sauce.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/paneer-butter-masala.jpeg"
           },
           {
             "id": "dal-makhni",
@@ -616,7 +616,7 @@
             "description": "Whole black lentils and kidney beans slow-cooked overnight with butter, cream, ginger, and aromatic spices.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/dal-makhni.jpeg"
           },
           {
             "id": "dal-tadka",
@@ -624,7 +624,7 @@
             "description": "Yellow lentils simmered until tender and finished with a sizzling tempering of cumin seeds, garlic, tomatoes, and ghee.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/dal-tadka.jpeg"
           },
           {
             "id": "chole-masala",
@@ -632,7 +632,7 @@
             "description": "Tender chickpeas cooked in a robust, tangy onion-tomato gravy infused with roasted cumin, coriander, and traditional Punjabi spices.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chole-masala.jpeg"
           },
           {
             "id": "bhindi-do-pyaza",
@@ -640,15 +640,15 @@
             "description": "Fresh okra stir-fried with double the onions, tomatoes, ginger, and warm homestyle spices.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/bhindi-do-pyaza.jpeg"
           },
           {
             "id": "mushroom-do-pyaza",
             "name": "Mushroom Do Pyaza",
-            "description": "Button mushrooms cooked with caramelized and sautéed onions in a rich, spiced tomato-onion masala.",
+            "description": "Button mushrooms cooked with caramelized and saut\u00e9ed onions in a rich, spiced tomato-onion masala.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/mushroom-do-pyaza.jpeg"
           },
           {
             "id": "palak-paneer",
@@ -656,7 +656,7 @@
             "description": "Soft cottage cheese cubes simmered in a smooth, vibrant puree of fresh spinach tempered with garlic and mild spices.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/palak-paneer.jpeg"
           },
           {
             "id": "paneer-lababdar",
@@ -664,7 +664,7 @@
             "description": "Cottage cheese cubes cooked in a rich, creamy onion-tomato gravy enriched with grated paneer and aromatic spices.",
             "diet": "veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/paneer-lababdar.jpeg"
           },
           {
             "id": "tawa-soya-chaap",
@@ -672,7 +672,7 @@
             "description": "Tender soya chaap tossed in a thick, spicy onion, pepper, and tomato masala.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/tawa-soya-chaap.jpeg"
           }
         ]
       },
@@ -686,7 +686,7 @@
             "description": "Tender chicken pieces stir-fried with bell peppers, onions, and tomatoes in a bold, freshly roasted kadai spice blend.",
             "diet": "non-veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/kadai-chicken.jpeg"
           },
           {
             "id": "chicken-tikka-masala",
@@ -694,7 +694,7 @@
             "description": "Tandoor-roasted chicken tikka simmered in a rich, spiced tomato-onion cream sauce.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-tikka-masala.jpeg"
           },
           {
             "id": "butter-chicken",
@@ -702,7 +702,7 @@
             "description": "Tandoori chicken pieces simmered in a smooth, creamy tomato and butter gravy with subtle aromatic spices.",
             "diet": "non-veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/butter-chicken.jpeg"
           },
           {
             "id": "fish-coconut-curry",
@@ -710,7 +710,7 @@
             "description": "Tender fish fillets simmered in a fragrant, mildly spiced coconut milk gravy tempered with curry leaves and mustard seeds.",
             "diet": "non-veg",
             "price": 19.99,
-            "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/fish-coconut-curry.jpeg"
           },
           {
             "id": "mutton-rogan-josh",
@@ -718,7 +718,7 @@
             "description": "Succulent bone-in mutton slow-braised in a deeply flavorful, aromatic Kashmiri-style yogurt and warm spice gravy.",
             "diet": "non-veg",
             "price": 22.99,
-            "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/mutton-rogan-josh.jpeg"
           },
           {
             "id": "ambarsari-mutton",
@@ -726,7 +726,7 @@
             "description": "Traditional Amritsari-style tender mutton slow-cooked in a rich, hearty onion, garlic, and freshly ground spice masala.",
             "diet": "non-veg",
             "price": 22.99,
-            "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/ambarsari-mutton.jpeg"
           },
           {
             "id": "ambarsari-chicken-curry",
@@ -734,7 +734,7 @@
             "description": "Homestyle Punjabi chicken curry slow-simmered with caramelized onions, tomatoes, ginger, garlic, and fragrant whole spices.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/ambarsari-chicken-curry.jpeg"
           },
           {
             "id": "kadai-shrimp-curry",
@@ -742,7 +742,7 @@
             "description": "Succulent shrimp tossed with bell peppers, onions, and aromatic spices in a rich, sizzling kadai-style curry.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1559737558-245ff29d2b54?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/kadai-shrimp-curry.webp"
           }
         ]
       },
@@ -756,7 +756,7 @@
             "description": "Soft, fluffy leavened flatbread baked fresh in the tandoor and brushed with melted butter.",
             "diet": "veg",
             "price": 2.99,
-            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/butter-naan.jpeg"
           },
           {
             "id": "garlic-naan",
@@ -764,7 +764,7 @@
             "description": "Tandoor-baked leavened flatbread topped with freshly minced garlic, herbs, and melted butter.",
             "diet": "veg",
             "price": 3.49,
-            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/garlic-naan.jpeg"
           },
           {
             "id": "kalonji-naan",
@@ -772,7 +772,7 @@
             "description": "Soft tandoori naan topped with aromatic black onion seeds (nigella), fresh herbs, and butter.",
             "diet": "veg",
             "price": 4.49,
-            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/kalonji-naan.jpeg"
           },
           {
             "id": "lachha-paratha",
@@ -780,7 +780,7 @@
             "description": "Flaky, multi-layered whole wheat flatbread baked crisp in the tandoor and brushed with butter.",
             "diet": "veg",
             "price": 4.99,
-            "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/lachha-paratha.jpeg"
           },
           {
             "id": "tawa-roti",
@@ -788,15 +788,15 @@
             "description": "Soft, wholesome whole-wheat flatbread cooked fresh on a traditional griddle.",
             "diet": "veg",
             "price": 1.99,
-            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/tawa-roti.jpeg"
           },
           {
             "id": "bhatura",
             "name": "Bhatura",
-            "description": "Fluffy, golden-fried leavened bread—soft on the inside with a light, airy crisp.",
+            "description": "Fluffy, golden-fried leavened bread\u2014soft on the inside with a light, airy crisp.",
             "diet": "veg",
             "price": 3.49,
-            "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/bhatura.jpeg"
           }
         ]
       }
@@ -820,7 +820,7 @@
             "description": "Fragrant long-grain basmati rice layered with spiced seasonal vegetables, caramelized onions, and mint, served with raita.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/veg-biryani.jpeg"
           },
           {
             "id": "chicken-biryani",
@@ -828,7 +828,7 @@
             "description": "Aromatic basmati rice cooked with tender marinated chicken, warm whole spices, and fried onions, served with raita.",
             "diet": "non-veg",
             "price": 18.99,
-            "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-biryani.jpeg"
           },
           {
             "id": "ghee-mutton-biryani",
@@ -836,7 +836,7 @@
             "description": "Succulent mutton pieces and fragrant basmati rice cooked with pure ghee, caramelized onions, and traditional biryani spices, served with raita.",
             "diet": "non-veg",
             "price": 22.99,
-            "image": "https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/ghee-mutton-biryani.jpeg"
           },
           {
             "id": "prawn-biryani",
@@ -844,7 +844,7 @@
             "description": "Juicy, spiced prawns layered with aromatic basmati rice, fresh herbs, and caramelized onions, served with raita.",
             "diet": "non-veg",
             "price": 22.99,
-            "image": "https://images.unsplash.com/photo-1559737558-245ff29d2b54?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/prawn-biryani.jpeg"
           }
         ]
       }
@@ -868,7 +868,7 @@
             "description": "Crisp, flaky tandoor-baked Amritsari flatbread stuffed with spiced mashed potatoes, onions, and fresh cilantro, served with chole and chutney.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/aloo-kulcha.jpeg"
           },
           {
             "id": "paneer-kulcha",
@@ -876,7 +876,7 @@
             "description": "Golden tandoori kulcha generously stuffed with spiced grated cottage cheese and herbs, served with hearty chole and tangy chutney.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1781332146569-9c5093bc2ca5?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/paneer-kulcha.jpeg"
           },
           {
             "id": "gobi-kulcha",
@@ -884,7 +884,7 @@
             "description": "Crisp clay-oven flatbread filled with finely grated, spiced cauliflower and fresh coriander, served with chole and chutney.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/gobi-kulcha.jpeg"
           },
           {
             "id": "dry-fruit-kulcha",
@@ -892,7 +892,7 @@
             "description": "Rich, flaky tandoori kulcha stuffed with a sweet and savory blend of paneer, cashews, almonds, raisins, and aromatic spices.",
             "diet": "veg",
             "price": 18.99,
-            "image": "https://images.unsplash.com/photo-1781332146569-9c5093bc2ca5?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/dry-fruit-kulcha.jpeg"
           },
           {
             "id": "mixed-kulcha",
@@ -900,7 +900,7 @@
             "description": "Crisp Amritsari kulcha loaded with a flavorful medley of spiced potatoes, paneer, cauliflower, and onions, served with chole and chutney.",
             "diet": "veg",
             "price": 18.99,
-            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/mixed-kulcha.jpeg"
           },
           {
             "id": "sity-kulcha-spicy",
@@ -908,7 +908,7 @@
             "description": "Fiery Amritsari-style stuffed kulcha packed with bold green chilies, tangy spices, and mashed potatoes, served with chole.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/sity-kulcha-spicy.jpeg"
           },
           {
             "id": "bheega-kulcha",
@@ -916,7 +916,7 @@
             "description": "Soft kulcha soaked in rich, spiced chickpea gravy and topped with fresh onions, tangy chutney, and warm masala.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/bheega-kulcha.jpeg"
           },
           {
             "id": "saag-with-makki-ki-roti",
@@ -924,7 +924,7 @@
             "description": "Traditional Punjabi slow-cooked mustard greens tempered with garlic and ghee, served with two rustic golden cornmeal flatbreads.",
             "diet": "veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/saag-with-makki-ki-roti.jpeg"
           },
           {
             "id": "nutri-kulcha",
@@ -932,7 +932,7 @@
             "description": "Spiced, richly simmered soya chunks in a bold Punjabi gravy served alongside soft, butter-toasted kulchas and pickled onions.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/nutri-kulcha.jpeg"
           },
           {
             "id": "mutton-keema-kulcha",
@@ -940,7 +940,7 @@
             "description": "Crisp, flaky tandoori kulcha stuffed with savory spiced minced mutton and fresh herbs, served with gravy and chutney.",
             "diet": "non-veg",
             "price": 19.99,
-            "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/mutton-keema-kulcha.jpeg"
           },
           {
             "id": "chicken-keema-kulcha",
@@ -948,7 +948,7 @@
             "description": "Golden tandoor-baked kulcha filled with flavorful spiced minced chicken and cilantro, served with gravy and chutney.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-keema-kulcha.jpeg"
           }
         ]
       }
@@ -972,7 +972,7 @@
             "description": "Steamed, fluffy long-grain white basmati rice.",
             "diet": "veg",
             "price": 3.99,
-            "image": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/plain-rice.jpeg"
           },
           {
             "id": "jeera-rice",
@@ -980,7 +980,7 @@
             "description": "Fragrant basmati rice tempered with roasted cumin seeds and a touch of ghee.",
             "diet": "veg",
             "price": 4.99,
-            "image": "https://images.unsplash.com/photo-1630409346824-4f0e7b080087?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/jeera-rice.jpeg"
           },
           {
             "id": "fries",
@@ -988,7 +988,7 @@
             "description": "Classic crispy golden-fried potato fries, lightly salted.",
             "diet": "veg",
             "price": 5.49,
-            "image": "https://images.unsplash.com/photo-1615485290836-4ebcebf44aaf?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/fries.jpeg"
           },
           {
             "id": "peri-peri-fries",
@@ -996,7 +996,7 @@
             "description": "Classic crispy golden-fried potato fries, lightly salted.",
             "diet": "veg",
             "price": 6.49,
-            "image": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/peri-peri-fries.jpeg"
           },
           {
             "id": "cheesy-fries",
@@ -1004,7 +1004,7 @@
             "description": "Classic crispy golden-fried potato fries, lightly salted.",
             "diet": "veg",
             "price": 7.49,
-            "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/cheesy-fries.jpeg"
           },
           {
             "id": "garlic-parm-fries",
@@ -1012,7 +1012,7 @@
             "description": "Classic crispy golden-fried potato fries, lightly salted.",
             "diet": "veg",
             "price": 7.49,
-            "image": "https://images.unsplash.com/photo-1615485290836-4ebcebf44aaf?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/garlic-parm-fries.jpeg"
           }
         ]
       }
@@ -1036,7 +1036,7 @@
             "description": "Soft, warm milk-solid dumplings fried golden and soaked in fragrant cardamom and rose-water syrup.",
             "diet": "veg",
             "price": 2.49,
-            "image": "https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/gulab-jamun.jpeg"
           },
           {
             "id": "rasmalai",
@@ -1044,7 +1044,7 @@
             "description": "Delicate, spongy cottage cheese patties chilled in sweet, saffron- and cardamom-infused milk, garnished with pistachios.",
             "diet": "veg",
             "price": 2.99,
-            "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/rasmalai.webp"
           },
           {
             "id": "tiramisu",
@@ -1052,7 +1052,7 @@
             "description": "Classic Italian layered dessert with espresso-soaked ladyfingers, creamy mascarpone, and a dusting of cocoa powder.",
             "diet": "veg",
             "price": 3.99,
-            "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/tiramisu.jpeg"
           },
           {
             "id": "chocolate-brownie",
@@ -1060,7 +1060,7 @@
             "description": "Rich, fudgy baked chocolate brownie with a crisp top and decadent chocolate flavor, served with vanilla ice cream.",
             "diet": "veg",
             "price": 4.99,
-            "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chocolate-brownie.jpeg"
           }
         ]
       }
@@ -1073,7 +1073,7 @@
     "number": 12,
     "name": "PIZZA JOINT, WINGS, PASTA & FISH",
     "intro": "Handcrafted stone-baked pizzas, saucy chicken wings, freshly prepared pastas, and golden battered fish. Prepared fresh with premium ingredients.",
-    "sizeNote": "Pizza sizes: S (10\") · M (12\") · L (14\") · XL (16\")",
+    "sizeNote": "Pizza sizes: S (10\") \u00b7 M (12\") \u00b7 L (14\") \u00b7 XL (16\")",
     "subsections": [
       {
         "id": "gourmet-pizzas",
@@ -1104,7 +1104,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://images.unsplash.com/photo-1618213837799-25d5552820d3?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/pepperoni-pizza.jpeg"
           },
           {
             "id": "hawaiian",
@@ -1130,7 +1130,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/hawaiian.jpeg"
           },
           {
             "id": "veggie-lover",
@@ -1156,7 +1156,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://images.unsplash.com/photo-1788537894898-6e90a3abeea1?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/veggie-lover.jpeg"
           },
           {
             "id": "works",
@@ -1182,7 +1182,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/works.jpeg"
           },
           {
             "id": "meat-lover",
@@ -1208,7 +1208,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/meat-lover.jpeg"
           },
           {
             "id": "chicken-bacon-ranch",
@@ -1234,7 +1234,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-bacon-ranch.jpeg"
           },
           {
             "id": "paneer-tikka-pizza",
@@ -1260,7 +1260,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/paneer-tikka-pizza.jpeg"
           },
           {
             "id": "butter-chicken-pizza",
@@ -1286,7 +1286,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/butter-chicken-pizza.jpeg"
           },
           {
             "id": "all-meat",
@@ -1312,7 +1312,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/all-meat.jpeg"
           }
         ]
       },
@@ -1344,7 +1344,7 @@
               }
             ],
             "variantKind": "size",
-            "image": "https://images.unsplash.com/photo-1573821663912-569905455b1c?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/garlic-fingers.jpeg"
           },
           {
             "id": "cheese-bread",
@@ -1352,7 +1352,7 @@
             "description": "Warm, golden-baked bread topped with melted mozzarella and cheddar cheese and Italian herbs, served with marinara sauce.",
             "diet": "veg",
             "price": 9.99,
-            "image": "https://images.unsplash.com/photo-1573821663912-569905455b1c?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/cheese-bread.jpeg"
           },
           {
             "id": "chicken-wings",
@@ -1360,7 +1360,7 @@
             "description": "Crispy, juicy chicken wings tossed in your choice of savory or spicy sauce, served with cool dipping sauce.",
             "diet": "non-veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-wings.jpeg"
           },
           {
             "id": "chicken-strips",
@@ -1368,7 +1368,7 @@
             "description": "Crispy, golden-breaded tender chicken breast strips served hot with your choice of dipping sauce.",
             "diet": "non-veg",
             "price": 13.99,
-            "image": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-strips.jpeg"
           }
         ]
       },
@@ -1382,7 +1382,7 @@
             "description": "Al dente penne pasta tossed in a rich, creamy Parmesan and garlic Alfredo sauce.",
             "diet": "veg",
             "price": 15.99,
-            "image": "https://images.unsplash.com/photo-1662478838323-2b4d9dba8ce8?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/penne-alfredo.jpeg"
           },
           {
             "id": "penne-arrabbiata",
@@ -1390,15 +1390,15 @@
             "description": "Penne pasta tossed in a zesty, spicy crushed tomato, garlic, and red chili pepper sauce.",
             "diet": "veg",
             "price": 14.99,
-            "image": "https://images.unsplash.com/photo-1621996346565-e3d5d628169e?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/penne-arrabbiata.jpeg"
           },
           {
             "id": "tandoori-pasta",
             "name": "Tandoori Pasta",
-            "description": "Penne pasta tossed in a smoky, creamy tandoori-spiced tomato sauce with sautéed bell peppers and onions.",
+            "description": "Penne pasta tossed in a smoky, creamy tandoori-spiced tomato sauce with saut\u00e9ed bell peppers and onions.",
             "diet": "veg",
             "price": 16.99,
-            "image": "https://images.unsplash.com/photo-1662478838323-2b4d9dba8ce8?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/tandoori-pasta.jpeg"
           },
           {
             "id": "chicken-penne-alfredo",
@@ -1406,7 +1406,7 @@
             "description": "Al dente penne pasta tossed in a rich, creamy Parmesan and garlic Alfredo sauce.",
             "diet": "non-veg",
             "price": 18.99,
-            "image": "https://images.unsplash.com/photo-1662478838323-2b4d9dba8ce8?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/chicken-penne-alfredo.jpeg"
           },
           {
             "id": "butter-chicken-pasta",
@@ -1414,7 +1414,7 @@
             "description": "Fusion favorite featuring penne pasta and tender chicken simmered in our signature creamy butter chicken sauce.",
             "diet": "non-veg",
             "price": 18.99,
-            "image": "https://images.unsplash.com/photo-1621996346565-e3d5d628169e?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/butter-chicken-pasta.jpeg"
           },
           {
             "id": "fish-and-chips",
@@ -1422,7 +1422,7 @@
             "description": "Crispy golden beer-battered fish fillets served with thick-cut fries, tartar sauce, and lemon.",
             "diet": "non-veg",
             "price": 17.99,
-            "image": "https://images.unsplash.com/photo-1697748836791-9ddf7e616ece?auto=format&fit=crop&w=700&q=80"
+            "image": "/images/dishes/fish-and-chips.jpeg"
           }
         ]
       }

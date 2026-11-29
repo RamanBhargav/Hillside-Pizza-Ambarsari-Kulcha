@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { Utensils } from 'lucide-react';
 
 export interface FoodImageProps {
@@ -18,7 +18,14 @@ export const FoodImage: React.FC<FoodImageProps> = ({
   diet,
 }) => {
   const [hasError, setHasError] = useState(false);
-  const [isLoaded, setIsLoaded] = useState(false);
+  const imgRef = useRef<HTMLImageElement>(null);
+
+  // Check if image is already cached / complete on mount
+  useEffect(() => {
+    if (imgRef.current && imgRef.current.complete && imgRef.current.naturalWidth > 0) {
+      setHasError(false);
+    }
+  }, [src]);
 
   // If no source or error occurred, render warm styled culinary fallback
   if (!src || hasError) {
@@ -46,24 +53,15 @@ export const FoodImage: React.FC<FoodImageProps> = ({
 
   return (
     <div className={`relative overflow-hidden bg-sand/30 ${aspectRatioClass} ${className}`}>
-      {/* Skeleton loader placeholder while loading */}
-      {!isLoaded && (
-        <div className="absolute inset-0 bg-sand/40 animate-pulse flex items-center justify-center">
-          <Utensils className="w-6 h-6 text-charcoal/20" />
-        </div>
-      )}
-
       {/* Main image with object-cover and smooth transition */}
       <img
+        ref={imgRef}
         src={src}
         alt={alt}
         loading="lazy"
         decoding="async"
-        onLoad={() => setIsLoaded(true)}
         onError={() => setHasError(true)}
-        className={`w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105 ${
-          isLoaded ? 'opacity-100' : 'opacity-0'
-        }`}
+        className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
       />
     </div>
   );

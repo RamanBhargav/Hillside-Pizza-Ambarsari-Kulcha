@@ -26,7 +26,7 @@ const SIGNATURES: SignatureItem[] = [
     diet: 'veg',
     description:
       'Crisp, flaky tandoor-baked Amritsari flatbread stuffed with spiced mashed potatoes, onions, and fresh cilantro, served with chole and chutney.',
-    image: 'https://images.unsplash.com/photo-1697155406014-04dc649b0953?auto=format&fit=crop&w=800&q=80',
+    image: '/images/dishes/aloo-kulcha.jpeg',
     craftBadge: 'Authentic Clay Oven',
   },
   {
@@ -37,7 +37,7 @@ const SIGNATURES: SignatureItem[] = [
     diet: 'veg',
     description:
       'Golden tandoori kulcha generously stuffed with spiced grated cottage cheese and herbs, served with hearty chole and tangy chutney.',
-    image: 'https://images.unsplash.com/photo-1781332146569-9c5093bc2ca5?auto=format&fit=crop&w=800&q=80',
+    image: '/images/dishes/paneer-kulcha.jpeg',
     craftBadge: 'Fresh Cottage Cheese',
   },
   {
@@ -48,7 +48,7 @@ const SIGNATURES: SignatureItem[] = [
     diet: 'veg',
     description:
       'Rich butter sauce base topped with marinated paneer tikka, melted mozzarella, red onions, and aromatic roasted garlic on a stone-baked crust.',
-    image: 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80',
+    image: '/images/dishes/paneer-tikka-pizza.jpeg',
     craftBadge: 'Stone-Baked Fusion',
   },
   {
@@ -59,7 +59,7 @@ const SIGNATURES: SignatureItem[] = [
     diet: 'non-veg',
     description:
       'Velvety butter chicken sauce base topped with tender marinated chicken, melted mozzarella, crisp green peppers, and sweet onions.',
-    image: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80',
+    image: '/images/dishes/butter-chicken-pizza.jpeg',
     craftBadge: 'Chef Recommendation',
   },
   {
@@ -70,7 +70,7 @@ const SIGNATURES: SignatureItem[] = [
     diet: 'non-veg',
     description:
       'Crisp, flaky tandoori kulcha stuffed with savory spiced minced mutton and fresh herbs, served with rich gravy and tangy chutney.',
-    image: 'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=800&q=80',
+    image: '/images/dishes/mutton-keema-kulcha.jpeg',
     craftBadge: 'Clay Tandoor Roast',
   },
   {
@@ -81,7 +81,7 @@ const SIGNATURES: SignatureItem[] = [
     diet: 'non-veg',
     description:
       'Zesty Italian marinara sauce generously layered with melted mozzarella cheese and crispy, savory sliced pepperoni.',
-    image: 'https://images.unsplash.com/photo-1618213837799-25d5552820d3?auto=format&fit=crop&w=800&q=80',
+    image: '/images/dishes/pepperoni-pizza.jpeg',
     craftBadge: 'Stone-Oven Classic',
   },
 ];
