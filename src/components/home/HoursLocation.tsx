@@ -3,7 +3,8 @@ import { SITE } from '../../data/site';
 import { getKitchenStatus } from '../../lib/hours';
 import { getWhatsAppLink } from '../../lib/whatsapp';
 import { Reveal } from '../../lib/motion';
-import { MapPin, Phone, Mail, MessageSquare, ExternalLink, Clock } from 'lucide-react';
+import { MapPin, Mail, ExternalLink, Clock } from 'lucide-react';
+import { WhatsAppIcon, SolidPhoneIcon } from '../common/Icons';
 
 export const HoursLocation: React.FC = () => {
   const status = useMemo(() => getKitchenStatus(), []);
@@ -121,7 +122,7 @@ export const HoursLocation: React.FC = () => {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div className="p-4 rounded-xl bg-paper border border-sand/70 shadow-sm">
                       <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-charcoal/50 mb-1">
-                        <Phone className="w-3.5 h-3.5 text-tomato" />
+                        <SolidPhoneIcon className="w-3.5 h-3.5 text-tomato" />
                         <span>Phone</span>
                       </div>
                       <a href={SITE.contact.phoneHref} className="font-bold text-charcoal hover:text-tomato text-sm sm:text-base transition-colors">
@@ -147,7 +148,7 @@ export const HoursLocation: React.FC = () => {
                   href={SITE.contact.phoneHref}
                   className="w-full py-3.5 px-5 rounded-full bg-charcoal text-paper font-sans font-semibold text-sm flex items-center justify-center gap-2 hover:bg-tomato hover:-translate-y-0.5 shadow-warm transition-all active:scale-98"
                 >
-                  <Phone className="w-4 h-4 text-tomato" />
+                  <SolidPhoneIcon className="w-4 h-4 text-tomato" />
                   <span>Call {SITE.contact.phone}</span>
                 </a>
 
@@ -155,9 +156,9 @@ export const HoursLocation: React.FC = () => {
                   href={getWhatsAppLink()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-3.5 px-5 rounded-full bg-tomato text-paper font-sans font-semibold text-sm flex items-center justify-center gap-2 hover:bg-tomato/90 hover:-translate-y-0.5 shadow-warm transition-all active:scale-98"
+                  className="w-full py-3.5 px-5 rounded-full bg-[#25D366] text-white font-sans font-semibold text-sm flex items-center justify-center gap-2 hover:bg-[#20ba5a] hover:-translate-y-0.5 shadow-[0_4px_14px_rgba(37,211,102,0.35)] transition-all active:scale-98"
                 >
-                  <MessageSquare className="w-4 h-4" />
+                  <WhatsAppIcon className="w-4 h-4" />
                   <span>Order on WhatsApp</span>
                 </a>
               </div>

@@ -7,7 +7,8 @@ import { CategorySection } from '../components/menu/CategorySection';
 import { MenuSearch } from '../components/menu/MenuSearch';
 import { DietFilter, DietFilterType } from '../components/menu/DietFilter';
 import { matchesQuery } from '../lib/search';
-import { MessageSquare, Phone, RotateCcw } from 'lucide-react';
+import { RotateCcw } from 'lucide-react';
+import { WhatsAppIcon, SolidPhoneIcon } from '../components/common/Icons';
 import { SITE } from '../data/site';
 import { getWhatsAppLink } from '../lib/whatsapp';
 import { Reveal } from '../lib/motion';
@@ -133,7 +134,7 @@ export const MenuPage: React.FC = () => {
               href={SITE.contact.phoneHref}
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-tomato text-paper font-sans font-semibold text-xs sm:text-sm hover:bg-tomato/90 shadow-warm transition-transform active:scale-95"
             >
-              <Phone className="w-4 h-4" />
+              <SolidPhoneIcon className="w-4 h-4 text-white" />
               <span>Call to Order: {SITE.contact.phone}</span>
             </a>
             <div className="flex items-center gap-2">
@@ -226,7 +227,7 @@ export const MenuPage: React.FC = () => {
                   href={SITE.contact.phoneHref}
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-charcoal text-paper font-sans font-semibold text-sm hover:bg-tomato hover:-translate-y-0.5 shadow-warm transition-all active:scale-95"
                 >
-                  <Phone className="w-4 h-4 text-tomato" />
+                  <SolidPhoneIcon className="w-4 h-4 text-tomato" />
                   <span>Call {SITE.contact.phone}</span>
                 </a>
 
@@ -234,9 +235,9 @@ export const MenuPage: React.FC = () => {
                   href={getWhatsAppLink('Hello Hillside Pizza & Ambarsari Kulcha! I have a question about your menu.')}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-tomato text-paper font-sans font-semibold text-sm hover:bg-tomato/90 hover:-translate-y-0.5 shadow-warm transition-all active:scale-95"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#25D366] text-white font-sans font-semibold text-sm hover:bg-[#20ba5a] hover:-translate-y-0.5 shadow-[0_4px_16px_rgba(37,211,102,0.35)] transition-all active:scale-95 group"
                 >
-                  <MessageSquare className="w-4 h-4" />
+                  <WhatsAppIcon className="w-4 h-4 text-white group-hover:scale-110 transition-transform" />
                   <span>Message on WhatsApp</span>
                 </a>
               </div>

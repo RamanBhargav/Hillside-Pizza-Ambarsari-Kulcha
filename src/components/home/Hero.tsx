@@ -5,7 +5,8 @@ import { HOME_CONTENT } from '../../data/content';
 import { SITE } from '../../data/site';
 import { getWhatsAppLink } from '../../lib/whatsapp';
 import { fadeUp, stagger } from '../../lib/motion';
-import { ArrowRight, Flame, MessageSquare, Phone, Sparkles, Star } from 'lucide-react';
+import { ArrowRight, Flame, Sparkles, Star } from 'lucide-react';
+import { WhatsAppIcon, SolidPhoneIcon } from '../common/Icons';
 
 export const Hero: React.FC = () => {
   const { eyebrow, title, subtitle, lead, badge } = HOME_CONTENT.hero;
@@ -80,7 +81,7 @@ export const Hero: React.FC = () => {
                 href={SITE.contact.phoneHref}
                 className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 rounded-full bg-tomato text-paper font-sans font-semibold text-sm sm:text-base hover:bg-tomato/90 hover:-translate-y-0.5 transition-all duration-200 shadow-warm active:scale-98"
               >
-                <Phone className="w-4 h-4" />
+                <SolidPhoneIcon className="w-4 h-4 text-white" />
                 <span>Call {SITE.contact.phone}</span>
               </a>
 
@@ -88,9 +89,9 @@ export const Hero: React.FC = () => {
                 href={getWhatsAppLink()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 rounded-full bg-paper border border-sand text-charcoal font-sans font-semibold text-sm sm:text-base hover:border-tomato hover:text-tomato hover:-translate-y-0.5 transition-all duration-200 shadow-warm-sm active:scale-98"
+                className="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 rounded-full bg-paper border border-sand text-charcoal font-sans font-semibold text-sm sm:text-base hover:border-[#25D366] hover:text-[#25D366] hover:-translate-y-0.5 transition-all duration-200 shadow-warm-sm active:scale-98 group"
               >
-                <MessageSquare className="w-4 h-4 text-leaf" />
+                <WhatsAppIcon className="w-4 h-4 text-[#25D366] group-hover:scale-110 transition-transform" />
                 <span>Order on WhatsApp</span>
               </a>
             </motion.div>

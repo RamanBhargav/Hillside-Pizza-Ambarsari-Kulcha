@@ -4,7 +4,8 @@ import { Logo } from '../brand/Logo';
 import { SITE } from '../../data/site';
 import { getWhatsAppLink } from '../../lib/whatsapp';
 import { RevealGroup, RevealItem } from '../../lib/motion';
-import { Phone, Mail, MapPin, Clock, MessageSquare, ExternalLink } from 'lucide-react';
+import { Mail, MapPin, Clock, ExternalLink } from 'lucide-react';
+import { WhatsAppIcon, SolidPhoneIcon } from '../common/Icons';
 
 export const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
@@ -93,7 +94,7 @@ export const Footer: React.FC = () => {
                 </div>
               </li>
               <li className="flex items-center gap-2.5 text-xs">
-                <Phone className="w-4 h-4 text-orange flex-shrink-0" />
+                <SolidPhoneIcon className="w-4 h-4 text-orange flex-shrink-0" />
                 <a href={SITE.contact.phoneHref} className="hover:text-paper font-medium transition-colors">
                   {SITE.contact.phone}
                 </a>
@@ -111,7 +112,7 @@ export const Footer: React.FC = () => {
                 href={SITE.contact.phoneHref}
                 className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-paper/10 border border-paper/20 text-paper text-xs font-semibold hover:bg-paper/20 hover:-translate-y-0.5 transition-all active:scale-95"
               >
-                <Phone className="w-3.5 h-3.5 text-orange" />
+                <SolidPhoneIcon className="w-3.5 h-3.5 text-orange" />
                 <span>Call Us</span>
               </a>
 
@@ -119,9 +120,9 @@ export const Footer: React.FC = () => {
                 href={getWhatsAppLink()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-tomato text-paper text-xs font-semibold hover:bg-tomato/90 hover:-translate-y-0.5 transition-all active:scale-95"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#25D366] text-white text-xs font-semibold hover:bg-[#20ba5a] hover:-translate-y-0.5 shadow-[0_4px_12px_rgba(37,211,102,0.35)] transition-all active:scale-95 group"
               >
-                <MessageSquare className="w-3.5 h-3.5" />
+                <WhatsAppIcon className="w-3.5 h-3.5 text-white group-hover:scale-110 transition-transform" />
                 <span>Message on WhatsApp</span>
               </a>
             </div>

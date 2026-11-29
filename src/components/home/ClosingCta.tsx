@@ -4,7 +4,8 @@ import { HOME_CONTENT } from '../../data/content';
 import { SITE } from '../../data/site';
 import { getWhatsAppLink } from '../../lib/whatsapp';
 import { Reveal } from '../../lib/motion';
-import { ArrowRight, MessageSquare, Phone } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
+import { WhatsAppIcon, SolidPhoneIcon } from '../common/Icons';
 
 export const ClosingCta: React.FC = () => {
   const { title, lead } = HOME_CONTENT.closingCta;
@@ -33,7 +34,7 @@ export const ClosingCta: React.FC = () => {
             href={SITE.contact.phoneHref}
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-tomato text-paper font-sans font-semibold text-base hover:bg-tomato/90 hover:-translate-y-0.5 transition-all duration-200 shadow-warm active:scale-98"
           >
-            <Phone className="w-4 h-4" />
+            <SolidPhoneIcon className="w-4 h-4 text-white" />
             <span>Call {SITE.contact.phone}</span>
           </a>
 
@@ -41,9 +42,9 @@ export const ClosingCta: React.FC = () => {
             href={getWhatsAppLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-paper border border-sand text-charcoal font-sans font-semibold text-base hover:border-tomato hover:text-tomato hover:-translate-y-0.5 transition-all duration-200 shadow-warm-sm active:scale-98"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#25D366] text-white font-sans font-semibold text-base hover:bg-[#20ba5a] hover:-translate-y-0.5 transition-all duration-200 shadow-[0_4px_16px_rgba(37,211,102,0.35)] active:scale-98 group"
           >
-            <MessageSquare className="w-4 h-4 text-leaf" />
+            <WhatsAppIcon className="w-4 h-4 text-white group-hover:scale-110 transition-transform" />
             <span>Order on WhatsApp</span>
           </a>
         </div>

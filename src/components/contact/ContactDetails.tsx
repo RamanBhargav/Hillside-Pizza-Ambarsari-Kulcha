@@ -2,7 +2,8 @@ import React, { useMemo } from 'react';
 import { SITE } from '../../data/site';
 import { getKitchenStatus } from '../../lib/hours';
 import { getWhatsAppLink } from '../../lib/whatsapp';
-import { MapPin, Phone, Mail, Clock, MessageSquare, ExternalLink } from 'lucide-react';
+import { MapPin, Mail, Clock, ExternalLink } from 'lucide-react';
+import { WhatsAppIcon, SolidPhoneIcon } from '../common/Icons';
 
 export const ContactDetails: React.FC = () => {
   const status = useMemo(() => getKitchenStatus(), []);
@@ -39,7 +40,7 @@ export const ContactDetails: React.FC = () => {
           </li>
 
           <li className="flex items-center gap-3 p-4 rounded-xl bg-cream/70 border border-sand/60">
-            <Phone className="w-5 h-5 text-tomato flex-shrink-0" />
+            <SolidPhoneIcon className="w-5 h-5 text-tomato flex-shrink-0" />
             <div>
               <div className="text-xs text-charcoal/50 font-bold uppercase tracking-wider">Phone</div>
               <a href={SITE.contact.phoneHref} className="font-bold text-charcoal hover:text-tomato text-base">
@@ -65,7 +66,7 @@ export const ContactDetails: React.FC = () => {
             href={SITE.contact.phoneHref}
             className="w-full py-3.5 px-6 rounded-full bg-charcoal text-paper font-sans font-semibold text-sm flex items-center justify-center gap-2 hover:bg-tomato shadow-warm transition-transform active:scale-98"
           >
-            <Phone className="w-4 h-4 text-tomato" />
+            <SolidPhoneIcon className="w-4 h-4 text-tomato" />
             <span>Call {SITE.contact.phone}</span>
           </a>
 
@@ -73,9 +74,9 @@ export const ContactDetails: React.FC = () => {
             href={getWhatsAppLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full py-3.5 px-6 rounded-full bg-leaf text-paper font-sans font-semibold text-sm flex items-center justify-center gap-2 hover:bg-leaf/90 shadow-warm transition-transform active:scale-98"
+            className="w-full py-3.5 px-6 rounded-full bg-[#25D366] text-white font-sans font-semibold text-sm flex items-center justify-center gap-2 hover:bg-[#20ba5a] shadow-[0_4px_16px_rgba(37,211,102,0.35)] transition-transform active:scale-98 group"
           >
-            <MessageSquare className="w-4 h-4" />
+            <WhatsAppIcon className="w-4 h-4 text-white group-hover:scale-110 transition-transform" />
             <span>Chat Directly on WhatsApp</span>
           </a>
         </div>

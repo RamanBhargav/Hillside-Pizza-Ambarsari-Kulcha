@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react';
 import { NavLink } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
-import { X, MessageSquare, Phone, MapPin } from 'lucide-react';
+import { X, MapPin } from 'lucide-react';
+import { WhatsAppIcon, SolidPhoneIcon } from '../common/Icons';
 import { Logo } from '../brand/Logo';
 import { SITE } from '../../data/site';
 import { getWhatsAppLink } from '../../lib/whatsapp';
@@ -109,7 +110,7 @@ export const MobileNav: React.FC<MobileNavProps> = ({ isOpen, onClose }) => {
                 href={SITE.contact.phoneHref}
                 className="w-full py-3.5 px-4 rounded-full bg-charcoal text-paper font-sans font-semibold text-sm flex items-center justify-center gap-2 shadow-warm active:scale-98 transition-transform"
               >
-                <Phone className="w-4 h-4 text-tomato" />
+                <SolidPhoneIcon className="w-4 h-4 text-tomato" />
                 <span>Call {SITE.contact.phone}</span>
               </a>
 
@@ -117,15 +118,15 @@ export const MobileNav: React.FC<MobileNavProps> = ({ isOpen, onClose }) => {
                 href={getWhatsAppLink()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-3.5 px-4 rounded-full bg-leaf text-paper font-sans font-semibold text-sm flex items-center justify-center gap-2 shadow-warm active:scale-98 transition-transform"
+                className="w-full py-3.5 px-4 rounded-full bg-[#25D366] text-white font-sans font-semibold text-sm flex items-center justify-center gap-2 shadow-[0_4px_14px_rgba(37,211,102,0.35)] active:scale-98 transition-transform"
               >
-                <MessageSquare className="w-4 h-4" />
+                <WhatsAppIcon className="w-4 h-4" />
                 <span>Order on WhatsApp</span>
               </a>
 
               <div className="space-y-2 text-xs font-sans text-charcoal/70 pt-2">
                 <div className="flex items-center gap-2">
-                  <Phone className="w-3.5 h-3.5 text-tomato flex-shrink-0" />
+                  <SolidPhoneIcon className="w-3.5 h-3.5 text-tomato flex-shrink-0" />
                   <a href={SITE.contact.phoneHref} className="hover:text-charcoal">{SITE.contact.phone}</a>
                 </div>
                 <div className="flex items-center gap-2">
