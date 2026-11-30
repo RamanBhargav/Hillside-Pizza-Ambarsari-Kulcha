@@ -36,7 +36,7 @@ export const CategoryChips: React.FC<CategoryChipsProps> = ({
 
   return (
     <>
-      <div className="sticky top-16 z-30 bg-cream/95 backdrop-blur-md border-b border-sand/70 py-2.5 px-4 lg:hidden">
+      <div className="sticky top-16 z-30 bg-cream border-b border-sand/70 py-2.5 px-4 lg:hidden shadow-xs">
         <div className="flex items-center gap-2">
           {/* Bottom Sheet Trigger */}
           <button

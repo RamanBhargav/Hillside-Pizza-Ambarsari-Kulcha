@@ -35,6 +35,21 @@
     overflow-x: hidden;
   }
 
+  /* High-contrast accessible text selection across dark and light sections */
+  ::selection {
+    background-color: #C8321F;
+    color: #FFFFFF !important;
+  }
+  ::-moz-selection {
+    background-color: #C8321F;
+    color: #FFFFFF !important;
+  }
+
+  /* Prevent text from disappearing on interactive focus or active states */
+  a, button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
   /* Fluid headings with optical tracking & balance */
   h1, h2, h3, h4, h5, h6 {
     font-family: 'Fraunces', Georgia, serif;

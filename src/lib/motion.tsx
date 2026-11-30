@@ -26,8 +26,8 @@ export const stagger = (delay = 0.08, start = 0.05): Variants => ({
 
 export const viewportOnce = {
   once: true,
-  amount: 0.15,
-  margin: '0px 0px -5% 0px',
+  amount: 0.05,
+  margin: '0px 0px 40px 0px',
 } as const;
 
 /**

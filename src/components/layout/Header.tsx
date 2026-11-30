@@ -36,20 +36,20 @@ export const Header: React.FC = () => {
   return (
     <>
       <header
-        className={`sticky top-0 z-40 w-full transition-all duration-300 ${
+        className={`sticky top-0 z-40 w-full transition-all duration-300 bg-[#161311] border-b border-white/10 ${
           isScrolled
-            ? 'bg-cream/92 backdrop-blur-md shadow-warm-sm border-b border-sand/60 py-2.5'
-            : 'bg-cream py-4 border-b border-transparent'
+            ? 'py-2.5 sm:py-3 shadow-[0_4px_24px_rgba(0,0,0,0.55)]'
+            : 'py-3.5 sm:py-4 shadow-[0_2px_16px_rgba(0,0,0,0.35)]'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-          {/* Brand Logo */}
+          {/* Brand Logo with high-contrast light text & gold badge */}
           <Link to="/" className="flex items-center group" aria-label="Hillside Pizza & Ambarsari Kulcha Home">
-            <Logo variant="horizontal" />
+            <Logo variant="mono-light" />
           </Link>
 
-          {/* Desktop Nav with Animated Pill Indicator */}
-          <nav className="hidden lg:flex items-center gap-1 bg-paper/90 backdrop-blur-sm border border-sand/70 rounded-full p-1.5 shadow-warm-sm">
+          {/* Desktop Nav with High-Contrast Pill Indicator */}
+          <nav className="hidden lg:flex items-center gap-1 bg-[#241F1C] border border-white/12 rounded-full p-1.5 shadow-md">
             {navLinks.map((link) => (
               <NavLink
                 key={link.to}
@@ -57,8 +57,8 @@ export const Header: React.FC = () => {
                 className={({ isActive }) =>
                   `relative px-4 py-1.5 rounded-full font-sans text-sm font-medium transition-colors ${
                     isActive
-                      ? 'text-paper font-semibold'
-                      : 'text-charcoal/75 hover:text-charcoal hover:bg-cream/50'
+                      ? 'text-white font-semibold'
+                      : 'text-paper/85 hover:text-white hover:bg-white/10'
                   }`
                 }
               >
@@ -67,8 +67,8 @@ export const Header: React.FC = () => {
                     {isActive && (
                       <motion.span
                         layoutId="nav-pill"
-                        className="absolute inset-0 bg-charcoal rounded-full -z-10 shadow-sm"
-                        transition={{ type: 'spring', stiffness: 350, damping: 30 }}
+                        className="absolute inset-0 bg-tomato rounded-full -z-10 shadow-[0_2px_12px_rgba(200,50,31,0.55)]"
+                        transition={{ type: 'spring', stiffness: 380, damping: 32 }}
                       />
                     )}
                     <span>{link.label}</span>

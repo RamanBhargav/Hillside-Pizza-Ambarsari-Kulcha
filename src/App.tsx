@@ -28,7 +28,7 @@ export const App: React.FC = () => {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen flex flex-col bg-cream text-charcoal font-sans antialiased selection:bg-tomato/20 selection:text-charcoal">
+      <div className="min-h-screen flex flex-col bg-cream text-charcoal font-sans antialiased">
         <ScrollProgress />
         <Header />
         
