@@ -5,19 +5,23 @@ import * as z from 'zod';
 import { buildWhatsAppMessage, WhatsAppFormValues } from '../../lib/whatsapp';
 import { MessageSquare, Send, CheckCircle2, AlertCircle, ExternalLink } from 'lucide-react';
 
-const enquirySchema = z.object({
+export const enquirySchema = z.object({
   name: z
     .string()
     .trim()
-    .min(2, { message: 'Name must be at least 2 characters long' })
+    .min(1, { message: 'Please enter your name' })
     .max(80, { message: 'Name must be 80 characters or fewer' }),
   phone: z
     .string()
     .trim()
+    .min(1, { message: 'Please enter a valid phone number (minimum 10 digits).' })
     .refine((val) => {
+      if (!/^\+?[0-9\s\-().]+$/.test(val)) {
+        return false;
+      }
       const digitsOnly = val.replace(/[^0-9]/g, '');
-      return digitsOnly.length >= 7 && digitsOnly.length <= 15;
-    }, { message: 'Please enter a valid phone number (7 to 15 digits)' }),
+      return digitsOnly.length >= 10 && digitsOnly.length <= 15;
+    }, { message: 'Please enter a valid phone number (minimum 10 digits).' }),
   email: z
     .string()
     .trim()
@@ -28,7 +32,6 @@ const enquirySchema = z.object({
   enquiryType: z.enum([
     'Food / Menu Enquiry',
     'Catering',
-    'Tiffin Service',
     'General Enquiry',
     'Feedback',
     'Other',
@@ -169,7 +172,7 @@ export const EnquiryForm: React.FC = () => {
                   ? 'border-tomato focus:border-tomato focus:ring-tomato'
                   : 'border-sand focus:border-tomato focus:ring-tomato'
               }`}
-              placeholder="e.g. Jasmeet Kaur"
+              placeholder="e.g. Your Name"
             />
             {errors.name && (
               <p id="name-error" className="mt-1.5 text-xs text-tomato font-sans font-medium" role="alert">
@@ -251,7 +254,6 @@ export const EnquiryForm: React.FC = () => {
             >
               <option value="Food / Menu Enquiry">Food / Menu Enquiry</option>
               <option value="Catering">Catering</option>
-              <option value="Tiffin Service">Tiffin Service</option>
               <option value="General Enquiry">General Enquiry</option>
               <option value="Feedback">Feedback</option>
               <option value="Other">Other</option>
