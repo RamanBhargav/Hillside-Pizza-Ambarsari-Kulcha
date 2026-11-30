@@ -49,7 +49,7 @@ export const Header: React.FC = () => {
           </Link>
 
           {/* Desktop Nav with High-Contrast Pill Indicator */}
-          <nav className="hidden lg:flex items-center gap-1 bg-[#241F1C] border border-white/12 rounded-full p-1.5 shadow-md">
+          <nav className="hidden lg:flex items-center gap-1 bg-[#26211D] border border-white/15 rounded-full p-1.5 shadow-md">
             {navLinks.map((link) => (
               <NavLink
                 key={link.to}
@@ -58,7 +58,7 @@ export const Header: React.FC = () => {
                   `relative px-4 py-1.5 rounded-full font-sans text-sm font-medium transition-colors ${
                     isActive
                       ? 'text-white font-semibold'
-                      : 'text-paper/85 hover:text-white hover:bg-white/10'
+                      : 'text-white/90 hover:text-white hover:bg-white/10'
                   }`
                 }
               >
@@ -67,11 +67,11 @@ export const Header: React.FC = () => {
                     {isActive && (
                       <motion.span
                         layoutId="nav-pill"
-                        className="absolute inset-0 bg-tomato rounded-full -z-10 shadow-[0_2px_12px_rgba(200,50,31,0.55)]"
+                        className="absolute inset-0 bg-tomato rounded-full z-0 shadow-[0_2px_12px_rgba(200,50,31,0.55)]"
                         transition={{ type: 'spring', stiffness: 380, damping: 32 }}
                       />
                     )}
-                    <span>{link.label}</span>
+                    <span className="relative z-10">{link.label}</span>
                   </>
                 )}
               </NavLink>
