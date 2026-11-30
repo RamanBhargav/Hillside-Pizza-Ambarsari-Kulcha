@@ -78,45 +78,39 @@ export const Header: React.FC = () => {
             ))}
           </nav>
 
-          {/* Right Action: Call CTA + WhatsApp CTA (desktop) & Quick Call + Hamburger (mobile) */}
+          {/* Right Action: Call CTA + WhatsApp CTA (visible on all screens) & Hamburger (mobile) */}
           <div className="flex items-center gap-2 sm:gap-3">
-            {/* Call Button (Desktop / Tablet) */}
+            {/* Call Button (Mobile icon / Tablet 'Call Us' / Desktop Phone No.) */}
             <a
               href={SITE.contact.phoneHref}
-              className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-full bg-paper border border-sand/80 text-charcoal font-sans font-semibold text-xs sm:text-sm hover:bg-cream hover:border-tomato/40 hover:-translate-y-0.5 shadow-warm-sm transition-all active:scale-95"
+              className="inline-flex items-center justify-center gap-2 p-2.5 sm:px-4 sm:py-2.5 rounded-full bg-paper border border-sand/80 text-charcoal font-sans font-semibold text-xs sm:text-sm hover:bg-cream hover:border-tomato/40 hover:-translate-y-0.5 shadow-warm-sm transition-all active:scale-95 whitespace-nowrap"
               aria-label={`Call ${SITE.contact.phone}`}
+              title={`Call ${SITE.contact.phone}`}
             >
-              <SolidPhoneIcon className="w-4 h-4 text-tomato" />
+              <SolidPhoneIcon className="w-4 h-4 text-tomato flex-shrink-0" />
+              <span className="hidden sm:inline xl:hidden">Call Us</span>
               <span className="hidden xl:inline">{SITE.contact.phone}</span>
-              <span className="inline xl:hidden">Call Us</span>
             </a>
 
-            {/* WhatsApp CTA (Tablet / Desktop) */}
+            {/* WhatsApp CTA (Mobile green icon / Tablet 'WhatsApp' / Desktop 'Order on WhatsApp') */}
             <a
               href={getWhatsAppLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-[#25D366] text-white font-sans font-semibold text-xs sm:text-sm hover:bg-[#20ba5a] hover:-translate-y-0.5 shadow-[0_4px_14px_rgba(37,211,102,0.35)] transition-all active:scale-95"
+              className="inline-flex items-center justify-center gap-2 p-2.5 sm:px-4 sm:py-2.5 md:px-5 rounded-full bg-[#25D366] text-white font-sans font-semibold text-xs sm:text-sm hover:bg-[#20ba5a] hover:-translate-y-0.5 shadow-[0_4px_14px_rgba(37,211,102,0.35)] transition-all active:scale-95 whitespace-nowrap"
+              aria-label={`Order on WhatsApp: ${SITE.contact.phone}`}
+              title={`Order on WhatsApp: ${SITE.contact.phone}`}
             >
-              <WhatsAppIcon className="w-4 h-4" />
+              <WhatsAppIcon className="w-4 h-4 flex-shrink-0" />
+              <span className="hidden sm:inline md:hidden">WhatsApp</span>
               <span className="hidden md:inline">Order on WhatsApp</span>
-              <span className="inline md:hidden">WhatsApp</span>
-            </a>
-
-            {/* Quick Call Button on Mobile */}
-            <a
-              href={SITE.contact.phoneHref}
-              className="sm:hidden p-2.5 rounded-full bg-paper border border-sand/70 text-tomato shadow-warm-sm hover:bg-cream hover:-translate-y-0.5 transition-all active:scale-95"
-              aria-label={`Call ${SITE.contact.phone}`}
-            >
-              <SolidPhoneIcon className="w-4 h-4" />
             </a>
 
             {/* Mobile Hamburger */}
             <button
               type="button"
               onClick={() => setIsMobileNavOpen(true)}
-              className="lg:hidden p-2.5 rounded-full bg-paper border border-sand/70 text-charcoal shadow-warm-sm hover:bg-cream hover:-translate-y-0.5 transition-all active:scale-95"
+              className="lg:hidden p-2.5 rounded-full bg-paper border border-sand/70 text-charcoal shadow-warm-sm hover:bg-cream hover:-translate-y-0.5 transition-all active:scale-95 inline-flex items-center justify-center"
               aria-label="Open navigation menu"
             >
               <Menu className="w-5 h-5" />

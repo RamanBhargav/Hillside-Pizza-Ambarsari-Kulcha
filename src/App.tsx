@@ -3,7 +3,6 @@ import { Routes, Route, useLocation } from 'react-router-dom';
 import { MotionConfig, AnimatePresence } from 'motion/react';
 import { Header } from './components/layout/Header';
 import { Footer } from './components/layout/Footer';
-import { FloatingWhatsApp } from './components/layout/FloatingWhatsApp';
 import { ScrollProgress } from './components/layout/ScrollProgress';
 import { PageTransition } from './lib/motion';
 import { HomePage } from './pages/Home';
@@ -46,7 +45,6 @@ export const App: React.FC = () => {
         </main>
 
         <Footer />
-        <FloatingWhatsApp />
       </div>
     </MotionConfig>
   );

@@ -130,6 +130,10 @@ export const MobileNav: React.FC<MobileNavProps> = ({ isOpen, onClose }) => {
                   <a href={SITE.contact.phoneHref} className="hover:text-charcoal">{SITE.contact.phone}</a>
                 </div>
                 <div className="flex items-center gap-2">
+                  <WhatsAppIcon className="w-3.5 h-3.5 text-[#25D366] flex-shrink-0" />
+                  <a href={getWhatsAppLink()} target="_blank" rel="noopener noreferrer" className="hover:text-charcoal">{SITE.contact.phone} (WhatsApp)</a>
+                </div>
+                <div className="flex items-center gap-2">
                   <MapPin className="w-3.5 h-3.5 text-tomato flex-shrink-0" />
                   <span>575 Main St #4, Dartmouth, NS</span>
                 </div>
