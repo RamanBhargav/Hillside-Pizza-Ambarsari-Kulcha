@@ -36,20 +36,20 @@ export const Header: React.FC = () => {
   return (
     <>
       <header
-        className={`sticky top-0 z-40 w-full transition-all duration-300 bg-[#161311] border-b border-white/10 ${
+        className={`sticky top-0 z-40 w-full transition-all duration-300 bg-white border-b border-neutral-200 ${
           isScrolled
-            ? 'py-2.5 sm:py-3 shadow-[0_4px_24px_rgba(0,0,0,0.55)]'
-            : 'py-3.5 sm:py-4 shadow-[0_2px_16px_rgba(0,0,0,0.35)]'
+            ? 'py-2.5 sm:py-3 shadow-warm-sm'
+            : 'py-3.5 sm:py-4'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-          {/* Brand Logo with high-contrast light text & gold badge */}
+          {/* Brand Logo */}
           <Link to="/" className="flex items-center group" aria-label="Hillside Pizza & Ambarsari Kulcha Home">
-            <Logo variant="mono-light" />
+            <Logo variant="horizontal" />
           </Link>
 
-          {/* Desktop Nav with High-Contrast Pill Indicator */}
-          <nav className="hidden lg:flex items-center gap-1 bg-[#26211D] border border-white/15 rounded-full p-1.5 shadow-md">
+          {/* Desktop Nav with High-Contrast Black & White Pill Indicator */}
+          <nav className="hidden lg:flex items-center gap-1 bg-neutral-100 border border-neutral-200 rounded-full p-1.5 shadow-sm">
             {navLinks.map((link) => (
               <NavLink
                 key={link.to}
@@ -58,7 +58,7 @@ export const Header: React.FC = () => {
                   `relative px-4 py-1.5 rounded-full font-sans text-sm font-medium transition-colors ${
                     isActive
                       ? 'text-white font-semibold'
-                      : 'text-white/90 hover:text-white hover:bg-white/10'
+                      : 'text-neutral-800 hover:text-black hover:bg-white'
                   }`
                 }
               >
@@ -67,7 +67,7 @@ export const Header: React.FC = () => {
                     {isActive && (
                       <motion.span
                         layoutId="nav-pill"
-                        className="absolute inset-0 bg-tomato rounded-full z-0 shadow-[0_2px_12px_rgba(200,50,31,0.55)]"
+                        className="absolute inset-0 bg-[#1E1A17] rounded-full z-0 shadow-sm"
                         transition={{ type: 'spring', stiffness: 380, damping: 32 }}
                       />
                     )}
