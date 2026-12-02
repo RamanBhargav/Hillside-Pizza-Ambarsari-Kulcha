@@ -97,6 +97,12 @@ export const SEO_PAGES: Record<string, (siteUrl?: string) => PageSeoConfig> = {
     canonicalPath: '/contact',
     jsonLd: [getRestaurantJsonLd(siteUrl)],
   }),
+  '/privacy-policy': (siteUrl = DEFAULT_SITE_URL) => ({
+    title: 'Privacy Policy | Hillside Pizza & Ambarsari Kulcha',
+    description: 'Read the Privacy Policy for Hillside Pizza & Ambarsari Kulcha in Dartmouth, NS. Learn how we handle contact enquiries, WhatsApp messages, and website privacy.',
+    canonicalPath: '/privacy-policy',
+    jsonLd: [getRestaurantJsonLd(siteUrl)],
+  }),
   '/404': () => ({
     title: 'Page Not Found | Hillside Pizza & Ambarsari Kulcha',
     description: 'The requested page could not be found on Hillside Pizza & Ambarsari Kulcha.',

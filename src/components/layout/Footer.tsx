@@ -47,6 +47,9 @@ export const Footer: React.FC = () => {
               <li>
                 <Link to="/contact" className="hover:text-orange hover:translate-x-1 inline-block transition-all duration-200">Contact &amp; Enquiries</Link>
               </li>
+              <li>
+                <Link to="/privacy-policy" className="hover:text-orange hover:translate-x-1 inline-block transition-all duration-200">Privacy Policy</Link>
+              </li>
             </ul>
           </RevealItem>
 
@@ -131,8 +134,12 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Bar: Copyright & Note */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-sans text-paper/50 text-center sm:text-left">
-          <div>
-            &copy; {currentYear} {SITE.name}. All rights reserved.
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+            <span>&copy; {currentYear} {SITE.name}. All rights reserved.</span>
+            <span aria-hidden="true">&middot;</span>
+            <Link to="/privacy-policy" className="hover:text-orange underline underline-offset-2 transition-colors">
+              Privacy Policy
+            </Link>
           </div>
           <div className="text-[11px]">
             575 Main Street, Unit 4, Dartmouth, NS · Authentic Clay Ovens &amp; Stone Pizza Ovens

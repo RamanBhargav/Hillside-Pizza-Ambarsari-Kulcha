@@ -9,6 +9,7 @@ import { HomePage } from './pages/Home';
 import { AboutPage } from './pages/About';
 import { MenuPage } from './pages/Menu';
 import { ContactPage } from './pages/Contact';
+import { PrivacyPolicyPage } from './pages/PrivacyPolicy';
 import { NotFoundPage } from './pages/NotFound';
 import { SEO_PAGES } from './lib/seo';
 
@@ -39,6 +40,7 @@ export const App: React.FC = () => {
               <Route path="/about" element={<PageTransition><AboutPage /></PageTransition>} />
               <Route path="/menu" element={<PageTransition><MenuPage /></PageTransition>} />
               <Route path="/contact" element={<PageTransition><ContactPage /></PageTransition>} />
+              <Route path="/privacy-policy" element={<PageTransition><PrivacyPolicyPage /></PageTransition>} />
               <Route path="*" element={<PageTransition><NotFoundPage /></PageTransition>} />
             </Routes>
           </AnimatePresence>

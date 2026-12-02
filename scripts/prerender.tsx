@@ -8,7 +8,7 @@ import { SEO_PAGES, DEFAULT_SITE_URL } from '../src/lib/seo';
 const SITE_URL = process.env.VITE_SITE_URL || DEFAULT_SITE_URL;
 const distDir = path.resolve(process.cwd(), 'dist');
 
-const ROUTES = ['/', '/about', '/menu', '/contact', '/404'];
+const ROUTES = ['/', '/about', '/menu', '/contact', '/privacy-policy', '/404'];
 
 async function prerender() {
   console.log('Starting static prerendering for routes:', ROUTES);

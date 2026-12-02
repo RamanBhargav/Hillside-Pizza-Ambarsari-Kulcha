@@ -8,6 +8,7 @@ const ROUTES = [
   { path: 'about', priority: '0.8', changefreq: 'monthly' },
   { path: 'menu', priority: '0.9', changefreq: 'weekly' },
   { path: 'contact', priority: '0.8', changefreq: 'monthly' },
+  { path: 'privacy-policy', priority: '0.4', changefreq: 'yearly' },
 ];
 
 function generateSitemap() {
